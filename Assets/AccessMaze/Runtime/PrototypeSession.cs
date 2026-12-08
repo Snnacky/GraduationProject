@@ -15,19 +15,29 @@ namespace AccessMaze
         public Transform Exit;
         public PrototypeHud Hud;
         public IsolationNetwork Network;
+        public string NextSceneName;
         public AuthorizationService Authorization { get; private set; }
         public bool DataRead { get; private set; }
         public bool Completed { get; private set; }
         public bool Failed { get; private set; }
         public bool Ended => Completed || Failed;
         public float ReadProgress { get; private set; }
+        public float ElapsedTime { get; private set; }
+        public float PausedThinkingTime { get; private set; }
+        public int LocalExposureCount => SecurityCamera != null ? SecurityCamera.AlarmCount : 0;
+        public int CentralAlarmCount => Network != null ? Network.CentralAlarmCount : directCentralAlarmCount;
+        public int RetryCount => GetRetryCount(SceneManager.GetActiveScene().path);
+        public bool HasNextLevel => !string.IsNullOrEmpty(NextSceneName) && Application.CanStreamedLevelBeLoaded(NextSceneName);
         public event Action Changed;
         public event Action<Vector2> CentralAlarmRaised;
         public string Notice { get; private set; } = "先到维护终端旁按 E 接入";
         private float noticeTime;
+        private int directCentralAlarmCount;
         private bool restarting;
         private Collider2D exitBarrier;
         private Collider2D playerCollider;
+        private static readonly System.Collections.Generic.Dictionary<string, int> RetryCounts =
+            new System.Collections.Generic.Dictionary<string, int>(StringComparer.Ordinal);
         public bool CanReadData => !Ended && (Network == null || (Authorization != null && Authorization.Connected && Network.IsIsolated));
 
         private void Awake()
@@ -51,6 +61,12 @@ namespace AccessMaze
 
         private void Update()
         {
+            if (!Ended)
+            {
+                float dt = Time.unscaledDeltaTime;
+                ElapsedTime += dt;
+                if (Pause != null && Pause.IsPaused) PausedThinkingTime += dt;
+            }
             if (noticeTime > 0f)
             {
                 noticeTime -= Time.unscaledDeltaTime;
@@ -124,14 +140,33 @@ namespace AccessMaze
         {
             if (restarting) return;
             restarting = true;
+            Scene current = SceneManager.GetActiveScene();
+            RetryCounts[current.path] = GetRetryCount(current.path) + 1;
             Time.timeScale = 1f;
-            SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+            SceneManager.LoadScene(current.buildIndex);
+        }
+
+        public void LoadNextLevel()
+        {
+            if (restarting || !HasNextLevel) return;
+            restarting = true;
+            RetryCounts.Remove(SceneManager.GetActiveScene().path);
+            Time.timeScale = 1f;
+            SceneManager.LoadScene(NextSceneName);
+        }
+
+        public static void ResetRetryCounts() => RetryCounts.Clear();
+
+        private static int GetRetryCount(string scenePath)
+        {
+            return !string.IsNullOrEmpty(scenePath) && RetryCounts.TryGetValue(scenePath, out int count) ? count : 0;
         }
 
         private void OnAlarm()
         {
             if (Ended) return;
             if (Network != null) { Network.RaiseLocalAlarm(); return; }
+            directCentralAlarmCount++;
             bool locked = Door.ReceiveAlarm();
             ReceiveCentralAlarm(SecurityCamera.LastDetectedPosition);
             Notify(locked ? "中央警报已送达 · 门禁封锁 8 秒，安保前往调查" : "中央警报已送达 · 安保正在前往发现位置调查");

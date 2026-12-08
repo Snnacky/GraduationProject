@@ -6,31 +6,46 @@ namespace AccessMaze
     [DisallowMultipleComponent, DefaultExecutionOrder(200)]
     public sealed class InteractionPromptPresenter : MonoBehaviour
     {
+        public InteractionPromptView PromptView;
+        public UiSkinSet Skin;
+
         private PlayerInteractor interactor;
         private InteractionPromptSettings settings;
         private Camera viewCamera;
         private RectTransform canvasRect;
         private RectTransform panel;
         private RectTransform keyFace;
+        private Image keyImage;
         private Image keyFill;
         private Text actionText;
         private RectTransform progressTrack;
         private RectTransform progressFill;
+        private Vector2 keyBasePosition;
         private float animationTime;
         private bool subscribed;
+        private bool usingSkin;
         private static readonly float[] PressFrames = { 0f, 0.5f, 1f, 0.5f };
 
         public RectTransform View => panel;
         public bool IsVisible => panel != null && panel.gameObject.activeSelf;
 
         public void Configure(PlayerInteractor source, InteractionPromptSettings configuration, Font font, Camera camera)
+            => Configure(source, configuration, font, camera, Skin);
+
+        public void Configure(PlayerInteractor source, InteractionPromptSettings configuration, Font font, Camera camera, UiSkinSet uiSkin)
         {
             Unsubscribe();
             interactor = source;
             settings = configuration;
             viewCamera = camera;
+            if (uiSkin != null) Skin = uiSkin;
             canvasRect = (RectTransform)transform;
-            if (panel == null) Build(font);
+            if (PromptView == null) PromptView = GetComponentInChildren<InteractionPromptView>(true);
+            if (panel == null)
+            {
+                if (PromptView != null && PromptView.RootPanel != null) BindPrefabView(font);
+                else BuildFallback(font);
+            }
             if (isActiveAndEnabled) Subscribe();
             Refresh();
         }
@@ -54,6 +69,63 @@ namespace AccessMaze
             subscribed = false;
         }
 
+        private void BindPrefabView(Font font)
+        {
+            panel = PromptView.RootPanel;
+            keyFace = PromptView.KeyCapRect;
+            keyImage = PromptView.KeyCapImage;
+            actionText = PromptView.ActionText;
+            progressTrack = PromptView.ProgressTrack;
+            progressFill = PromptView.ProgressFill;
+            keyBasePosition = keyFace != null ? keyFace.anchoredPosition : new Vector2(10f, 0f);
+            usingSkin = Skin != null && Skin.PromptKeyIdle != null && Skin.PromptKeyPressed != null;
+
+            if (font != null)
+            {
+                if (PromptView.KeyLabel != null) PromptView.KeyLabel.font = font;
+                if (actionText != null) actionText.font = font;
+            }
+            if (Skin != null)
+            {
+                if (PromptView.CapsuleImage != null && Skin.PromptCapsule != null)
+                {
+                    PromptView.CapsuleImage.sprite = Skin.PromptCapsule;
+                    PromptView.CapsuleImage.type = Image.Type.Sliced;
+                    PromptView.CapsuleImage.pixelsPerUnitMultiplier = 1f;
+                    PromptView.CapsuleImage.color = Color.white;
+                }
+                if (keyImage != null && Skin.PromptKeyIdle != null)
+                {
+                    keyImage.sprite = Skin.PromptKeyIdle;
+                    keyImage.type = Image.Type.Simple;
+                    keyImage.color = Color.white;
+                }
+                if (progressTrack != null)
+                {
+                    Image trackImage = progressTrack.GetComponent<Image>();
+                    if (trackImage != null && Skin.PromptHoldTrack != null)
+                    {
+                        trackImage.sprite = Skin.PromptHoldTrack;
+                        trackImage.type = Image.Type.Sliced;
+                        trackImage.pixelsPerUnitMultiplier = 1f;
+                        trackImage.color = Color.white;
+                    }
+                }
+                if (PromptView.ProgressFillImage != null && Skin.PromptHoldFill != null)
+                {
+                    PromptView.ProgressFillImage.sprite = Skin.PromptHoldFill;
+                    PromptView.ProgressFillImage.type = Image.Type.Simple;
+                    PromptView.ProgressFillImage.color = Color.white;
+                }
+            }
+
+            foreach (Graphic graphic in panel.GetComponentsInChildren<Graphic>(true))
+                graphic.raycastTarget = false;
+
+            if (progressTrack != null) progressTrack.gameObject.SetActive(false);
+            panel.gameObject.SetActive(false);
+        }
+
         private void Refresh()
         {
             if (panel == null) return;
@@ -62,7 +134,7 @@ namespace AccessMaze
             if (visible)
             {
                 if (!IsVisible) animationTime = 0f;
-                actionText.text = interactor.CurrentTarget.ActionText;
+                if (actionText != null) actionText.text = interactor.CurrentTarget.ActionText;
             }
             panel.gameObject.SetActive(visible);
             RefreshProgress();
@@ -70,6 +142,7 @@ namespace AccessMaze
 
         private void RefreshProgress()
         {
+            if (progressTrack == null || progressFill == null) return;
             InteractableTarget target = interactor != null ? interactor.CurrentTarget : null;
             bool show = IsVisible && target != null && target.Mode == InteractionMode.Hold;
             progressTrack.gameObject.SetActive(show);
@@ -100,22 +173,36 @@ namespace AccessMaze
 
             animationTime += Time.deltaTime;
             float depth = interactor.IsHeld ? 1f : PressFrames[(int)(animationTime * Mathf.Max(0.1f, settings.FramesPerSecond)) % 4];
-            keyFace.anchoredPosition = new Vector2(8f, -depth * settings.PressDepth);
-            keyFill.color = interactor.IsHeld ? Color.Lerp(settings.KeyBackground, settings.Accent, 0.45f) : settings.KeyBackground;
+            if (keyFace != null)
+                keyFace.anchoredPosition = new Vector2(keyBasePosition.x, keyBasePosition.y - depth * settings.PressDepth);
+
+            if (usingSkin && keyImage != null)
+            {
+                bool pressed = interactor.IsHeld || depth >= 0.9f;
+                keyImage.sprite = pressed ? Skin.PromptKeyPressed : Skin.PromptKeyIdle;
+                if (PromptView != null && PromptView.KeyLabel != null)
+                    PromptView.KeyLabel.color = pressed ? UiV2Palette.Ink : UiV2Palette.Cyan;
+            }
+            else if (keyFill != null)
+            {
+                keyFill.color = interactor.IsHeld ? Color.Lerp(settings.KeyBackground, settings.Accent, 0.45f) : settings.KeyBackground;
+            }
             RefreshProgress();
         }
 
-        private void Build(Font font)
+        private void BuildFallback(Font font)
         {
             panel = Rect("近身交互提示", transform, new Vector2(Mathf.Max(120f, settings.Size.x), Mathf.Max(44f, settings.Size.y)));
             panel.pivot = new Vector2(0f, 0.5f);
-            panel.gameObject.AddComponent<Image>().color = settings.Background;
-            panel.GetComponent<Image>().raycastTarget = false;
+            Image bg = panel.gameObject.AddComponent<Image>();
+            bg.color = settings.Background;
+            bg.raycastTarget = false;
             float keySize = Mathf.Min(Mathf.Max(20f, settings.KeySize), panel.sizeDelta.y - 12f);
             keyFace = Rect("E键帽", panel, new Vector2(keySize, keySize));
             keyFace.anchorMin = keyFace.anchorMax = new Vector2(0f, 0.5f);
             keyFace.pivot = new Vector2(0f, 0.5f);
             keyFace.anchoredPosition = new Vector2(8f, 0f);
+            keyBasePosition = keyFace.anchoredPosition;
             Image border = keyFace.gameObject.AddComponent<Image>();
             border.color = settings.Accent;
             border.raycastTarget = false;
