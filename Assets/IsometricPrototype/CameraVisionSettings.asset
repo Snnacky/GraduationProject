@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 73f4d8fde1033d243b80f0e480eb4d78, type: 3}
+  m_Name: CameraVisionSettings
+  m_EditorClassIdentifier: 
+  ViewDistance: 4.6
+  ViewAngle: 70
+  GroundScaleY: 0.5
+  OriginOffset: {x: 0, y: 0}
+  OcclusionMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  BaseRayCount: 96
+  EdgeResolveIterations: 6
+  EdgeDistanceThreshold: 0.08
+  EnableSweep: 0
+  SweepAngle: 35
+  SweepSpeed: 24
+  DetectionDuration: 1.2
+  RefreshInterval: 0.05
+  OutlineWidth: 0.016
+  FillColor: {r: 1, g: 0.57, b: 0.16, a: 0.24}
+  AlertFillColor: {r: 1, g: 0.2, b: 0.16, a: 0.34}
+  OutlineColor: {r: 1, g: 0.68, b: 0.24, a: 0.72}
+  AlertOutlineColor: {r: 1, g: 0.28, b: 0.22, a: 0.9}

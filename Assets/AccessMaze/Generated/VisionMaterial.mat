@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: VisionMaterial
-  m_Shader: {fileID: 4800000, guid: 13c02b14c4d048fa9653293d54f6e0e1, type: 3}
+  m_Shader: {fileID: 4800000, guid: 2b52c6fd6e7c8694abc7e2083582d911, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -34,8 +34,16 @@ Material:
     m_Ints: []
     m_Floats:
     - PixelSnap: 0
+    - _AlertLevel: 0
+    - _EdgeGlow: 0.38
     - _EnableExternalAlpha: 0
+    - _RadialFalloff: 0.85
+    - _RimGlow: 0.45
+    - _ScanDensity: 5
+    - _ScanSpeed: 0.65
+    - _ScanStrength: 0.14
     m_Colors:
+    - _AlertColor: {r: 1, g: 0.19999996, b: 0.15999997, a: 0.34}
     - _Color: {r: 1, g: 0.55, b: 0.15, a: 0.12}
     - _RendererColor: {r: 1, g: 1, b: 1, a: 1}
   m_BuildTextureStacks: []

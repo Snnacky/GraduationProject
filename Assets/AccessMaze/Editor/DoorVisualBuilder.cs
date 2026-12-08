@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEditor;
-using UnityEditor.SceneManagement;
 using UnityEditor.U2D.Sprites;
 using UnityEngine;
 
@@ -11,26 +10,6 @@ namespace AccessMaze.Editor
     public static class DoorVisualBuilder
     {
         private static readonly string[] States = { "Closed", "HalfOpen", "Open", "Locked" };
-
-        [MenuItem("权限迷城/校准隔离关门框与遮挡")]
-        public static void ApplyToOpenScene()
-        {
-            if (EditorApplication.isPlayingOrWillChangePlaymode)
-                throw new InvalidOperationException("请先退出运行模式，再校准门框。");
-            var scene = EditorSceneManager.GetActiveScene();
-            if (scene.path != IsolationSceneBuilder.ScenePath)
-                throw new InvalidOperationException("请先打开隔离作业场景。");
-            foreach (var root in scene.GetRootGameObjects())
-            {
-                var session = root.GetComponentInChildren<PrototypeSession>();
-                if (session == null) continue;
-                Apply(session);
-                EditorSceneManager.MarkSceneDirty(scene);
-                EditorSceneManager.SaveScene(scene);
-                return;
-            }
-            throw new InvalidOperationException("场景缺少关卡系统。");
-        }
 
         public static void Apply(PrototypeSession session)
         {

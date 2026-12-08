@@ -6,14 +6,8 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 8c9cfa26abfee488c85f1582747f6a02
-  - enabled: 1
-    path: Assets/AccessMaze/Scenes/AuthorizationPrototype.unity
-    guid: 1279555dc4de6674ba9d826dae951bdd
-  - enabled: 1
-    path: Assets/AccessMaze/Scenes/IsolationPrototype.unity
-    guid: 2e9ea5f4b42441246adc6dc9c2df1141
+    path: Assets/IsometricPrototype/Scenes/Isometric25DPrototype.unity
+    guid: f0d9cdd2107155b48b468b8c9d7275d6
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -4,7 +4,6 @@ using System.IO;
 using System.Linq;
 using UnityEditor;
 using UnityEditor.Animations;
-using UnityEditor.SceneManagement;
 using UnityEditor.U2D.Sprites;
 using UnityEngine;
 
@@ -18,23 +17,6 @@ namespace AccessMaze.Editor
         private static readonly string[] Directions =
             { "Down", "Left", "Right", "Up", "DownLeft", "DownRight", "UpLeft", "UpRight" };
         private static readonly int[] MovingColumns = { 1, 2, 3, 2, 1 };
-
-        [MenuItem("权限迷城/接入主角帧动画")]
-        public static void ApplyToOpenScene()
-        {
-            if (EditorApplication.isPlayingOrWillChangePlaymode)
-                throw new InvalidOperationException("请先退出运行模式，再接入角色素材。");
-            var scene = EditorSceneManager.GetActiveScene();
-            if (scene.path != PrototypeSceneBuilder.ScenePath)
-                throw new InvalidOperationException("请先打开授权原型场景。");
-            var session = UnityEngine.Object.FindFirstObjectByType<PrototypeSession>();
-            if (session == null || session.Player == null)
-                throw new InvalidOperationException("场景中未找到已配置的玩家。");
-            Apply(session.Player.gameObject);
-            EditorSceneManager.MarkSceneDirty(scene);
-            EditorSceneManager.SaveScene(scene);
-            AssetDatabase.SaveAssets();
-        }
 
         public static void Apply(GameObject player, bool recordUndo = true)
         {

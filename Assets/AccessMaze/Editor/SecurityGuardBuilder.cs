@@ -1,26 +1,12 @@
 using System;
 using System.Linq;
 using UnityEditor;
-using UnityEditor.SceneManagement;
 using UnityEngine;
 
 namespace AccessMaze.Editor
 {
     public static class SecurityGuardBuilder
     {
-        [MenuItem("权限迷城/接入安保机器人")]
-        public static void ApplyToOpenScene()
-        {
-            if (EditorApplication.isPlayingOrWillChangePlaymode) throw new InvalidOperationException("请先退出运行模式。");
-            var scene = EditorSceneManager.GetActiveScene();
-            PrototypeSession session = scene.GetRootGameObjects().SelectMany(root => root.GetComponentsInChildren<PrototypeSession>(true)).FirstOrDefault();
-            if (session == null) throw new InvalidOperationException("当前场景没有关卡会话。");
-            if (!Apply(session)) return;
-            EditorSceneManager.MarkSceneDirty(scene);
-            EditorSceneManager.SaveScene(scene);
-            AssetDatabase.SaveAssets();
-        }
-
         public static bool Apply(PrototypeSession session)
         {
             // 已接入时保留巡逻路线、外观、参数和已有场景编辑结果。

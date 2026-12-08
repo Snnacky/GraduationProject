@@ -2,7 +2,6 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using UnityEditor;
-using UnityEditor.SceneManagement;
 using UnityEngine;
 
 namespace AccessMaze.Editor
@@ -10,23 +9,6 @@ namespace AccessMaze.Editor
     public static class PlayerInteractionBuilder
     {
         public const string SettingsPath = "Assets/AccessMaze/Generated/InteractionPromptSettings.asset";
-
-        [MenuItem("权限迷城/接入E键交互提示")]
-        public static void ApplyToOpenScene()
-        {
-            if (EditorApplication.isPlayingOrWillChangePlaymode)
-                throw new InvalidOperationException("请先退出运行模式，再接入交互提示。");
-            var scene = EditorSceneManager.GetActiveScene();
-            if (scene.path != PrototypeSceneBuilder.ScenePath)
-                throw new InvalidOperationException("请先打开授权原型场景。");
-            var session = UnityEngine.Object.FindFirstObjectByType<PrototypeSession>();
-            if (session == null || session.Player == null || session.Hud == null)
-                throw new InvalidOperationException("场景缺少关卡系统、玩家或界面。");
-            Apply(session);
-            EditorSceneManager.MarkSceneDirty(scene);
-            EditorSceneManager.SaveScene(scene);
-            AssetDatabase.SaveAssets();
-        }
 
         public static void Apply(PrototypeSession session)
         {

@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace AccessMaze
@@ -9,8 +10,9 @@ namespace AccessMaze
         public SpriteRenderer Body;
         public TextMesh Label;
         public LineRenderer Vision;
-        private readonly RaycastHit2D[] hits = new RaycastHit2D[1];
-        private ContactFilter2D filter;
+
+        private readonly VisionConeSolver solver = new VisionConeSolver();
+        private readonly List<VisionRaySample> samples = new List<VisionRaySample>(192);
 
         private void OnEnable() => Guard.StateChanged += Refresh;
         private void OnDisable() { if (Guard != null) Guard.StateChanged -= Refresh; }
@@ -20,7 +22,6 @@ namespace AccessMaze
             Font font = ProjectTypography.LoadPrimaryFont();
             Label.font = font;
             Label.GetComponent<MeshRenderer>().sharedMaterial = font.material;
-            filter = new ContactFilter2D { useLayerMask = true, layerMask = Guard.Settings.ObstacleMask, useTriggers = false };
             Refresh(Guard.State);
         }
 
@@ -42,26 +43,36 @@ namespace AccessMaze
             Body.color = color;
             Label.color = color;
             Label.text = "安保 S1 · " + status;
-            Vision.startColor = Vision.endColor = new Color(color.r, color.g, color.b, 0.4f);
+            Vision.startColor = Vision.endColor = new Color(color.r, color.g, color.b, 0.45f);
             if (state == GuardState.Chasing) Guard.Session.Notify("安保正在追捕 · 利用墙体脱离视线，避免近身捕获");
         }
 
         private void LateUpdate()
         {
-            if (!Guard.Session.Pause.IsRunning) return;
-            Vector3 origin = transform.position;
-            float center = Mathf.Atan2(Guard.Facing.y, Guard.Facing.x);
-            Vision.positionCount = 18;
-            Vision.SetPosition(0, origin);
-            for (int i = 0; i <= 15; i++)
+            if (Guard == null || Guard.Settings == null || Vision == null) return;
+            if (Guard.Session != null && Guard.Session.Pause != null && !Guard.Session.Pause.IsRunning) return;
+
+            VisionQueryConfig query = Guard.BuildQueryConfig();
+            solver.Solve(in query, Guard.SelfColliders, samples);
+
+            int count = samples.Count;
+            if (count < 2)
             {
-                float angle = center + (-0.5f + i / 15f) * Guard.Settings.ViewAngle * Mathf.Deg2Rad;
-                Vector2 direction = new Vector2(Mathf.Cos(angle), Mathf.Sin(angle));
-                int count = Physics2D.Raycast(origin, direction, filter, hits, Guard.Settings.ViewDistance);
-                float distance = count > 0 ? hits[0].distance : Guard.Settings.ViewDistance;
-                Vision.SetPosition(i + 1, origin + (Vector3)(direction * distance));
+                Vision.positionCount = 0;
+                return;
             }
-            Vision.SetPosition(17, origin);
+
+            Vector3 origin = new Vector3(query.Origin.x, query.Origin.y, 0f);
+            bool fullCircle = query.ViewAngle >= 359.99f;
+            Vision.positionCount = fullCircle ? count + 1 : count + 2;
+            int writeIndex = 0;
+            if (!fullCircle) Vision.SetPosition(writeIndex++, origin);
+            for (int i = 0; i < count; i++)
+            {
+                Vector2 offset = samples[i].WorldOffset;
+                Vision.SetPosition(writeIndex++, new Vector3(origin.x + offset.x, origin.y + offset.y, 0f));
+            }
+            Vision.SetPosition(writeIndex, fullCircle ? Vision.GetPosition(0) : origin);
         }
     }
 }
