@@ -1,0 +1,860 @@
+fileFormatVersion: 2
+guid: 13a8f3527746a954da24b42867ca3f35
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5855621819526446378
+    second: player_crouch_0
+  - first:
+      213: -7810421126686684063
+    second: player_crouch_1
+  - first:
+      213: 3023615902990441322
+    second: player_crouch_2
+  - first:
+      213: 3586340734507702099
+    second: player_crouch_3
+  - first:
+      213: -3177394792802345248
+    second: player_crouch_4
+  - first:
+      213: 7136307389276209097
+    second: player_crouch_5
+  - first:
+      213: 5291554739934222099
+    second: player_crouch_6
+  - first:
+      213: -9172460473268971617
+    second: player_crouch_7
+  - first:
+      213: -2822493217811768377
+    second: player_crouch_8
+  - first:
+      213: 3114163349443716755
+    second: player_crouch_9
+  - first:
+      213: -1232850724063094223
+    second: player_crouch_10
+  - first:
+      213: -8923416827972093172
+    second: player_crouch_11
+  - first:
+      213: 1249312833310119568
+    second: player_crouch_12
+  - first:
+      213: 7242084956191962020
+    second: player_crouch_13
+  - first:
+      213: 3582296640591092700
+    second: player_crouch_14
+  - first:
+      213: -2683405587255723192
+    second: player_crouch_15
+  - first:
+      213: 4940067078017694027
+    second: player_crouch_16
+  - first:
+      213: 2973309746293879407
+    second: player_crouch_17
+  - first:
+      213: -5128590326769366516
+    second: player_crouch_18
+  - first:
+      213: -3481578957877752393
+    second: player_crouch_19
+  - first:
+      213: 4014375438187913170
+    second: player_crouch_20
+  - first:
+      213: -4489486817884913831
+    second: player_crouch_21
+  - first:
+      213: 9172665062599502211
+    second: player_crouch_22
+  - first:
+      213: -271436017870842042
+    second: player_crouch_23
+  - first:
+      213: -3014768477407732811
+    second: player_crouch_24
+  - first:
+      213: -3145272206962603747
+    second: player_crouch_25
+  - first:
+      213: 8564885310071643468
+    second: player_crouch_26
+  - first:
+      213: -6424249936859032190
+    second: player_crouch_27
+  - first:
+      213: -2089197262833267487
+    second: player_crouch_28
+  - first:
+      213: -3360778993886867954
+    second: player_crouch_29
+  - first:
+      213: 4061171802134172495
+    second: player_crouch_30
+  - first:
+      213: 6254901138016168613
+    second: player_crouch_31
+  - first:
+      213: -3303131905203596699
+    second: player_crouch_32
+  - first:
+      213: 8842241432638253260
+    second: player_crouch_33
+  - first:
+      213: -262573951339748474
+    second: player_crouch_34
+  - first:
+      213: -6606177812243155908
+    second: player_crouch_35
+  - first:
+      213: -2277902271679289945
+    second: player_crouch_36
+  - first:
+      213: 6770925239261698913
+    second: player_crouch_37
+  - first:
+      213: 5493829205717322117
+    second: player_crouch_38
+  - first:
+      213: 8169057638547429221
+    second: player_crouch_39
+  - first:
+      213: -7723805161128553956
+    second: player_crouch_40
+  - first:
+      213: 1526712057969943162
+    second: player_crouch_41
+  - first:
+      213: 7774543742910684726
+    second: player_crouch_42
+  - first:
+      213: 5022034601651227013
+    second: player_crouch_43
+  - first:
+      213: -1283426442161836003
+    second: player_crouch_44
+  - first:
+      213: -2361009582580346448
+    second: player_crouch_45
+  - first:
+      213: -4687285372074768004
+    second: player_crouch_46
+  - first:
+      213: -6622596530337116438
+    second: player_crouch_47
+  - first:
+      213: 6326005460005767110
+    second: player_crouch_48
+  - first:
+      213: -3526177086726511751
+    second: player_crouch_49
+  - first:
+      213: -8594939400321158653
+    second: player_crouch_50
+  - first:
+      213: 1225854084202990105
+    second: player_crouch_51
+  - first:
+      213: -855011721486561969
+    second: player_crouch_52
+  - first:
+      213: 4625334861336139993
+    second: player_crouch_53
+  - first:
+      213: 3972856621362263387
+    second: player_crouch_54
+  - first:
+      213: 3224687391087820288
+    second: player_crouch_55
+  - first:
+      213: 6674655280808886373
+    second: player_crouch_56
+  - first:
+      213: 2827526213918881646
+    second: player_crouch_57
+  - first:
+      213: 6698688098282148607
+    second: player_crouch_58
+  - first:
+      213: 5501553939720747389
+    second: player_crouch_59
+  - first:
+      213: -2637782639906316899
+    second: player_crouch_60
+  - first:
+      213: 5339553075171350263
+    second: player_crouch_61
+  - first:
+      213: 5195400197132044316
+    second: player_crouch_62
+  - first:
+      213: -2975102993453546264
+    second: player_crouch_63
+  - first:
+      213: -101599460632327667
+    second: player_crouch_64
+  - first:
+      213: 7816750030069113995
+    second: player_crouch_65
+  - first:
+      213: -2243343881227461024
+    second: player_crouch_66
+  - first:
+      213: -4604163410104189349
+    second: player_crouch_67
+  - first:
+      213: 5120628492045998168
+    second: player_crouch_68
+  - first:
+      213: -4927569502722889301
+    second: player_crouch_69
+  - first:
+      213: 4027287287357273129
+    second: player_crouch_70
+  - first:
+      213: -2613181445192119964
+    second: player_crouch_71
+  - first:
+      213: 7958586907819764395
+    second: player_crouch_72
+  - first:
+      213: 4304785292174766601
+    second: player_crouch_73
+  - first:
+      213: -4119024807572197267
+    second: player_crouch_74
+  - first:
+      213: -7065654452171857271
+    second: player_crouch_75
+  - first:
+      213: -4867188876562839549
+    second: player_crouch_76
+  - first:
+      213: 8486384618722913819
+    second: player_crouch_77
+  - first:
+      213: 3347633132236394421
+    second: player_crouch_78
+  - first:
+      213: 4770421174781299232
+    second: player_crouch_79
+  - first:
+      213: 5336603092557723705
+    second: player_crouch_80
+  - first:
+      213: -5556376411623113662
+    second: player_crouch_81
+  - first:
+      213: 7265715266497568234
+    second: player_crouch_82
+  - first:
+      213: -864160359853701847
+    second: player_crouch_83
+  - first:
+      213: -7210436441418504188
+    second: player_crouch_84
+  - first:
+      213: -4874693882041848321
+    second: player_crouch_85
+  - first:
+      213: 6814424043131947889
+    second: player_crouch_86
+  - first:
+      213: 473316626359238804
+    second: player_crouch_87
+  - first:
+      213: -2572411591199744506
+    second: player_crouch_88
+  - first:
+      213: 3773494260530860003
+    second: player_crouch_89
+  - first:
+      213: -2837382470590554306
+    second: player_crouch_90
+  - first:
+      213: -6846391029691165320
+    second: player_crouch_91
+  - first:
+      213: 6025565655885502110
+    second: player_crouch_92
+  - first:
+      213: 4391579554258193215
+    second: player_crouch_93
+  - first:
+      213: 128947896743018634
+    second: player_crouch_94
+  - first:
+      213: -6096842347685253509
+    second: player_crouch_95
+  - first:
+      213: 6348118341970293738
+    second: player_crouch_96
+  - first:
+      213: -4315414900753709647
+    second: player_crouch_97
+  - first:
+      213: -3091230991688532423
+    second: player_crouch_98
+  - first:
+      213: -3638009898132761065
+    second: player_crouch_99
+  - first:
+      213: 1399492075083515998
+    second: player_crouch_100
+  - first:
+      213: 8894354140439392148
+    second: player_crouch_101
+  - first:
+      213: -37838959613734385
+    second: player_crouch_102
+  - first:
+      213: -4576841146290536481
+    second: player_crouch_103
+  - first:
+      213: -7843891488171586720
+    second: player_crouch_104
+  - first:
+      213: -7270547129342152772
+    second: player_crouch_105
+  - first:
+      213: -7464336335279941363
+    second: player_crouch_106
+  - first:
+      213: 554466148387135357
+    second: player_crouch_107
+  - first:
+      213: -5342627971447647232
+    second: player_crouch_108
+  - first:
+      213: 643343081091233755
+    second: player_crouch_109
+  - first:
+      213: -3585485240303255217
+    second: player_crouch_110
+  - first:
+      213: 7812414757599627874
+    second: player_crouch_111
+  - first:
+      213: 598834319427215891
+    second: player_crouch_112
+  - first:
+      213: -4216500114933529896
+    second: player_crouch_113
+  - first:
+      213: 7601342381434629714
+    second: player_crouch_114
+  - first:
+      213: 6371659804955722487
+    second: player_crouch_115
+  - first:
+      213: -4993100616271432912
+    second: player_crouch_116
+  - first:
+      213: 5492518683996440210
+    second: player_crouch_117
+  - first:
+      213: 2225251015956817426
+    second: player_crouch_118
+  - first:
+      213: -6938261273537944619
+    second: player_crouch_119
+  - first:
+      213: 2176997399897088884
+    second: player_crouch_120
+  - first:
+      213: -2701491404533511235
+    second: player_crouch_121
+  - first:
+      213: 6614210349938176530
+    second: player_crouch_122
+  - first:
+      213: -3563452219367288442
+    second: player_crouch_123
+  - first:
+      213: 3259904687803711352
+    second: player_crouch_124
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sneak_Down_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 985
+        width: 157
+        height: 206
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b4bb9925991a94a43bd21e837b7df068
+      internalID: 52917950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Down_1
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 980
+        width: 161
+        height: 211
+      alignment: 9
+      pivot: {x: 0.50621116, y: 0.009478673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 134dc08aced90f44f899fd3976a70ee7
+      internalID: -1156954931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Down_2
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 985
+        width: 162
+        height: 199
+      alignment: 9
+      pivot: {x: 0.5, y: 0.010050251}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d38acc81f43194f91b13b7e01f0da5
+      internalID: -1045848920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Down_3
+      rect:
+        serializedVersion: 2
+        x: 1014
+        y: 979
+        width: 163
+        height: 211
+      alignment: 9
+      pivot: {x: 0.5153374, y: 0.009478673}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1997d68e250867d4fbafc2af1fe21cf6
+      internalID: -621544771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_0
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 678
+        width: 166
+        height: 203
+      alignment: 9
+      pivot: {x: 0.61445785, y: 0.009852217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8597c325e9f6bf144beb99455140bdf2
+      internalID: 1960848455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_1
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 675
+        width: 174
+        height: 206
+      alignment: 9
+      pivot: {x: 0.58908045, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 900a1d8c29edda9489f57195887b7cbb
+      internalID: -645235505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_2
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 675
+        width: 171
+        height: 203
+      alignment: 9
+      pivot: {x: 0.625731, y: 0.009852217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4908d81a4028d9d47a2431369e8927fc
+      internalID: 85834642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Left_3
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 672
+        width: 174
+        height: 209
+      alignment: 9
+      pivot: {x: 0.6063218, y: 0.009569378}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc70b1b96d040d948a89e7d9a69474ba
+      internalID: -884031563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 364
+        width: 163
+        height: 206
+      alignment: 9
+      pivot: {x: 0.37730062, y: 0.009708738}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05e069ad8618f7a468d7ee21bdb7000d
+      internalID: -1504425251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_1
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 363
+        width: 167
+        height: 207
+      alignment: 9
+      pivot: {x: 0.4311377, y: 0.009661836}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f840a560d2433b54aa0e3b223409cb53
+      internalID: -2142421553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_2
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 362
+        width: 163
+        height: 204
+      alignment: 9
+      pivot: {x: 0.38957056, y: 0.009803922}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f7063a79bc1639499111ade93362258
+      internalID: 600901917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Right_3
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 359
+        width: 171
+        height: 210
+      alignment: 9
+      pivot: {x: 0.43274853, y: 0.00952381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a0d72d04e6846c46ab58ca8115e9624
+      internalID: 316638972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_0
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 44
+        width: 160
+        height: 209
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009569378}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2cb384aa1edf49b41b2b8148069e8467
+      internalID: 1806935830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_1
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 40
+        width: 169
+        height: 213
+      alignment: 9
+      pivot: {x: 0.5, y: 0.0093896715}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48412e1db0ea8d44a96045c11063d890
+      internalID: 1876547604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_2
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 42
+        width: 165
+        height: 203
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009852217}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 025026aca1e62fe42bee8276e9c15012
+      internalID: 282902366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_Up_3
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 35
+        width: 167
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5, y: 0.009259259}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70b4fd1af5c25be45ba423792e436dbb
+      internalID: -74139537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6e0aa539a9f86f9478786f0711b973c9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sneak_Down_0: 52917950
+      Sneak_Down_1: -1156954931
+      Sneak_Down_2: -1045848920
+      Sneak_Down_3: -621544771
+      Sneak_Left_0: 1960848455
+      Sneak_Left_1: -645235505
+      Sneak_Left_2: 85834642
+      Sneak_Left_3: -884031563
+      Sneak_Right_0: -1504425251
+      Sneak_Right_1: -2142421553
+      Sneak_Right_2: 600901917
+      Sneak_Right_3: 316638972
+      Sneak_Up_0: 1806935830
+      Sneak_Up_1: 1876547604
+      Sneak_Up_2: 282902366
+      Sneak_Up_3: -74139537
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

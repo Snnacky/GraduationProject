@@ -1,0 +1,740 @@
+fileFormatVersion: 2
+guid: 422ad84a53326554282e976885af2581
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5505665679532440692
+    second: player_walk_diagonal_0
+  - first:
+      213: -9155974566466909721
+    second: player_walk_diagonal_1
+  - first:
+      213: -2899296195858125867
+    second: player_walk_diagonal_2
+  - first:
+      213: 4577069012812236887
+    second: player_walk_diagonal_3
+  - first:
+      213: -135223135993135854
+    second: player_walk_diagonal_4
+  - first:
+      213: 7714732176053830279
+    second: player_walk_diagonal_5
+  - first:
+      213: 359451326141435550
+    second: player_walk_diagonal_6
+  - first:
+      213: 4893706449931362949
+    second: player_walk_diagonal_7
+  - first:
+      213: 1652681299529601083
+    second: player_walk_diagonal_8
+  - first:
+      213: 5589822460152456212
+    second: player_walk_diagonal_9
+  - first:
+      213: 2742041493737686007
+    second: player_walk_diagonal_10
+  - first:
+      213: 312941317335469905
+    second: player_walk_diagonal_11
+  - first:
+      213: 4549460804721759956
+    second: player_walk_diagonal_12
+  - first:
+      213: -7774774374501596864
+    second: player_walk_diagonal_13
+  - first:
+      213: -1844698459722344403
+    second: player_walk_diagonal_14
+  - first:
+      213: 3926059918177692517
+    second: player_walk_diagonal_15
+  - first:
+      213: 5839204335984192802
+    second: player_walk_diagonal_16
+  - first:
+      213: 7923547532326457253
+    second: player_walk_diagonal_17
+  - first:
+      213: -1583103965538592606
+    second: player_walk_diagonal_18
+  - first:
+      213: 4169219005944556044
+    second: player_walk_diagonal_19
+  - first:
+      213: -1175263364005506810
+    second: player_walk_diagonal_20
+  - first:
+      213: 8468135815684654033
+    second: player_walk_diagonal_21
+  - first:
+      213: 3163550350069728613
+    second: player_walk_diagonal_22
+  - first:
+      213: 8272130540988582017
+    second: player_walk_diagonal_23
+  - first:
+      213: 5422158915280319531
+    second: player_walk_diagonal_24
+  - first:
+      213: 4676040689319971437
+    second: player_walk_diagonal_25
+  - first:
+      213: -4120792577623729399
+    second: player_walk_diagonal_26
+  - first:
+      213: -3297559006724391125
+    second: player_walk_diagonal_27
+  - first:
+      213: 6943908362489538778
+    second: player_walk_diagonal_28
+  - first:
+      213: 8442254658844201805
+    second: player_walk_diagonal_29
+  - first:
+      213: -4649164971286540361
+    second: player_walk_diagonal_30
+  - first:
+      213: -4036811520425364998
+    second: player_walk_diagonal_31
+  - first:
+      213: 3655544388062588002
+    second: player_walk_diagonal_32
+  - first:
+      213: -2879594480252169910
+    second: player_walk_diagonal_33
+  - first:
+      213: -6138377354708296286
+    second: player_walk_diagonal_34
+  - first:
+      213: 4738255818845963819
+    second: player_walk_diagonal_35
+  - first:
+      213: -8766012710332161831
+    second: player_walk_diagonal_36
+  - first:
+      213: -4151838669322961790
+    second: player_walk_diagonal_37
+  - first:
+      213: 1233749751918436179
+    second: player_walk_diagonal_38
+  - first:
+      213: 2941088413994704210
+    second: player_walk_diagonal_39
+  - first:
+      213: 7086804473633044251
+    second: player_walk_diagonal_40
+  - first:
+      213: -1577894202697655671
+    second: player_walk_diagonal_41
+  - first:
+      213: -150922823834759283
+    second: player_walk_diagonal_42
+  - first:
+      213: -4595462022137103422
+    second: player_walk_diagonal_43
+  - first:
+      213: -3321307549114201212
+    second: player_walk_diagonal_44
+  - first:
+      213: 4452401650510726774
+    second: player_walk_diagonal_45
+  - first:
+      213: -3773200292558828363
+    second: player_walk_diagonal_46
+  - first:
+      213: 111378567352938714
+    second: player_walk_diagonal_47
+  - first:
+      213: 2738616436926505702
+    second: player_walk_diagonal_48
+  - first:
+      213: -1510102847329273038
+    second: player_walk_diagonal_49
+  - first:
+      213: 2014536160979326783
+    second: player_walk_diagonal_50
+  - first:
+      213: -5968417250962908359
+    second: player_walk_diagonal_51
+  - first:
+      213: -667659455069407600
+    second: player_walk_diagonal_52
+  - first:
+      213: -6550011631072713166
+    second: player_walk_diagonal_53
+  - first:
+      213: -5809957023268012746
+    second: player_walk_diagonal_54
+  - first:
+      213: -1309710474561045533
+    second: player_walk_diagonal_55
+  - first:
+      213: 4046957035367552148
+    second: player_walk_diagonal_56
+  - first:
+      213: -6090842913877479969
+    second: player_walk_diagonal_57
+  - first:
+      213: 3176223076797960447
+    second: player_walk_diagonal_58
+  - first:
+      213: 8297574553961290206
+    second: player_walk_diagonal_59
+  - first:
+      213: -8975622982186081699
+    second: player_walk_diagonal_60
+  - first:
+      213: 7246997168633781619
+    second: player_walk_diagonal_61
+  - first:
+      213: 1089192368117007969
+    second: player_walk_diagonal_62
+  - first:
+      213: 8294337152817590784
+    second: player_walk_diagonal_63
+  - first:
+      213: 498439061943531867
+    second: player_walk_diagonal_64
+  - first:
+      213: 2415746853786566594
+    second: player_walk_diagonal_65
+  - first:
+      213: 9197512534976401397
+    second: player_walk_diagonal_66
+  - first:
+      213: -804146680681678698
+    second: player_walk_diagonal_67
+  - first:
+      213: 4967200486572631286
+    second: player_walk_diagonal_68
+  - first:
+      213: -394931775539896328
+    second: player_walk_diagonal_69
+  - first:
+      213: 5492640723578308147
+    second: player_walk_diagonal_70
+  - first:
+      213: 1613023956749331865
+    second: player_walk_diagonal_71
+  - first:
+      213: 7412630554970121592
+    second: player_walk_diagonal_72
+  - first:
+      213: 5223739769459165045
+    second: player_walk_diagonal_73
+  - first:
+      213: 5266728004641458888
+    second: player_walk_diagonal_74
+  - first:
+      213: -7698804607496547376
+    second: player_walk_diagonal_75
+  - first:
+      213: -4449412016450394600
+    second: player_walk_diagonal_76
+  - first:
+      213: 5313265840316612267
+    second: player_walk_diagonal_77
+  - first:
+      213: -1820483521931993112
+    second: player_walk_diagonal_78
+  - first:
+      213: 5129559718603983922
+    second: player_walk_diagonal_79
+  - first:
+      213: 7517050848692751531
+    second: player_walk_diagonal_80
+  - first:
+      213: 45897410954977975
+    second: player_walk_diagonal_81
+  - first:
+      213: 3140873359290557263
+    second: player_walk_diagonal_82
+  - first:
+      213: 4322415016035889234
+    second: player_walk_diagonal_83
+  - first:
+      213: -8210733209135994417
+    second: player_walk_diagonal_84
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Walk_DownLeft_0
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 970
+        width: 132
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5113636, y: 0.008264462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adf92f4a2e2469942a75699d53585830
+      internalID: -470204577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_DownLeft_1
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 970
+        width: 143
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5174825, y: 0.008264462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0bfe348bc82f87c43be35256ac797010
+      internalID: 1527690681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_DownLeft_2
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 970
+        width: 131
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5152672, y: 0.008264462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e05aaa532e8f2fe469728a37db569eec
+      internalID: 2050702615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_DownLeft_3
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 970
+        width: 141
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5035461, y: 0.008264462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 174b7967f8949a4459d0046dc06a4be8
+      internalID: -2126003297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_DownRight_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 659
+        width: 135
+        height: 241
+      alignment: 9
+      pivot: {x: 0.45185184, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81cd13688c18f884695bfc2dc4cf3122
+      internalID: 1485734434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_DownRight_1
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 659
+        width: 138
+        height: 241
+      alignment: 9
+      pivot: {x: 0.4384058, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e5d9eb66e963d348a8a10d9def94cfe
+      internalID: 671797242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_DownRight_2
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 659
+        width: 134
+        height: 241
+      alignment: 9
+      pivot: {x: 0.46268657, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75e7f8e8730066942b34c08df670a3e2
+      internalID: -1179002775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_DownRight_3
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 659
+        width: 138
+        height: 241
+      alignment: 9
+      pivot: {x: 0.47826087, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd104cd7524cf054484eedbce14a8faa
+      internalID: -1027250653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_UpLeft_0
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 345
+        width: 131
+        height: 242
+      alignment: 9
+      pivot: {x: 0.49618322, y: 0.008264462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92b4db3900a7f904f866b054cdaaf7cc
+      internalID: 178459866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_UpLeft_1
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 346
+        width: 136
+        height: 241
+      alignment: 9
+      pivot: {x: 0.52205884, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b2f4b12af9fd2c47ada766f357309b2
+      internalID: 765433898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_UpLeft_2
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 345
+        width: 131
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008264462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b148fe9cf0b91a4ab94746e96f5fdfe
+      internalID: -153900673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_UpLeft_3
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 345
+        width: 134
+        height: 242
+      alignment: 9
+      pivot: {x: 0.51492536, y: 0.008264462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 407ecc980ac1b454faefd19098ba898e
+      internalID: 1755449638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_UpRight_0
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 33
+        width: 134
+        height: 241
+      alignment: 9
+      pivot: {x: 0.5, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b7c66f5654e465479bf191439bccbb6
+      internalID: -540181869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_UpRight_1
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 33
+        width: 134
+        height: 241
+      alignment: 9
+      pivot: {x: 0.48134327, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1284e583dbb8c4447b7ebd603b2be9e3
+      internalID: -1188987768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_UpRight_2
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 33
+        width: 134
+        height: 241
+      alignment: 9
+      pivot: {x: 0.49626866, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c7e26e7997862c418cfb449ba806c1f
+      internalID: 1690714179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walk_UpRight_3
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 33
+        width: 134
+        height: 241
+      alignment: 9
+      pivot: {x: 0.49626866, y: 0.008298756}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e120fc455e9a0c44ac2458d52e22db7
+      internalID: -1817496343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 61f319de48d3c8d45bfac103c57379a4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Walk_DownLeft_0: -470204577
+      Walk_DownLeft_1: 1527690681
+      Walk_DownLeft_2: 2050702615
+      Walk_DownLeft_3: -2126003297
+      Walk_DownRight_0: 1485734434
+      Walk_DownRight_1: 671797242
+      Walk_DownRight_2: -1179002775
+      Walk_DownRight_3: -1027250653
+      Walk_UpLeft_0: 178459866
+      Walk_UpLeft_1: 765433898
+      Walk_UpLeft_2: -153900673
+      Walk_UpLeft_3: 1755449638
+      Walk_UpRight_0: -540181869
+      Walk_UpRight_1: -1188987768
+      Walk_UpRight_2: 1690714179
+      Walk_UpRight_3: -1817496343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

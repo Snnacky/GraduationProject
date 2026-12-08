@@ -1,0 +1,3449 @@
+fileFormatVersion: 2
+guid: 6a2b6bf30f5ffed4dba236e961bcb495
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6719823465543770808
+    second: wall_tiles_0
+  - first:
+      213: 2686996851779110361
+    second: wall_tiles_1
+  - first:
+      213: 7201287770987287912
+    second: wall_tiles_2
+  - first:
+      213: -2830748708219922672
+    second: wall_tiles_3
+  - first:
+      213: -1166501059515638008
+    second: wall_tiles_4
+  - first:
+      213: 7717348517835184350
+    second: wall_tiles_5
+  - first:
+      213: 5464575873362746590
+    second: wall_tiles_6
+  - first:
+      213: 2047203421663743165
+    second: wall_tiles_7
+  - first:
+      213: -1569145934519593012
+    second: wall_tiles_8
+  - first:
+      213: 9040529369336354817
+    second: wall_tiles_9
+  - first:
+      213: 2985652390789577785
+    second: wall_tiles_10
+  - first:
+      213: 6787408217168276384
+    second: wall_tiles_11
+  - first:
+      213: 7552946800002807471
+    second: wall_tiles_12
+  - first:
+      213: -4783574072011163214
+    second: wall_tiles_13
+  - first:
+      213: 5920124081674486958
+    second: wall_tiles_14
+  - first:
+      213: 6058372786911526727
+    second: wall_tiles_15
+  - first:
+      213: -4483645493672949569
+    second: wall_tiles_16
+  - first:
+      213: 7461315749778703898
+    second: wall_tiles_17
+  - first:
+      213: -6729200897617074542
+    second: wall_tiles_18
+  - first:
+      213: -1058040796126403670
+    second: wall_tiles_19
+  - first:
+      213: 4474905463321207924
+    second: wall_tiles_20
+  - first:
+      213: -4250456636718837837
+    second: wall_tiles_21
+  - first:
+      213: -1485265811716220582
+    second: wall_tiles_22
+  - first:
+      213: 8178870553770173616
+    second: wall_tiles_23
+  - first:
+      213: 5308807012390464019
+    second: wall_tiles_24
+  - first:
+      213: -5762138757031926771
+    second: wall_tiles_25
+  - first:
+      213: 7426279117689470028
+    second: wall_tiles_26
+  - first:
+      213: 8207150011209552735
+    second: wall_tiles_27
+  - first:
+      213: 2594982349545614683
+    second: wall_tiles_28
+  - first:
+      213: 5299974763927905190
+    second: wall_tiles_29
+  - first:
+      213: -4218373370246501344
+    second: wall_tiles_30
+  - first:
+      213: 4899883133591504341
+    second: wall_tiles_31
+  - first:
+      213: -5789729975918286291
+    second: wall_tiles_32
+  - first:
+      213: 7527826145964620846
+    second: wall_tiles_33
+  - first:
+      213: -8401869385592839249
+    second: wall_tiles_34
+  - first:
+      213: -4546371861168866065
+    second: wall_tiles_35
+  - first:
+      213: -64371384526496425
+    second: wall_tiles_36
+  - first:
+      213: 3585267523109392719
+    second: wall_tiles_37
+  - first:
+      213: 7345657107097816877
+    second: wall_tiles_38
+  - first:
+      213: 7770142632057231738
+    second: wall_tiles_39
+  - first:
+      213: 8890957861466995096
+    second: wall_tiles_40
+  - first:
+      213: -9135979338996838098
+    second: wall_tiles_41
+  - first:
+      213: -2659499212093021299
+    second: wall_tiles_42
+  - first:
+      213: 8526873457988241167
+    second: wall_tiles_43
+  - first:
+      213: -8526697300078621709
+    second: wall_tiles_44
+  - first:
+      213: 4166747862993286711
+    second: wall_tiles_45
+  - first:
+      213: 4016951704232409242
+    second: wall_tiles_46
+  - first:
+      213: 6582754933243522669
+    second: wall_tiles_47
+  - first:
+      213: 2353770637127613606
+    second: wall_tiles_48
+  - first:
+      213: -3080111295073152696
+    second: wall_tiles_49
+  - first:
+      213: -7738832305302207191
+    second: wall_tiles_50
+  - first:
+      213: -2786195863472881074
+    second: wall_tiles_51
+  - first:
+      213: -5316878435590712203
+    second: wall_tiles_52
+  - first:
+      213: 674097599326087416
+    second: wall_tiles_53
+  - first:
+      213: 1411352261718524192
+    second: wall_tiles_54
+  - first:
+      213: 1791038584874185730
+    second: wall_tiles_55
+  - first:
+      213: 6372563526095733541
+    second: wall_tiles_56
+  - first:
+      213: 1658678266622496709
+    second: wall_tiles_57
+  - first:
+      213: 4434390787571341454
+    second: wall_tiles_58
+  - first:
+      213: -6900131166446989452
+    second: wall_tiles_59
+  - first:
+      213: 2280870646091833102
+    second: wall_tiles_60
+  - first:
+      213: 6300310073865935197
+    second: wall_tiles_61
+  - first:
+      213: -8689052284601628374
+    second: wall_tiles_62
+  - first:
+      213: 8078910188268536714
+    second: wall_tiles_63
+  - first:
+      213: -4928642798642537607
+    second: wall_tiles_64
+  - first:
+      213: 3553840617763090053
+    second: wall_tiles_65
+  - first:
+      213: -1871746627333879071
+    second: wall_tiles_66
+  - first:
+      213: 5410604063507147502
+    second: wall_tiles_67
+  - first:
+      213: -5209908235447528516
+    second: wall_tiles_68
+  - first:
+      213: -584576257829108356
+    second: wall_tiles_69
+  - first:
+      213: 5734279479377989637
+    second: wall_tiles_70
+  - first:
+      213: -845635908552326406
+    second: wall_tiles_71
+  - first:
+      213: -1900729788977595879
+    second: wall_tiles_72
+  - first:
+      213: 7557992383306037092
+    second: wall_tiles_73
+  - first:
+      213: 7784554860874517840
+    second: wall_tiles_74
+  - first:
+      213: -955390623446669939
+    second: wall_tiles_75
+  - first:
+      213: -5475134580098073468
+    second: wall_tiles_76
+  - first:
+      213: -5431436254912338310
+    second: wall_tiles_77
+  - first:
+      213: -4059490223130936272
+    second: wall_tiles_78
+  - first:
+      213: -5616490346997060284
+    second: wall_tiles_79
+  - first:
+      213: -783553622663603393
+    second: wall_tiles_80
+  - first:
+      213: 5675177489919302168
+    second: wall_tiles_81
+  - first:
+      213: 3855778667719983799
+    second: wall_tiles_82
+  - first:
+      213: 7505058385271795563
+    second: wall_tiles_83
+  - first:
+      213: -4921210280168997613
+    second: wall_tiles_84
+  - first:
+      213: -7702832315454077799
+    second: wall_tiles_85
+  - first:
+      213: -6659093932682493281
+    second: wall_tiles_86
+  - first:
+      213: 7624946896455363992
+    second: wall_tiles_87
+  - first:
+      213: -4805274879267989823
+    second: wall_tiles_88
+  - first:
+      213: -5826720976542374543
+    second: wall_tiles_89
+  - first:
+      213: 1398135907849700774
+    second: wall_tiles_90
+  - first:
+      213: -3324746157960870389
+    second: wall_tiles_91
+  - first:
+      213: -9078984246259562045
+    second: wall_tiles_92
+  - first:
+      213: 6411910539015888265
+    second: wall_tiles_93
+  - first:
+      213: 8662166510428770539
+    second: wall_tiles_94
+  - first:
+      213: -3155030064003780227
+    second: wall_tiles_95
+  - first:
+      213: 4986306640467727812
+    second: wall_tiles_96
+  - first:
+      213: -4212819419787819894
+    second: wall_tiles_97
+  - first:
+      213: 222383006598594414
+    second: wall_tiles_98
+  - first:
+      213: -6736934363688298849
+    second: wall_tiles_99
+  - first:
+      213: -3737111277313266716
+    second: wall_tiles_100
+  - first:
+      213: 6655140959393017140
+    second: wall_tiles_101
+  - first:
+      213: -6936259382094663676
+    second: wall_tiles_102
+  - first:
+      213: -2715074543472063149
+    second: wall_tiles_103
+  - first:
+      213: -783153769696995105
+    second: wall_tiles_104
+  - first:
+      213: 7908563570369794579
+    second: wall_tiles_105
+  - first:
+      213: -1906624473110040541
+    second: wall_tiles_106
+  - first:
+      213: -5245189174206053888
+    second: wall_tiles_107
+  - first:
+      213: 6086661296111151784
+    second: wall_tiles_108
+  - first:
+      213: -3821625718453789293
+    second: wall_tiles_109
+  - first:
+      213: -7586307301183655068
+    second: wall_tiles_110
+  - first:
+      213: 5183703606781032308
+    second: wall_tiles_111
+  - first:
+      213: -2784152119949233779
+    second: wall_tiles_112
+  - first:
+      213: 4905655080474117155
+    second: wall_tiles_113
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wall_tiles_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 964
+        width: 292
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b22219b6db914d50800000000000000
+      internalID: 6719823465543770808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_1
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1185
+        width: 32
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d503ee76612a4520800000000000000
+      internalID: 2686996851779110361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_2
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 1140
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865df0bd21d10f360800000000000000
+      internalID: 7201287770987287912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_3
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 827
+        width: 347
+        height: 390
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 017d72e3c0927b8d0800000000000000
+      internalID: -2830748708219922672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_4
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1142
+        width: 92
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80f147d7771cfcfe0800000000000000
+      internalID: -1166501059515638008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_5
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1092
+        width: 291
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed81475b697891b60800000000000000
+      internalID: 7717348517835184350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_6
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 1148
+        width: 97
+        height: 74
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcd4f3edc216db40800000000000000
+      internalID: 5464575873362746590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_7
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 1162
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc4b3b5aa0296c10800000000000000
+      internalID: 2047203421663743165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_8
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 1193
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc716341616493ae0800000000000000
+      internalID: -1569145934519593012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_9
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 1164
+        width: 51
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10897c80099667d70800000000000000
+      internalID: 9040529369336354817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_10
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 887
+        width: 254
+        height: 353
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93cfecfd70b2f6920800000000000000
+      internalID: 2985652390789577785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_11
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 922
+        width: 237
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0abe1e1ffc7b13e50800000000000000
+      internalID: 6787408217168276384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_12
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 1028
+        width: 48
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa6379de81571d860800000000000000
+      internalID: 7552946800002807471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_13
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 954
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b97109d9b45d9db0800000000000000
+      internalID: -4783574072011163214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_14
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 984
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea481727c71882250800000000000000
+      internalID: 5920124081674486958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_15
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 966
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f31c873f9a31450800000000000000
+      internalID: 6058372786911526727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_16
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 970
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb8c7dacd24e6c1c0800000000000000
+      internalID: -4483645493672949569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_17
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 980
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a164696842beb8760800000000000000
+      internalID: 7461315749778703898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_18
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 980
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2966b4bbf631d92a0800000000000000
+      internalID: -6729200897617074542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_19
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 915
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3a30d60851151f0800000000000000
+      internalID: -1058040796126403670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_20
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 968
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47427b05fce0a1e30800000000000000
+      internalID: 4474905463321207924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_21
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 902
+        width: 17
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bf0c2375385305c0800000000000000
+      internalID: -4250456636718837837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_22
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 903
+        width: 52
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a595f9f0d96436be0800000000000000
+      internalID: -1485265811716220582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_23
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 899
+        width: 47
+        height: 50
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4af556f6f218170800000000000000
+      internalID: 8178870553770173616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_24
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 933
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31ae2aab9dbaca940800000000000000
+      internalID: 5308807012390464019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_25
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 933
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04e9906455c800b0800000000000000
+      internalID: -5762138757031926771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_26
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 925
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c38cce2817f0760800000000000000
+      internalID: 7426279117689470028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_27
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 929
+        width: 35
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f531d7ca377a5e170800000000000000
+      internalID: 8207150011209552735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_28
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 933
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d2317b2ba330420800000000000000
+      internalID: 2594982349545614683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_29
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 918
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a32572a7fa4d8940800000000000000
+      internalID: 5299974763927905190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_30
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 911
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02c6d7805c35575c0800000000000000
+      internalID: -4218373370246501344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_31
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 921
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d546a2dfb1eff340800000000000000
+      internalID: 4899883133591504341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 592
+        width: 272
+        height: 296
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2aa5ff134fb6afa0800000000000000
+      internalID: -5789729975918286291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_33
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 602
+        width: 244
+        height: 286
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c7e11eef5387860800000000000000
+      internalID: 7527826145964620846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_34
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 597
+        width: 333
+        height: 303
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3628e0f40966b80800000000000000
+      internalID: -8401869385592839249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_35
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 594
+        width: 248
+        height: 297
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecb23641ea08e0c0800000000000000
+      internalID: -4546371861168866065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_36
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 835
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d199b119e4b1ff0800000000000000
+      internalID: -64371384526496425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_37
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 787
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f411ea311dd61c130800000000000000
+      internalID: 3585267523109392719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_38
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 789
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f836e483401f560800000000000000
+      internalID: 7345657107097816877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_39
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 793
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79d3ed4e8715db60800000000000000
+      internalID: 7770142632057231738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_40
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 682
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899f4b59117036b70800000000000000
+      internalID: 8890957861466995096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_41
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 618
+        width: 27
+        height: 68
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2119c7123b763180800000000000000
+      internalID: -9135979338996838098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_42
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 666
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83a3c6ae8f871bd0800000000000000
+      internalID: -2659499212093021299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_43
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 658
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0788149b3a855670800000000000000
+      internalID: 8526873457988241167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_44
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 586
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb08816bf51ba980800000000000000
+      internalID: -8526697300078621709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_45
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 632
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7363552ea1343d930800000000000000
+      internalID: 4166747862993286711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_46
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 604
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a983ca2da441fb730800000000000000
+      internalID: 4016951704232409242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_47
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 616
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e2e6f1cb4aa5b50800000000000000
+      internalID: 6582754933243522669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_48
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 594
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac7cb47ce54aa020800000000000000
+      internalID: 2353770637127613606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_49
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 606
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8411f74a81f3145d0800000000000000
+      internalID: -3080111295073152696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_50
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 607
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925052a35052a9490800000000000000
+      internalID: -7738832305302207191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_51
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 600
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e424903cf917559d0800000000000000
+      internalID: -2786195863472881074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_52
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 612
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5745eac9b37a636b0800000000000000
+      internalID: -5316878435590712203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_53
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 596
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f866cfe130ea5900800000000000000
+      internalID: 674097599326087416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_54
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 592
+        width: 34
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0214da48761269310800000000000000
+      internalID: 1411352261718524192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_55
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 272
+        width: 292
+        height: 327
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204b1768a1c0bd810800000000000000
+      internalID: 1791038584874185730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_56
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 584
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5230c8183c4ef6850800000000000000
+      internalID: 6372563526095733541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_57
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 521
+        width: 48
+        height: 81
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cfc1be681fc40710800000000000000
+      internalID: 1658678266622496709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_58
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 578
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8854784dee1a8d30800000000000000
+      internalID: 4434390787571341454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_59
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 264
+        width: 349
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f4358334fcd30a0800000000000000
+      internalID: -6900131166446989452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_60
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 276
+        width: 230
+        height: 306
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f5bee94c747af10800000000000000
+      internalID: 2280870646091833102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_61
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 497
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d591897b1a23f6750800000000000000
+      internalID: 6300310073865935197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_62
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 385
+        width: 11
+        height: 180
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a290685dbf84a6780800000000000000
+      internalID: -8689052284601628374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_63
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 144
+        width: 331
+        height: 446
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83c708230e0e1070800000000000000
+      internalID: 8078910188268536714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_64
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 484
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97bdf1adc71f99bb0800000000000000
+      internalID: -4928642798642537607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_65
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 487
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58eaf1a7637c15130800000000000000
+      internalID: 3553840617763090053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_66
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 451
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea8a300c583606e0800000000000000
+      internalID: -1871746627333879071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_67
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 401
+        width: 20
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeae0a9aab3561b40800000000000000
+      internalID: 5410604063507147502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_68
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 387
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb394c92010b2b7b0800000000000000
+      internalID: -5209908235447528516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_69
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 355
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7508ff9dfa23e7f0800000000000000
+      internalID: -584576257829108356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_70
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50013231ec0449f40800000000000000
+      internalID: 5734279479377989637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_71
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 324
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af28c6d1f92b344f0800000000000000
+      internalID: -845635908552326406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_72
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 300
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91abcf1d3504f95e0800000000000000
+      internalID: -1900729788977595879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_73
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 306
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4677016570263e860800000000000000
+      internalID: 7557992383306037092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_74
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 286
+        width: 16
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d47f0d66b480c60800000000000000
+      internalID: 7784554860874517840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_75
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 313
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85e8b33a45cdb2f0800000000000000
+      internalID: -955390623446669939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_76
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 262
+        width: 71
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48cfbcf9b1a6404b0800000000000000
+      internalID: -5475134580098073468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_77
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 295
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76a5cdc089af94b0800000000000000
+      internalID: -5431436254912338310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_78
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 272
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cfb11762bc9a7c0800000000000000
+      internalID: -4059490223130936272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_79
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 290
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d64de69c73e02b0800000000000000
+      internalID: -5616490346997060284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_80
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 294
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b5aa2b1224025f0800000000000000
+      internalID: -783553622663603393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_81
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 294
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81adee3dbd742ce40800000000000000
+      internalID: 5675177489919302168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_82
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 288
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b28afdf44a728530800000000000000
+      internalID: 3855778667719983799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_83
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 291
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f21b086d2572860800000000000000
+      internalID: 7505058385271795563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_84
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 291
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31db689e25954bbb0800000000000000
+      internalID: -4921210280168997613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_85
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 274
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994c5f802da0a1590800000000000000
+      internalID: -7702832315454077799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_86
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 280
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f92408089552693a0800000000000000
+      internalID: -6659093932682493281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_87
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 266
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d607abdc041d960800000000000000
+      internalID: 7624946896455363992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_88
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 254
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c69f1de4fb305db0800000000000000
+      internalID: -4805274879267989823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_89
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 249
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 175efd3a424532fa0800000000000000
+      internalID: -5826720976542374543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_90
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 246
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a58917533d276310800000000000000
+      internalID: 1398135907849700774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_91
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 35
+        width: 256
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06c56e0cf02cd1d0800000000000000
+      internalID: -3324746157960870389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_92
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 258
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c9c4583ee7f00280800000000000000
+      internalID: -9078984246259562045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_93
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 250
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98d10a9d9aeabf850800000000000000
+      internalID: 6411910539015888265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_94
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 0
+        width: 309
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be0546f0c82363870800000000000000
+      internalID: 8662166510428770539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_95
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 252
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7170637fd41734d0800000000000000
+      internalID: -3155030064003780227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 15
+        width: 290
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c5104e887be23540800000000000000
+      internalID: 4986306640467727812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_97
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 216
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a840ea4ee0f0985c0800000000000000
+      internalID: -4212819419787819894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_98
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 23
+        width: 206
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f74609a20161300800000000000000
+      internalID: 222383006598594414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_99
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 235
+        width: 111
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f969c39d3e99182a0800000000000000
+      internalID: -6736934363688298849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_100
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 224
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebe2a5e71d132cc0800000000000000
+      internalID: -3737111277313266716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_101
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 193
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43de5ce217fcb5c50800000000000000
+      internalID: 6655140959393017140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_102
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 184
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400f64487d47dbf90800000000000000
+      internalID: -6936259382094663676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_103
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 154
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d44a9761e125ad0800000000000000
+      internalID: -2715074543472063149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_104
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 101
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8d3b8bbcda125f0800000000000000
+      internalID: -783153769696995105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_105
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 63
+        width: 33
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3129c777aacd0cd60800000000000000
+      internalID: 7908563570369794579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_106
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 95
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 320b538b42f4a85e0800000000000000
+      internalID: -1906624473110040541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_107
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 99
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00249bb7c385537b0800000000000000
+      internalID: -5245189174206053888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_108
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 0
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aae2d6433a287450800000000000000
+      internalID: 6086661296111151784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_109
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 15
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d901b28abd6fac0800000000000000
+      internalID: -3821625718453789293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_110
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 66
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463fefb14b508b690800000000000000
+      internalID: -7586307301183655068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_111
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 20
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 477381747f630f740800000000000000
+      internalID: 5183703606781032308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_112
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8176c1e564bc59d0800000000000000
+      internalID: -2784152119949233779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wall_tiles_113
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 10
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324004eed43641440800000000000000
+      internalID: 4905655080474117155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_00
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1022
+        width: 234
+        height: 111
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 8, y: 39.960003, z: 8, w: 8}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31c44e8ee29fbef41b27563997a7d435
+      internalID: -19278499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_01
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 982
+        width: 91
+        height: 227
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 8, y: 48, z: 8, w: 8}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aee5d09a24620154f9244f6400b9b22d
+      internalID: -786827469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_02
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 1023
+        width: 229
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3346e74df774d8b438caf7e83fbee818
+      internalID: 999183420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_03
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 984
+        width: 80
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91a23725fe84b9d46acadf199a5fd532
+      internalID: 509583389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_04
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 683
+        width: 211
+        height: 193
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d26531d1bdd259347a7e47df5166ceac
+      internalID: 1836569468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_05
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 684
+        width: 211
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a4f18269683ed848b5618846250eabb
+      internalID: -1945207305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_06
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 684
+        width: 208
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b437ae165bd67ce4caca5ee234db7617
+      internalID: -44311867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_07
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 684
+        width: 205
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5fabcf48fe68147bfc2776a31e0cbd
+      internalID: -945595006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_08
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 370
+        width: 208
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e78d2acc6af1c044b76f2224b45fa16
+      internalID: -1236785071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_09
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 370
+        width: 205
+        height: 196
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e34e798c6ba13f84db2e7998fc8e58f2
+      internalID: -612765114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_10
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 370
+        width: 209
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b074baa41b4090646bf0cf6c446c38d2
+      internalID: 610632596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_11
+      rect:
+        serializedVersion: 2
+        x: 1002
+        y: 371
+        width: 207
+        height: 202
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f817fde21ddcee141a31d807b949a4b7
+      internalID: -2067000876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_12
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 55
+        width: 233
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1da499f78435a2a47a5f378d63e573da
+      internalID: 2119515592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_13
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 64
+        width: 230
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6959973fd3122e439a4aee70e405bae
+      internalID: -1773366861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_14
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 47
+        width: 228
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a20c7e48a55e2e945b5ebdf2ed062be0
+      internalID: -662021225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Walls_15
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 75
+        width: 144
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f64bf9680f30837419204053caab39f7
+      internalID: -1116932158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4eeb6a1260801fc47a8dbc91cb8c7476
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Walls_00: -19278499
+      Walls_01: -786827469
+      Walls_02: 999183420
+      Walls_03: 509583389
+      Walls_04: 1836569468
+      Walls_05: -1945207305
+      Walls_06: -44311867
+      Walls_07: -945595006
+      Walls_08: -1236785071
+      Walls_09: -612765114
+      Walls_10: 610632596
+      Walls_11: -2067000876
+      Walls_12: 2119515592
+      Walls_13: -1773366861
+      Walls_14: -662021225
+      Walls_15: -1116932158
+      wall_tiles_0: 6719823465543770808
+      wall_tiles_1: 2686996851779110361
+      wall_tiles_10: 2985652390789577785
+      wall_tiles_100: -3737111277313266716
+      wall_tiles_101: 6655140959393017140
+      wall_tiles_102: -6936259382094663676
+      wall_tiles_103: -2715074543472063149
+      wall_tiles_104: -783153769696995105
+      wall_tiles_105: 7908563570369794579
+      wall_tiles_106: -1906624473110040541
+      wall_tiles_107: -5245189174206053888
+      wall_tiles_108: 6086661296111151784
+      wall_tiles_109: -3821625718453789293
+      wall_tiles_11: 6787408217168276384
+      wall_tiles_110: -7586307301183655068
+      wall_tiles_111: 5183703606781032308
+      wall_tiles_112: -2784152119949233779
+      wall_tiles_113: 4905655080474117155
+      wall_tiles_12: 7552946800002807471
+      wall_tiles_13: -4783574072011163214
+      wall_tiles_14: 5920124081674486958
+      wall_tiles_15: 6058372786911526727
+      wall_tiles_16: -4483645493672949569
+      wall_tiles_17: 7461315749778703898
+      wall_tiles_18: -6729200897617074542
+      wall_tiles_19: -1058040796126403670
+      wall_tiles_2: 7201287770987287912
+      wall_tiles_20: 4474905463321207924
+      wall_tiles_21: -4250456636718837837
+      wall_tiles_22: -1485265811716220582
+      wall_tiles_23: 8178870553770173616
+      wall_tiles_24: 5308807012390464019
+      wall_tiles_25: -5762138757031926771
+      wall_tiles_26: 7426279117689470028
+      wall_tiles_27: 8207150011209552735
+      wall_tiles_28: 2594982349545614683
+      wall_tiles_29: 5299974763927905190
+      wall_tiles_3: -2830748708219922672
+      wall_tiles_30: -4218373370246501344
+      wall_tiles_31: 4899883133591504341
+      wall_tiles_32: -5789729975918286291
+      wall_tiles_33: 7527826145964620846
+      wall_tiles_34: -8401869385592839249
+      wall_tiles_35: -4546371861168866065
+      wall_tiles_36: -64371384526496425
+      wall_tiles_37: 3585267523109392719
+      wall_tiles_38: 7345657107097816877
+      wall_tiles_39: 7770142632057231738
+      wall_tiles_4: -1166501059515638008
+      wall_tiles_40: 8890957861466995096
+      wall_tiles_41: -9135979338996838098
+      wall_tiles_42: -2659499212093021299
+      wall_tiles_43: 8526873457988241167
+      wall_tiles_44: -8526697300078621709
+      wall_tiles_45: 4166747862993286711
+      wall_tiles_46: 4016951704232409242
+      wall_tiles_47: 6582754933243522669
+      wall_tiles_48: 2353770637127613606
+      wall_tiles_49: -3080111295073152696
+      wall_tiles_5: 7717348517835184350
+      wall_tiles_50: -7738832305302207191
+      wall_tiles_51: -2786195863472881074
+      wall_tiles_52: -5316878435590712203
+      wall_tiles_53: 674097599326087416
+      wall_tiles_54: 1411352261718524192
+      wall_tiles_55: 1791038584874185730
+      wall_tiles_56: 6372563526095733541
+      wall_tiles_57: 1658678266622496709
+      wall_tiles_58: 4434390787571341454
+      wall_tiles_59: -6900131166446989452
+      wall_tiles_6: 5464575873362746590
+      wall_tiles_60: 2280870646091833102
+      wall_tiles_61: 6300310073865935197
+      wall_tiles_62: -8689052284601628374
+      wall_tiles_63: 8078910188268536714
+      wall_tiles_64: -4928642798642537607
+      wall_tiles_65: 3553840617763090053
+      wall_tiles_66: -1871746627333879071
+      wall_tiles_67: 5410604063507147502
+      wall_tiles_68: -5209908235447528516
+      wall_tiles_69: -584576257829108356
+      wall_tiles_7: 2047203421663743165
+      wall_tiles_70: 5734279479377989637
+      wall_tiles_71: -845635908552326406
+      wall_tiles_72: -1900729788977595879
+      wall_tiles_73: 7557992383306037092
+      wall_tiles_74: 7784554860874517840
+      wall_tiles_75: -955390623446669939
+      wall_tiles_76: -5475134580098073468
+      wall_tiles_77: -5431436254912338310
+      wall_tiles_78: -4059490223130936272
+      wall_tiles_79: -5616490346997060284
+      wall_tiles_8: -1569145934519593012
+      wall_tiles_80: -783553622663603393
+      wall_tiles_81: 5675177489919302168
+      wall_tiles_82: 3855778667719983799
+      wall_tiles_83: 7505058385271795563
+      wall_tiles_84: -4921210280168997613
+      wall_tiles_85: -7702832315454077799
+      wall_tiles_86: -6659093932682493281
+      wall_tiles_87: 7624946896455363992
+      wall_tiles_88: -4805274879267989823
+      wall_tiles_89: -5826720976542374543
+      wall_tiles_9: 9040529369336354817
+      wall_tiles_90: 1398135907849700774
+      wall_tiles_91: -3324746157960870389
+      wall_tiles_92: -9078984246259562045
+      wall_tiles_93: 6411910539015888265
+      wall_tiles_94: 8662166510428770539
+      wall_tiles_95: -3155030064003780227
+      wall_tiles_96: 4986306640467727812
+      wall_tiles_97: -4212819419787819894
+      wall_tiles_98: 222383006598594414
+      wall_tiles_99: -6736934363688298849
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

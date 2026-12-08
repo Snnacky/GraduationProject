@@ -1,0 +1,896 @@
+fileFormatVersion: 2
+guid: b5cf081fb78e974448856881e21cd87d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3225501620887380353
+    second: device_icons_v2_0
+  - first:
+      213: -6910665095290714370
+    second: device_icons_v2_1
+  - first:
+      213: -2526262169241031019
+    second: device_icons_v2_2
+  - first:
+      213: 9154325024565837535
+    second: device_icons_v2_3
+  - first:
+      213: 5824499963331508807
+    second: device_icons_v2_4
+  - first:
+      213: -3088713765464185667
+    second: device_icons_v2_5
+  - first:
+      213: -7000763724180416590
+    second: device_icons_v2_6
+  - first:
+      213: 4839330717291588331
+    second: device_icons_v2_7
+  - first:
+      213: 5471193109116649309
+    second: device_icons_v2_8
+  - first:
+      213: 7723568756210853258
+    second: device_icons_v2_9
+  - first:
+      213: 7544908541701634165
+    second: device_icons_v2_10
+  - first:
+      213: 6420631823145078061
+    second: device_icons_v2_11
+  - first:
+      213: -2520085115825344074
+    second: device_icons_v2_12
+  - first:
+      213: -9121396274189472781
+    second: device_icons_v2_13
+  - first:
+      213: -6496411379540471557
+    second: device_icons_v2_14
+  - first:
+      213: 9168180586666323725
+    second: device_icons_v2_15
+  - first:
+      213: -8294362703773176884
+    second: device_icons_v2_16
+  - first:
+      213: -6199985847962994318
+    second: device_icons_v2_17
+  - first:
+      213: 5732564708958000047
+    second: device_icons_v2_18
+  - first:
+      213: -7617508521531529945
+    second: device_icons_v2_19
+  - first:
+      213: 2859480274152293378
+    second: device_icons_v2_20
+  - first:
+      213: 4549330732080536595
+    second: device_icons_v2_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: device_icons_v2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 819
+        width: 447
+        height: 395
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181607f72a843cc20800000000000000
+      internalID: 3225501620887380353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_1
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 827
+        width: 361
+        height: 395
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef68189c5b26810a0800000000000000
+      internalID: -6910665095290714370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_2
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1207
+        width: 75
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e61e811f9e0fcd0800000000000000
+      internalID: -2526262169241031019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_3
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 749
+        width: 389
+        height: 503
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde37bfab12ba0f70800000000000000
+      internalID: 9154325024565837535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_4
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 1051
+        width: 8
+        height: 109
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a76ac6bd7c4d050800000000000000
+      internalID: 5824499963331508807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 23
+        width: 371
+        height: 379
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4e5ace13fa225d0800000000000000
+      internalID: -3088713765464185667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_6
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 443
+        width: 343
+        height: 344
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b719c70c7a48de90800000000000000
+      internalID: -7000763724180416590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_7
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 387
+        width: 459
+        height: 403
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea2dc2c5a1c82340800000000000000
+      internalID: 4839330717291588331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_8
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 401
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5f767625259deb40800000000000000
+      internalID: 5471193109116649309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_9
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 328
+        width: 329
+        height: 460
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85e040dcd0af2b60800000000000000
+      internalID: 7723568756210853258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_10
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 469
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578bfe21856e4b860800000000000000
+      internalID: 7544908541701634165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_11
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 409
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d812c00aaaa1950800000000000000
+      internalID: 6420631823145078061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_12
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 401
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b13b7b60fbd60dd0800000000000000
+      internalID: -2520085115825344074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_13
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 382
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb6d557a6a4a6180800000000000000
+      internalID: -9121396274189472781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_14
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 391
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf05faf054c18d5a0800000000000000
+      internalID: -6496411379540471557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_15
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 389
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0fe0e02babeb3f70800000000000000
+      internalID: 9168180586666323725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_16
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 385
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccbe95bf01184ec80800000000000000
+      internalID: -8294362703773176884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_17
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 71
+        width: 333
+        height: 295
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27977bf58b935f9a0800000000000000
+      internalID: -6199985847962994318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_18
+      rect:
+        serializedVersion: 2
+        x: 1119
+        y: 359
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa3d169fa392e8f40800000000000000
+      internalID: 5732564708958000047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_19
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 361
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7252a94eb5c294690800000000000000
+      internalID: -7617508521531529945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_20
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 21
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204851fb82aeea720800000000000000
+      internalID: 2859480274152293378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: device_icons_v2_21
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 0
+        width: 409
+        height: 353
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c9d6b8238722f30800000000000000
+      internalID: 4549330732080536595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_00
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 861
+        width: 285
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8bf4c81b36938249b5d28510e3f0001
+      internalID: 1404765399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_01
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 852
+        width: 180
+        height: 322
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: db1a68aeed58c9545a66dbe36f531565
+      internalID: 279458000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_02
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 861
+        width: 310
+        height: 313
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5f9fd5f4ee98ac4ea2c6f8638d3f89a
+      internalID: -1672815213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_03
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 460
+        width: 234
+        height: 324
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f667d6ac0c418aa4e8cc227fb37ab1b9
+      internalID: 1132441934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_04
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 481
+        width: 330
+        height: 293
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 502b5be27fc62bc46ae47772e7a42402
+      internalID: -171420346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_05
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 475
+        width: 238
+        height: 305
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9edd8e70dca85864d8e08351c53dad9e
+      internalID: 1976760429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_06
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 77
+        width: 278
+        height: 287
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 693a5ff607d3adc4583d0ce779b4bc1c
+      internalID: 769851488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_07
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 77
+        width: 251
+        height: 287
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f4c728eabdd5b745be958563156b2ee
+      internalID: -814905896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DeviceIcons_08
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 90
+        width: 288
+        height: 260
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5587235a60852b5438a25b8cf791637f
+      internalID: -652708681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4f6966fa350e21d49a7f15fcd656a85f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DeviceIcons_00: 1404765399
+      DeviceIcons_01: 279458000
+      DeviceIcons_02: -1672815213
+      DeviceIcons_03: 1132441934
+      DeviceIcons_04: -171420346
+      DeviceIcons_05: 1976760429
+      DeviceIcons_06: 769851488
+      DeviceIcons_07: -814905896
+      DeviceIcons_08: -652708681
+      device_icons_v2_0: 3225501620887380353
+      device_icons_v2_1: -6910665095290714370
+      device_icons_v2_10: 7544908541701634165
+      device_icons_v2_11: 6420631823145078061
+      device_icons_v2_12: -2520085115825344074
+      device_icons_v2_13: -9121396274189472781
+      device_icons_v2_14: -6496411379540471557
+      device_icons_v2_15: 9168180586666323725
+      device_icons_v2_16: -8294362703773176884
+      device_icons_v2_17: -6199985847962994318
+      device_icons_v2_18: 5732564708958000047
+      device_icons_v2_19: -7617508521531529945
+      device_icons_v2_2: -2526262169241031019
+      device_icons_v2_20: 2859480274152293378
+      device_icons_v2_21: 4549330732080536595
+      device_icons_v2_3: 9154325024565837535
+      device_icons_v2_4: 5824499963331508807
+      device_icons_v2_5: -3088713765464185667
+      device_icons_v2_6: -7000763724180416590
+      device_icons_v2_7: 4839330717291588331
+      device_icons_v2_8: 5471193109116649309
+      device_icons_v2_9: 7723568756210853258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0effca4040ac0e347b099020b8c49a7b, type: 3}
+  m_Name: GuardSettings
+  m_EditorClassIdentifier: 
+  PatrolSpeed: 1.6
+  ChaseSpeed: 3.4
+  ViewDistance: 4
+  ViewAngle: 100
+  ConfirmDuration: 0.3
+  CaptureDuration: 0.25
+  CaptureDistance: 0.65
+  SearchDuration: 6
+  SenseInterval: 0.05
+  RepathInterval: 0.3
+  Radius: 0.22
+  CellSize: 0.5
+  Bounds:
+    serializedVersion: 2
+    x: -11.5
+    y: -6.5
+    width: 23
+    height: 13
+  ObstacleMask:
+    serializedVersion: 2
+    m_Bits: 513

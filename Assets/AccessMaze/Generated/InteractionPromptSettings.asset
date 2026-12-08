@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e951d6e8b69342a47b326fd2f3f8e02c, type: 3}
+  m_Name: InteractionPromptSettings
+  m_EditorClassIdentifier: 
+  WorldOffset: {x: 0, y: 0.9, z: 0}
+  ScreenOffset: {x: 24, y: 8}
+  Size: {x: 238, y: 52}
+  KeySize: 36
+  EdgePadding: 12
+  FontSize: 19
+  FramesPerSecond: 8
+  PressDepth: 3
+  Background: {r: 0.035, g: 0.065, b: 0.09, a: 0.96}
+  Accent: {r: 0.22, g: 0.85, b: 0.91, a: 1}
+  KeyBackground: {r: 0.09, g: 0.23, b: 0.29, a: 1}
+  TextColor: {r: 0.83, g: 0.91, b: 0.94, a: 1}

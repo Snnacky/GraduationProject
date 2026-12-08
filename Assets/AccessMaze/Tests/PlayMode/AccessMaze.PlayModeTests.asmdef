@@ -1,0 +1,6 @@
+{
+  "name": "AccessMaze.PlayModeTests",
+  "references": ["AccessMaze.Runtime", "Unity.InputSystem", "UnityEngine.UI"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

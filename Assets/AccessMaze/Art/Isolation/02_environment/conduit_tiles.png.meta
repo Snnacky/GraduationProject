@@ -1,0 +1,1473 @@
+fileFormatVersion: 2
+guid: a7139b78c7f66bf4284c4c35ac873ddb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1084713285093482872
+    second: conduit_tiles_0
+  - first:
+      213: -6409463042810222973
+    second: conduit_tiles_1
+  - first:
+      213: -4257022434014012771
+    second: conduit_tiles_2
+  - first:
+      213: -8398252184314394430
+    second: conduit_tiles_3
+  - first:
+      213: 8254854850354794115
+    second: conduit_tiles_4
+  - first:
+      213: 2178227327208742792
+    second: conduit_tiles_5
+  - first:
+      213: 7891594110874819985
+    second: conduit_tiles_6
+  - first:
+      213: -5138941401616815204
+    second: conduit_tiles_7
+  - first:
+      213: 3323720777887581889
+    second: conduit_tiles_8
+  - first:
+      213: 1273663814600672971
+    second: conduit_tiles_9
+  - first:
+      213: -8437952626152112497
+    second: conduit_tiles_10
+  - first:
+      213: -7124226990120574076
+    second: conduit_tiles_11
+  - first:
+      213: 3231813094244479152
+    second: conduit_tiles_12
+  - first:
+      213: 5023551331848171111
+    second: conduit_tiles_13
+  - first:
+      213: -5056322656290211307
+    second: conduit_tiles_14
+  - first:
+      213: -1848763744475406057
+    second: conduit_tiles_15
+  - first:
+      213: 3812572468204763827
+    second: conduit_tiles_16
+  - first:
+      213: -5357548933946950608
+    second: conduit_tiles_17
+  - first:
+      213: 8886830884064703390
+    second: conduit_tiles_18
+  - first:
+      213: 6786807784976230920
+    second: conduit_tiles_19
+  - first:
+      213: -1115964946952369956
+    second: conduit_tiles_20
+  - first:
+      213: 7006049983563968852
+    second: conduit_tiles_21
+  - first:
+      213: 6343300203125893310
+    second: conduit_tiles_22
+  - first:
+      213: 2650571850772183387
+    second: conduit_tiles_23
+  - first:
+      213: 2203213470373872692
+    second: conduit_tiles_24
+  - first:
+      213: 5686887178833389033
+    second: conduit_tiles_25
+  - first:
+      213: 5951123507865844
+    second: conduit_tiles_26
+  - first:
+      213: 1682571226059426051
+    second: conduit_tiles_27
+  - first:
+      213: 7097583323319145735
+    second: conduit_tiles_28
+  - first:
+      213: -8318979658654283657
+    second: conduit_tiles_29
+  - first:
+      213: -8941778038975040782
+    second: conduit_tiles_30
+  - first:
+      213: 3515490040165180378
+    second: conduit_tiles_31
+  - first:
+      213: 4680857252227024903
+    second: conduit_tiles_32
+  - first:
+      213: -8967252075251928759
+    second: conduit_tiles_33
+  - first:
+      213: 2855740040993320842
+    second: conduit_tiles_34
+  - first:
+      213: -3309949984543202262
+    second: conduit_tiles_35
+  - first:
+      213: 3219378002349344544
+    second: conduit_tiles_36
+  - first:
+      213: 2336625248597735357
+    second: conduit_tiles_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: conduit_tiles_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1195
+        width: 82
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871e4295cfcad0f00800000000000000
+      internalID: 1084713285093482872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_1
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 897
+        width: 233
+        height: 302
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3866d4442530d07a0800000000000000
+      internalID: -6409463042810222973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_2
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 911
+        width: 389
+        height: 327
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ad9b3a6a40ce4c0800000000000000
+      internalID: -4257022434014012771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_3
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 891
+        width: 246
+        height: 317
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8cacb522a637b80800000000000000
+      internalID: -8398252184314394430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_4
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 1197
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38ecec310c22f8270800000000000000
+      internalID: 8254854850354794115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_5
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1181
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f535e963e9a3e10800000000000000
+      internalID: 2178227327208742792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_6
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1170
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d124a4803948d60800000000000000
+      internalID: 7891594110874819985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_7
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 889
+        width: 246
+        height: 270
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9be413c500dea8b0800000000000000
+      internalID: -5138941401616815204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_8
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1114
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6039a007a302e20800000000000000
+      internalID: 3323720777887581889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_9
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1048
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6ca80cd76fca110800000000000000
+      internalID: 1273663814600672971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_10
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 939
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8ef0aeeace56ea80800000000000000
+      internalID: -8437952626152112497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_11
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 948
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483ec9a5c49a12d90800000000000000
+      internalID: -7124226990120574076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_12
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 891
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b0f5e6e2e4b9dc20800000000000000
+      internalID: 3231813094244479152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_13
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 929
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76e20c5025d37b540800000000000000
+      internalID: 5023551331848171111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_14
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 903
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51aff0a655554d9b0800000000000000
+      internalID: -5056322656290211307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_15
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 899
+        width: 22
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7112ce86b2fd756e0800000000000000
+      internalID: -1848763744475406057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_16
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 673
+        width: 199
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba77cfb57af8e430800000000000000
+      internalID: 3812572468204763827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_17
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 548
+        width: 251
+        height: 338
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03cb15d41a926a5b0800000000000000
+      internalID: -5357548933946950608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_18
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 586
+        width: 367
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93b5a7ca9d545b70800000000000000
+      internalID: 8886830884064703390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_19
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 867
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a2d5ee8b59f2e50800000000000000
+      internalID: 6786807784976230920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_20
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 771
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8cd1b1bcb4380f0800000000000000
+      internalID: -1115964946952369956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_21
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 689
+        width: 10
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45136f4275d7a3160800000000000000
+      internalID: 7006049983563968852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_22
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 555
+        width: 258
+        height: 297
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb86bfe2dede70850800000000000000
+      internalID: 6343300203125893310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_23
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 644
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59fce01e09b8c420800000000000000
+      internalID: 2650571850772183387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 337
+        width: 290
+        height: 276
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4348df96af2639e10800000000000000
+      internalID: 2203213470373872692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_25
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 593
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5661c32c1ebee40800000000000000
+      internalID: 5686887178833389033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_26
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 246
+        width: 256
+        height: 347
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f863bae384251000800000000000000
+      internalID: 5951123507865844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_27
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 239
+        width: 230
+        height: 349
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 309c09e8d91b95710800000000000000
+      internalID: 1682571226059426051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_28
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 328
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7059c2e8d6eaf7260800000000000000
+      internalID: 7097583323319145735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_29
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 184
+        width: 162
+        height: 359
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7780638831c0d8c80800000000000000
+      internalID: -8318979658654283657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_30
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 300
+        width: 138
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f2f086cf3c68e380800000000000000
+      internalID: -8941778038975040782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_31
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 32
+        width: 255
+        height: 255
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3287fc09789c030800000000000000
+      internalID: 3515490040165180378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_32
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 0
+        width: 238
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7088d43eedeb5f040800000000000000
+      internalID: 4680857252227024903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_33
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 243
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94179338fbbed8380800000000000000
+      internalID: -8967252075251928759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_34
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 17
+        width: 258
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f244adf60a1a720800000000000000
+      internalID: 2855740040993320842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_35
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 63
+        width: 234
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a242ef2a602b012d0800000000000000
+      internalID: -3309949984543202262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_36
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 39
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0274db37c378dac20800000000000000
+      internalID: 3219378002349344544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: conduit_tiles_37
+      rect:
+        serializedVersion: 2
+        x: 1105
+        y: 65
+        width: 74
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db770eb984c5d6020800000000000000
+      internalID: 2336625248597735357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_00
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 997
+        width: 202
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2e3351a0f86cef4dac20f466dd5dc9a
+      internalID: 137626381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_01
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 963
+        width: 140
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62c7f19f40c504d4798ab22ef2b96ea3
+      internalID: 810607198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_02
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 962
+        width: 194
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73833bbf72563054ea7bf60eae2d639b
+      internalID: -1624699072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_03
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 963
+        width: 193
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dcdea6e598e6774b9a058e21d246120
+      internalID: 1243959454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_04
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 677
+        width: 193
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8f07ae7fdf6f144ab33645927b4eba
+      internalID: -1647924147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_05
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 677
+        width: 193
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 268df97e91f6e5349877c2a91cea5848
+      internalID: -191559177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_06
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 667
+        width: 238
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7825f0c5cc09bb34abc442b98cafd11c
+      internalID: 1763117845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_07
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 655
+        width: 233
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e3c7ee77dc2371459b528bf8919cb7c
+      internalID: -1947639202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_08
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 340
+        width: 195
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f33b2dcdd8acdec4f947d4d2cd51ecb6
+      internalID: 690368825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_09
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 340
+        width: 194
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8d6a311216608a42bc02eeb75ea88a6
+      internalID: 1642998115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_10
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 339
+        width: 245
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0d05e2a140f981448a8518de086eb08
+      internalID: -1049996206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_11
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 378
+        width: 256
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cab0b291a76b996438907f285e5d7bc5
+      internalID: -715278260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_12
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 40
+        width: 138
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efff7e41ea6c2df4b92a44438f55101f
+      internalID: 563143663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_13
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 40
+        width: 143
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1384ca61eb147f94194ef1a8fa870b56
+      internalID: 1166720849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_14
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 69
+        width: 183
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 727ef80e694ba0a4ca0da89f6d45638f
+      internalID: -605826121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Conduits_15
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 69
+        width: 183
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce4d5c0b0efa92e42b48a872584201c0
+      internalID: 1009462723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5db339657a79fae4d80dadd8919c7103
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Conduits_00: 137626381
+      Conduits_01: 810607198
+      Conduits_02: -1624699072
+      Conduits_03: 1243959454
+      Conduits_04: -1647924147
+      Conduits_05: -191559177
+      Conduits_06: 1763117845
+      Conduits_07: -1947639202
+      Conduits_08: 690368825
+      Conduits_09: 1642998115
+      Conduits_10: -1049996206
+      Conduits_11: -715278260
+      Conduits_12: 563143663
+      Conduits_13: 1166720849
+      Conduits_14: -605826121
+      Conduits_15: 1009462723
+      conduit_tiles_0: 1084713285093482872
+      conduit_tiles_1: -6409463042810222973
+      conduit_tiles_10: -8437952626152112497
+      conduit_tiles_11: -7124226990120574076
+      conduit_tiles_12: 3231813094244479152
+      conduit_tiles_13: 5023551331848171111
+      conduit_tiles_14: -5056322656290211307
+      conduit_tiles_15: -1848763744475406057
+      conduit_tiles_16: 3812572468204763827
+      conduit_tiles_17: -5357548933946950608
+      conduit_tiles_18: 8886830884064703390
+      conduit_tiles_19: 6786807784976230920
+      conduit_tiles_2: -4257022434014012771
+      conduit_tiles_20: -1115964946952369956
+      conduit_tiles_21: 7006049983563968852
+      conduit_tiles_22: 6343300203125893310
+      conduit_tiles_23: 2650571850772183387
+      conduit_tiles_24: 2203213470373872692
+      conduit_tiles_25: 5686887178833389033
+      conduit_tiles_26: 5951123507865844
+      conduit_tiles_27: 1682571226059426051
+      conduit_tiles_28: 7097583323319145735
+      conduit_tiles_29: -8318979658654283657
+      conduit_tiles_3: -8398252184314394430
+      conduit_tiles_30: -8941778038975040782
+      conduit_tiles_31: 3515490040165180378
+      conduit_tiles_32: 4680857252227024903
+      conduit_tiles_33: -8967252075251928759
+      conduit_tiles_34: 2855740040993320842
+      conduit_tiles_35: -3309949984543202262
+      conduit_tiles_36: 3219378002349344544
+      conduit_tiles_37: 2336625248597735357
+      conduit_tiles_4: 8254854850354794115
+      conduit_tiles_5: 2178227327208742792
+      conduit_tiles_6: 7891594110874819985
+      conduit_tiles_7: -5138941401616815204
+      conduit_tiles_8: 3323720777887581889
+      conduit_tiles_9: 1273663814600672971
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,475 @@
+fileFormatVersion: 2
+guid: 234eab18d4c5dc2449e9eff536b40748
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6416021323787843121
+    second: exit_checkpoint_0
+  - first:
+      213: 4061462763820906577
+    second: exit_checkpoint_1
+  - first:
+      213: 4293999862777361298
+    second: exit_checkpoint_2
+  - first:
+      213: -975287397857902922
+    second: exit_checkpoint_3
+  - first:
+      213: 4709651567192130584
+    second: exit_checkpoint_4
+  - first:
+      213: -7262864653718507469
+    second: exit_checkpoint_5
+  - first:
+      213: 6303736507607337060
+    second: exit_checkpoint_6
+  - first:
+      213: -3901679207419774370
+    second: exit_checkpoint_7
+  - first:
+      213: -3622557938794455746
+    second: exit_checkpoint_8
+  - first:
+      213: -5427668337325491338
+    second: exit_checkpoint_9
+  - first:
+      213: -2823131999272105547
+    second: exit_checkpoint_10
+  - first:
+      213: -7463176299871356487
+    second: exit_checkpoint_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: exit_checkpoint_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 191
+        width: 638
+        height: 1017
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc94b4c7996b5f6a0800000000000000
+      internalID: -6416021323787843121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_1
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 972
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 158750a7dd63d5830800000000000000
+      internalID: 4061462763820906577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_2
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 49
+        width: 544
+        height: 1137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293bb66ef1a579b30800000000000000
+      internalID: 4293999862777361298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_3
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 938
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6beb3c867451772f0800000000000000
+      internalID: -975287397857902922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_4
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 918
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8144956c52b0c5140800000000000000
+      internalID: 4709651567192130584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_5
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 915
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3303e57e31f153b90800000000000000
+      internalID: -7262864653718507469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_6
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 915
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468c89d74fe5b7750800000000000000
+      internalID: 6303736507607337060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_7
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 914
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5a773ece637ad9c0800000000000000
+      internalID: -3901679207419774370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_8
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 915
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d92ef6fb61abdc0800000000000000
+      internalID: -3622557938794455746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_9
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 899
+        width: 30
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b341b776c0da4b0800000000000000
+      internalID: -5427668337325491338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_10
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 761
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9095d776832d8d0800000000000000
+      internalID: -2823131999272105547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: exit_checkpoint_11
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 666
+        width: 27
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9bd0662b87d6890800000000000000
+      internalID: -7463176299871356487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exit_Inactive
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 392
+        width: 462
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f984dbe82a1b0b84c88c240c2bdef87e
+      internalID: 1441706127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Exit_Active
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 391
+        width: 462
+        height: 448
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aba87c6f60a2276458a4d895ab7292be
+      internalID: -1512631081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2e653292e937c8647b80a67146fb1d07
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Exit_Active: -1512631081
+      Exit_Inactive: 1441706127
+      exit_checkpoint_0: -6416021323787843121
+      exit_checkpoint_1: 4061462763820906577
+      exit_checkpoint_10: -2823131999272105547
+      exit_checkpoint_11: -7463176299871356487
+      exit_checkpoint_2: 4293999862777361298
+      exit_checkpoint_3: -975287397857902922
+      exit_checkpoint_4: 4709651567192130584
+      exit_checkpoint_5: -7262864653718507469
+      exit_checkpoint_6: 6303736507607337060
+      exit_checkpoint_7: -3901679207419774370
+      exit_checkpoint_8: -3622557938794455746
+      exit_checkpoint_9: -5427668337325491338
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,22 @@
+{
+  "name": "AccessMaze.EditModeTests",
+  "rootNamespace": "AccessMaze.Tests",
+  "references": [
+    "AccessMaze.Runtime",
+    "AccessMaze.Editor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": false,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false,
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

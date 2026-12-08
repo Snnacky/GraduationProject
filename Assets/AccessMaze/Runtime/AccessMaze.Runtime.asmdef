@@ -1,0 +1,6 @@
+{
+  "name": "AccessMaze.Runtime",
+  "rootNamespace": "AccessMaze",
+  "references": ["Unity.InputSystem", "UnityEngine.UI"],
+  "autoReferenced": true
+}

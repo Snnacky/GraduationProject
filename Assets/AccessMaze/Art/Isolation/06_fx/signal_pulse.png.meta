@@ -1,0 +1,911 @@
+fileFormatVersion: 2
+guid: c53cad96bd8864648b85f6707308af35
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6276160252210283113
+    second: signal_pulse_0
+  - first:
+      213: 432256417839686519
+    second: signal_pulse_1
+  - first:
+      213: 5291063908670079145
+    second: signal_pulse_2
+  - first:
+      213: -8299132858802122305
+    second: signal_pulse_3
+  - first:
+      213: -1909035319809300279
+    second: signal_pulse_4
+  - first:
+      213: -4957524477029524049
+    second: signal_pulse_5
+  - first:
+      213: -6354158785343810664
+    second: signal_pulse_6
+  - first:
+      213: 8372347233942057391
+    second: signal_pulse_7
+  - first:
+      213: 6999464956770521666
+    second: signal_pulse_8
+  - first:
+      213: -8397741822697779988
+    second: signal_pulse_9
+  - first:
+      213: 514624473054373769
+    second: signal_pulse_10
+  - first:
+      213: -5622600198197291207
+    second: signal_pulse_11
+  - first:
+      213: -7943652970440728442
+    second: signal_pulse_12
+  - first:
+      213: 6283996748129667807
+    second: signal_pulse_13
+  - first:
+      213: 1215034040678946307
+    second: signal_pulse_14
+  - first:
+      213: -2934460647344673985
+    second: signal_pulse_15
+  - first:
+      213: -8443418631496308577
+    second: signal_pulse_16
+  - first:
+      213: 5713818794475146349
+    second: signal_pulse_17
+  - first:
+      213: 3488642273708537023
+    second: signal_pulse_18
+  - first:
+      213: 139442945480219966
+    second: signal_pulse_19
+  - first:
+      213: -3522762803992060277
+    second: signal_pulse_20
+  - first:
+      213: -49903555453786366
+    second: signal_pulse_21
+  - first:
+      213: 8922864636835182598
+    second: signal_pulse_22
+  - first:
+      213: 5014949777787199681
+    second: signal_pulse_23
+  - first:
+      213: 1331536303316667737
+    second: signal_pulse_24
+  - first:
+      213: 3078602617539563372
+    second: signal_pulse_25
+  - first:
+      213: -7893215082769722076
+    second: signal_pulse_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: signal_pulse_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 87
+        width: 534
+        height: 549
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9628b623f76691750800000000000000
+      internalID: 6276160252210283113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_1
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 457
+        width: 446
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773a73dfbeeaff500800000000000000
+      internalID: 432256417839686519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_2
+      rect:
+        serializedVersion: 2
+        x: 1213
+        y: 489
+        width: 293
+        height: 227
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a08b287792ad6940800000000000000
+      internalID: 5291063908670079145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_3
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 457
+        width: 448
+        height: 229
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb1d357b2ae83dc80800000000000000
+      internalID: -8299132858802122305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_4
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 451
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8a71bbd7eb185e0800000000000000
+      internalID: -1909035319809300279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_5
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 449
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fadd95511c5533bb0800000000000000
+      internalID: -4957524477029524049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_6
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 200
+        width: 234
+        height: 264
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8939721204e71d7a0800000000000000
+      internalID: -6354158785343810664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_7
+      rect:
+        serializedVersion: 2
+        x: 1240
+        y: 232
+        width: 277
+        height: 253
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1375f537d803470800000000000000
+      internalID: 8372347233942057391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_8
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 345
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2421a1e1b48132160800000000000000
+      internalID: 6999464956770521666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_9
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 295
+        width: 139
+        height: 135
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec48ae2e4a357b80800000000000000
+      internalID: -8397741822697779988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_10
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 347
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987e02d4b30542700800000000000000
+      internalID: 514624473054373769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_11
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 347
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937d868d8e288f1b0800000000000000
+      internalID: -5622600198197291207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_12
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 347
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68067ede5b972c190800000000000000
+      internalID: -7943652970440728442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_13
+      rect:
+        serializedVersion: 2
+        x: 1197
+        y: 336
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fda8af59fbd353750800000000000000
+      internalID: 6283996748129667807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_14
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 345
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3061da0c50bacd010800000000000000
+      internalID: 1215034040678946307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_15
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 286
+        width: 149
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b68a3b693b647d0800000000000000
+      internalID: -2934460647344673985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_16
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 347
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f986fb36d73f2da80800000000000000
+      internalID: -8443418631496308577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_17
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 89
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6c44a3abef8b4f40800000000000000
+      internalID: 5713818794475146349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_18
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 235
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4fec01aa52a6030800000000000000
+      internalID: 3488642273708537023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_19
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 67
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d58cfbe966fe100800000000000000
+      internalID: 139442945480219966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_20
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 66
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e1818e4e1ac1fc0800000000000000
+      internalID: -3522762803992060277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_21
+      rect:
+        serializedVersion: 2
+        x: 798
+        y: 208
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207e5201bf4be4ff0800000000000000
+      internalID: -49903555453786366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_22
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 65
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608b471ac1264db70800000000000000
+      internalID: 8922864636835182598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_23
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 66
+        width: 46
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c02e67a04ea89540800000000000000
+      internalID: 5014949777787199681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_24
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 138
+        width: 77
+        height: 156
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d0abc86319a7210800000000000000
+      internalID: 1331536303316667737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_25
+      rect:
+        serializedVersion: 2
+        x: 1341
+        y: 38
+        width: 116
+        height: 195
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6f880ff4c469ba20800000000000000
+      internalID: 3078602617539563372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: signal_pulse_26
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 55
+        width: 67
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42551c7c3baa57290800000000000000
+      internalID: -7893215082769722076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulse_00
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 205
+        width: 315
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af418273c46975548b071ae8358b5c88
+      internalID: -74868843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulse_01
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 206
+        width: 315
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd6e64fbe60b3ec4ab0735820713e0db
+      internalID: -94576531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulse_02
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 205
+        width: 315
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebde032f5c8cb034bbb45bb33893d2ed
+      internalID: 244271503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pulse_03
+      rect:
+        serializedVersion: 2
+        x: 1743
+        y: 205
+        width: 315
+        height: 314
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dee0e4fa4c5327f4b8a6cafdb8e8d3f5
+      internalID: 542812657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: db8518790dbe48a43a2710d9cb3c8679
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pulse_00: -74868843
+      Pulse_01: -94576531
+      Pulse_02: 244271503
+      Pulse_03: 542812657
+      signal_pulse_0: 6276160252210283113
+      signal_pulse_1: 432256417839686519
+      signal_pulse_10: 514624473054373769
+      signal_pulse_11: -5622600198197291207
+      signal_pulse_12: -7943652970440728442
+      signal_pulse_13: 6283996748129667807
+      signal_pulse_14: 1215034040678946307
+      signal_pulse_15: -2934460647344673985
+      signal_pulse_16: -8443418631496308577
+      signal_pulse_17: 5713818794475146349
+      signal_pulse_18: 3488642273708537023
+      signal_pulse_19: 139442945480219966
+      signal_pulse_2: 5291063908670079145
+      signal_pulse_20: -3522762803992060277
+      signal_pulse_21: -49903555453786366
+      signal_pulse_22: 8922864636835182598
+      signal_pulse_23: 5014949777787199681
+      signal_pulse_24: 1331536303316667737
+      signal_pulse_25: 3078602617539563372
+      signal_pulse_26: -7893215082769722076
+      signal_pulse_3: -8299132858802122305
+      signal_pulse_4: -1909035319809300279
+      signal_pulse_5: -4957524477029524049
+      signal_pulse_6: -6354158785343810664
+      signal_pulse_7: 8372347233942057391
+      signal_pulse_8: 6999464956770521666
+      signal_pulse_9: -8397741822697779988
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1445 @@
+fileFormatVersion: 2
+guid: dcdecd8c8804add409f144820468bf53
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4602316872553681194
+    second: floor_decals_0
+  - first:
+      213: 5556688207639970031
+    second: floor_decals_1
+  - first:
+      213: -684041232141955130
+    second: floor_decals_2
+  - first:
+      213: -3038352924924483487
+    second: floor_decals_3
+  - first:
+      213: -7703190508448107123
+    second: floor_decals_4
+  - first:
+      213: -2133381608485275629
+    second: floor_decals_5
+  - first:
+      213: -7165439800349803707
+    second: floor_decals_6
+  - first:
+      213: -6557720869260276032
+    second: floor_decals_7
+  - first:
+      213: 7563671812847221535
+    second: floor_decals_8
+  - first:
+      213: -2699105356262129434
+    second: floor_decals_9
+  - first:
+      213: -8567252458377926293
+    second: floor_decals_10
+  - first:
+      213: -2796205822963929896
+    second: floor_decals_11
+  - first:
+      213: 6639817033940732497
+    second: floor_decals_12
+  - first:
+      213: -5703299035234123070
+    second: floor_decals_13
+  - first:
+      213: -3918751851522872298
+    second: floor_decals_14
+  - first:
+      213: -5508450171772890242
+    second: floor_decals_15
+  - first:
+      213: 4142748628217565210
+    second: floor_decals_16
+  - first:
+      213: 3615076813113105644
+    second: floor_decals_17
+  - first:
+      213: 8372076152145876616
+    second: floor_decals_18
+  - first:
+      213: 4414194726675604341
+    second: floor_decals_19
+  - first:
+      213: -8764417864724976665
+    second: floor_decals_20
+  - first:
+      213: -8185430529971417815
+    second: floor_decals_21
+  - first:
+      213: -1797201394571986905
+    second: floor_decals_22
+  - first:
+      213: -1631967290637041780
+    second: floor_decals_23
+  - first:
+      213: 8031479999394462337
+    second: floor_decals_24
+  - first:
+      213: -5769100210400994130
+    second: floor_decals_25
+  - first:
+      213: 454362173917393395
+    second: floor_decals_26
+  - first:
+      213: 2297627010931949234
+    second: floor_decals_27
+  - first:
+      213: 8081197002122319892
+    second: floor_decals_28
+  - first:
+      213: -7573284606654730221
+    second: floor_decals_29
+  - first:
+      213: 1936486923519669400
+    second: floor_decals_30
+  - first:
+      213: -1559684091017152599
+    second: floor_decals_31
+  - first:
+      213: 6337354386259207228
+    second: floor_decals_32
+  - first:
+      213: -5217069615627626560
+    second: floor_decals_33
+  - first:
+      213: -5583312425532701836
+    second: floor_decals_34
+  - first:
+      213: 3758982041115800221
+    second: floor_decals_35
+  - first:
+      213: -5010399071909201067
+    second: floor_decals_36
+  - first:
+      213: 7039463746503763807
+    second: floor_decals_37
+  - first:
+      213: 1747732053424540218
+    second: floor_decals_38
+  - first:
+      213: -2191038255787447145
+    second: floor_decals_39
+  - first:
+      213: 2212659425902361127
+    second: floor_decals_40
+  - first:
+      213: -6775692834035514957
+    second: floor_decals_41
+  - first:
+      213: 4332217561388593980
+    second: floor_decals_42
+  - first:
+      213: 2921067098626182664
+    second: floor_decals_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: floor_decals_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 915
+        width: 128
+        height: 205
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dea6a340394120c0800000000000000
+      internalID: -4602316872553681194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_1
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 933
+        width: 250
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe08bf7fb725d1d40800000000000000
+      internalID: 5556688207639970031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_2
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1016
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf4572af1cc186f0800000000000000
+      internalID: -684041232141955130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_3
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1020
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1686b97dc1a95d5d0800000000000000
+      internalID: -3038352924924483487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_4
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 988
+        width: 85
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d853acabb05c81590800000000000000
+      internalID: -7703190508448107123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_5
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 964
+        width: 142
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31832efeab4b462e0800000000000000
+      internalID: -2133381608485275629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_6
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 800
+        width: 208
+        height: 246
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b34b8377e3f8c90800000000000000
+      internalID: -7165439800349803707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_7
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 976
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce439b1d9b4ef4a0800000000000000
+      internalID: -6557720869260276032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_8
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 982
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1bb462907f87f860800000000000000
+      internalID: 7563671812847221535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_9
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 931
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e044ac9af9da8ad0800000000000000
+      internalID: -2699105356262129434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_10
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 889
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69aa45c7410b1980800000000000000
+      internalID: -8567252458377926293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_11
+      rect:
+        serializedVersion: 2
+        x: 766
+        y: 943
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc2b537e91e139d0800000000000000
+      internalID: -2796205822963929896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 602
+        width: 331
+        height: 316
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a00a1c96e552c50800000000000000
+      internalID: 6639817033940732497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_13
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 899
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c2ca0daebfc9d0b0800000000000000
+      internalID: -5703299035234123070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_14
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 899
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c231714fbcd99c0800000000000000
+      internalID: -3918751851522872298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_15
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 800
+        width: 106
+        height: 125
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e739988f0cd0e83b0800000000000000
+      internalID: -5508450171772890242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_16
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 857
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1015aa9deffd7930800000000000000
+      internalID: 4142748628217565210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_17
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 562
+        width: 299
+        height: 319
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec9b5145355b2230800000000000000
+      internalID: 3615076813113105644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_18
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 584
+        width: 259
+        height: 294
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8869c2937e69f2470800000000000000
+      internalID: 8372076152145876616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_19
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 562
+        width: 107
+        height: 211
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573e6ec67be524d30800000000000000
+      internalID: 4414194726675604341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_20
+      rect:
+        serializedVersion: 2
+        x: 1074
+        y: 642
+        width: 117
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ebeafd43688e5680800000000000000
+      internalID: -8764417864724976665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_21
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 570
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92d8a6f1d42876e80800000000000000
+      internalID: -8185430529971417815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_22
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 554
+        width: 88
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72833b68ade0f07e0800000000000000
+      internalID: -1797201394571986905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_23
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 89
+        width: 353
+        height: 476
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fb58c45661a59e0800000000000000
+      internalID: -1631967290637041780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_24
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 88
+        width: 420
+        height: 469
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18abf80c18c857f60800000000000000
+      internalID: 8031479999394462337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_25
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 356
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacda65bce900ffa0800000000000000
+      internalID: -5769100210400994130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_26
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 192
+        width: 236
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f178b76df73e4600800000000000000
+      internalID: 454362173917393395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_27
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 33
+        width: 325
+        height: 501
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bef0f4d79fc2ef10800000000000000
+      internalID: 2297627010931949234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_28
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 312
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418d37f7bdd262070800000000000000
+      internalID: 8081197002122319892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_29
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 270
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310396576c946e690800000000000000
+      internalID: -7573284606654730221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_30
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 244
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8943494d898cfda10800000000000000
+      internalID: 1936486923519669400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_31
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 252
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a738113593ea5ae0800000000000000
+      internalID: -1559684091017152599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_32
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 240
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c346eb0dc3ec2f750800000000000000
+      internalID: 6337354386259207228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_33
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 232
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c7180863de3997b0800000000000000
+      internalID: -5217069615627626560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_34
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 240
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473491e3ee61482b0800000000000000
+      internalID: -5583312425532701836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_35
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 244
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92b7cd10469a2430800000000000000
+      internalID: 3758982041115800221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_36
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 238
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55bb7ef179c777ab0800000000000000
+      internalID: -5010399071909201067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_37
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 232
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57e8931bf231b160800000000000000
+      internalID: 7039463746503763807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_38
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 229
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a0feeea01314810800000000000000
+      internalID: 1747732053424540218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_39
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 220
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c6f72a05ed791e0800000000000000
+      internalID: -2191038255787447145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_40
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 212
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a74d15602f4be10800000000000000
+      internalID: 2212659425902361127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_41
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 220
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b147204447e7f1a0800000000000000
+      internalID: -6775692834035514957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_42
+      rect:
+        serializedVersion: 2
+        x: 1087
+        y: 208
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33b6444be02f1c30800000000000000
+      internalID: 4332217561388593980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: floor_decals_43
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 208
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ec1babc07b98820800000000000000
+      internalID: 2921067098626182664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decals_00
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 667
+        width: 207
+        height: 234
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6acd584ca4c1687469997dc1c31d4232
+      internalID: 1297514086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decals_01
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 692
+        width: 237
+        height: 187
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8042fc41660351843bed3d91fdbb8859
+      internalID: 1974762782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decals_02
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 726
+        width: 249
+        height: 112
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5dae71da49dc9fc4c8c34885b1a9268a
+      internalID: -268020686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decals_03
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 676
+        width: 218
+        height: 223
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07421bcdf79dfac4394730ba150df937
+      internalID: 648615937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decals_04
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 326
+        width: 218
+        height: 217
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 178e567c27bb83440bfb3f7975235ba8
+      internalID: 1011881536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decals_05
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 313
+        width: 229
+        height: 242
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3182133dfde260f4a9f843fe4bcfec43
+      internalID: -62129314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decals_06
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 308
+        width: 176
+        height: 245
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 606b324d93fe33e4b820d3a190d15c6d
+      internalID: 496322313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Decals_07
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 335
+        width: 242
+        height: 198
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: befd8933116609848908ab529ec2f9b0
+      internalID: -1608573681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0c7d29431f486ba4db7b1679acf6a9c3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Decals_00: 1297514086
+      Decals_01: 1974762782
+      Decals_02: -268020686
+      Decals_03: 648615937
+      Decals_04: 1011881536
+      Decals_05: -62129314
+      Decals_06: 496322313
+      Decals_07: -1608573681
+      floor_decals_0: -4602316872553681194
+      floor_decals_1: 5556688207639970031
+      floor_decals_10: -8567252458377926293
+      floor_decals_11: -2796205822963929896
+      floor_decals_12: 6639817033940732497
+      floor_decals_13: -5703299035234123070
+      floor_decals_14: -3918751851522872298
+      floor_decals_15: -5508450171772890242
+      floor_decals_16: 4142748628217565210
+      floor_decals_17: 3615076813113105644
+      floor_decals_18: 8372076152145876616
+      floor_decals_19: 4414194726675604341
+      floor_decals_2: -684041232141955130
+      floor_decals_20: -8764417864724976665
+      floor_decals_21: -8185430529971417815
+      floor_decals_22: -1797201394571986905
+      floor_decals_23: -1631967290637041780
+      floor_decals_24: 8031479999394462337
+      floor_decals_25: -5769100210400994130
+      floor_decals_26: 454362173917393395
+      floor_decals_27: 2297627010931949234
+      floor_decals_28: 8081197002122319892
+      floor_decals_29: -7573284606654730221
+      floor_decals_3: -3038352924924483487
+      floor_decals_30: 1936486923519669400
+      floor_decals_31: -1559684091017152599
+      floor_decals_32: 6337354386259207228
+      floor_decals_33: -5217069615627626560
+      floor_decals_34: -5583312425532701836
+      floor_decals_35: 3758982041115800221
+      floor_decals_36: -5010399071909201067
+      floor_decals_37: 7039463746503763807
+      floor_decals_38: 1747732053424540218
+      floor_decals_39: -2191038255787447145
+      floor_decals_4: -7703190508448107123
+      floor_decals_40: 2212659425902361127
+      floor_decals_41: -6775692834035514957
+      floor_decals_42: 4332217561388593980
+      floor_decals_43: 2921067098626182664
+      floor_decals_5: -2133381608485275629
+      floor_decals_6: -7165439800349803707
+      floor_decals_7: -6557720869260276032
+      floor_decals_8: 7563671812847221535
+      floor_decals_9: -2699105356262129434
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,935 @@
+fileFormatVersion: 2
+guid: 9ea480ff45633284aa9b3687b4bc73af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7659386544074963421
+    second: player_crouch_diagonal_0
+  - first:
+      213: -8443454422070279580
+    second: player_crouch_diagonal_1
+  - first:
+      213: -6761535601634779624
+    second: player_crouch_diagonal_2
+  - first:
+      213: 8931222688876558904
+    second: player_crouch_diagonal_3
+  - first:
+      213: 1157088544958257554
+    second: player_crouch_diagonal_4
+  - first:
+      213: -1159439692131508674
+    second: player_crouch_diagonal_5
+  - first:
+      213: -3447135491618512176
+    second: player_crouch_diagonal_6
+  - first:
+      213: -7428975115510380188
+    second: player_crouch_diagonal_7
+  - first:
+      213: -6732791615766104339
+    second: player_crouch_diagonal_8
+  - first:
+      213: 5299126833463856269
+    second: player_crouch_diagonal_9
+  - first:
+      213: -1760008353435230166
+    second: player_crouch_diagonal_10
+  - first:
+      213: 8228991063700199907
+    second: player_crouch_diagonal_11
+  - first:
+      213: -7066866301271072562
+    second: player_crouch_diagonal_12
+  - first:
+      213: 6370697429332916864
+    second: player_crouch_diagonal_13
+  - first:
+      213: -3033283350875079457
+    second: player_crouch_diagonal_14
+  - first:
+      213: -6778301171400821954
+    second: player_crouch_diagonal_15
+  - first:
+      213: -9168710794997463009
+    second: player_crouch_diagonal_16
+  - first:
+      213: -8874657460743560928
+    second: player_crouch_diagonal_17
+  - first:
+      213: -5271750837646332857
+    second: player_crouch_diagonal_18
+  - first:
+      213: -7221068172210650332
+    second: player_crouch_diagonal_19
+  - first:
+      213: -1728424151494183765
+    second: player_crouch_diagonal_20
+  - first:
+      213: -1090579561959462694
+    second: player_crouch_diagonal_21
+  - first:
+      213: -2496659909373201665
+    second: player_crouch_diagonal_22
+  - first:
+      213: -8488774192832201317
+    second: player_crouch_diagonal_23
+  - first:
+      213: 7362055853819009493
+    second: player_crouch_diagonal_24
+  - first:
+      213: 4105025974847757239
+    second: player_crouch_diagonal_25
+  - first:
+      213: 2251820470186674766
+    second: player_crouch_diagonal_26
+  - first:
+      213: 2246802564520989322
+    second: player_crouch_diagonal_27
+  - first:
+      213: -1980748842407595506
+    second: player_crouch_diagonal_28
+  - first:
+      213: -4768942997824424249
+    second: player_crouch_diagonal_29
+  - first:
+      213: -5041909857208197956
+    second: player_crouch_diagonal_30
+  - first:
+      213: 1831397860373375657
+    second: player_crouch_diagonal_31
+  - first:
+      213: 7082174303046668677
+    second: player_crouch_diagonal_32
+  - first:
+      213: 2550322564038197625
+    second: player_crouch_diagonal_33
+  - first:
+      213: -2622492360182781093
+    second: player_crouch_diagonal_34
+  - first:
+      213: 8848193584013142096
+    second: player_crouch_diagonal_35
+  - first:
+      213: -4132440260136520992
+    second: player_crouch_diagonal_36
+  - first:
+      213: -8305368594350465984
+    second: player_crouch_diagonal_37
+  - first:
+      213: -4365704906117293482
+    second: player_crouch_diagonal_38
+  - first:
+      213: 1674262534436625967
+    second: player_crouch_diagonal_39
+  - first:
+      213: 3876458300961000439
+    second: player_crouch_diagonal_40
+  - first:
+      213: -8146372496951704771
+    second: player_crouch_diagonal_41
+  - first:
+      213: 2773914698659247057
+    second: player_crouch_diagonal_42
+  - first:
+      213: -9188843227735249422
+    second: player_crouch_diagonal_43
+  - first:
+      213: 9063021455583671867
+    second: player_crouch_diagonal_44
+  - first:
+      213: -641642261252843933
+    second: player_crouch_diagonal_45
+  - first:
+      213: 5536182130540003401
+    second: player_crouch_diagonal_46
+  - first:
+      213: -6388831556288955491
+    second: player_crouch_diagonal_47
+  - first:
+      213: 4145233014943415236
+    second: player_crouch_diagonal_48
+  - first:
+      213: -3716260532481631548
+    second: player_crouch_diagonal_49
+  - first:
+      213: -275447775307251584
+    second: player_crouch_diagonal_50
+  - first:
+      213: -2348322633172234907
+    second: player_crouch_diagonal_51
+  - first:
+      213: -9005879005434524664
+    second: player_crouch_diagonal_52
+  - first:
+      213: -2251751066732408319
+    second: player_crouch_diagonal_53
+  - first:
+      213: 383316885123798676
+    second: player_crouch_diagonal_54
+  - first:
+      213: 4121463742224894104
+    second: player_crouch_diagonal_55
+  - first:
+      213: -187241453023021194
+    second: player_crouch_diagonal_56
+  - first:
+      213: -9165215690294487570
+    second: player_crouch_diagonal_57
+  - first:
+      213: -2615772614559911839
+    second: player_crouch_diagonal_58
+  - first:
+      213: 137191842314922036
+    second: player_crouch_diagonal_59
+  - first:
+      213: -4702597515966902339
+    second: player_crouch_diagonal_60
+  - first:
+      213: -2409529711765393000
+    second: player_crouch_diagonal_61
+  - first:
+      213: 6222831879194897792
+    second: player_crouch_diagonal_62
+  - first:
+      213: 1616630748026733400
+    second: player_crouch_diagonal_63
+  - first:
+      213: 5781358675369109257
+    second: player_crouch_diagonal_64
+  - first:
+      213: 3482755613014423200
+    second: player_crouch_diagonal_65
+  - first:
+      213: -7612648741885425155
+    second: player_crouch_diagonal_66
+  - first:
+      213: 1798117512304851070
+    second: player_crouch_diagonal_67
+  - first:
+      213: -8701643220289262454
+    second: player_crouch_diagonal_68
+  - first:
+      213: 9189620614303136348
+    second: player_crouch_diagonal_69
+  - first:
+      213: -3839210358287440757
+    second: player_crouch_diagonal_70
+  - first:
+      213: -7404595928061856346
+    second: player_crouch_diagonal_71
+  - first:
+      213: -5167674896054773874
+    second: player_crouch_diagonal_72
+  - first:
+      213: 1199502011800108396
+    second: player_crouch_diagonal_73
+  - first:
+      213: 1746555354520672962
+    second: player_crouch_diagonal_74
+  - first:
+      213: 8549471075175915398
+    second: player_crouch_diagonal_75
+  - first:
+      213: -8740361728553769009
+    second: player_crouch_diagonal_76
+  - first:
+      213: -1288657226198307703
+    second: player_crouch_diagonal_77
+  - first:
+      213: 8425889172260063366
+    second: player_crouch_diagonal_78
+  - first:
+      213: 1536674524651410505
+    second: player_crouch_diagonal_79
+  - first:
+      213: -6260206349081584440
+    second: player_crouch_diagonal_80
+  - first:
+      213: 2025138181957335299
+    second: player_crouch_diagonal_81
+  - first:
+      213: 757442201481145472
+    second: player_crouch_diagonal_82
+  - first:
+      213: 6728833714524539823
+    second: player_crouch_diagonal_83
+  - first:
+      213: -6541407382600865565
+    second: player_crouch_diagonal_84
+  - first:
+      213: -7620632247180847830
+    second: player_crouch_diagonal_85
+  - first:
+      213: -7810050879909862880
+    second: player_crouch_diagonal_86
+  - first:
+      213: 5391986341358058894
+    second: player_crouch_diagonal_87
+  - first:
+      213: 4203353295111709753
+    second: player_crouch_diagonal_88
+  - first:
+      213: 276089571738857024
+    second: player_crouch_diagonal_89
+  - first:
+      213: 3211224715372825808
+    second: player_crouch_diagonal_90
+  - first:
+      213: -3410155699661913735
+    second: player_crouch_diagonal_91
+  - first:
+      213: -6782400210346517748
+    second: player_crouch_diagonal_92
+  - first:
+      213: 2149789819044800822
+    second: player_crouch_diagonal_93
+  - first:
+      213: 5655940880447885476
+    second: player_crouch_diagonal_94
+  - first:
+      213: 6509209461636295223
+    second: player_crouch_diagonal_95
+  - first:
+      213: -866006745905150099
+    second: player_crouch_diagonal_96
+  - first:
+      213: -7179541755243886634
+    second: player_crouch_diagonal_97
+  - first:
+      213: -5992381736372610529
+    second: player_crouch_diagonal_98
+  - first:
+      213: 1315451358026472602
+    second: player_crouch_diagonal_99
+  - first:
+      213: 396220096934871393
+    second: player_crouch_diagonal_100
+  - first:
+      213: 8079663432737018438
+    second: player_crouch_diagonal_101
+  - first:
+      213: -6950628085157651877
+    second: player_crouch_diagonal_102
+  - first:
+      213: -3008217390371357808
+    second: player_crouch_diagonal_103
+  - first:
+      213: -4218863234911631460
+    second: player_crouch_diagonal_104
+  - first:
+      213: 2368189766008522014
+    second: player_crouch_diagonal_105
+  - first:
+      213: 8093819646152027026
+    second: player_crouch_diagonal_106
+  - first:
+      213: 6819403861203693663
+    second: player_crouch_diagonal_107
+  - first:
+      213: 595147992201878091
+    second: player_crouch_diagonal_108
+  - first:
+      213: 7438270724836980361
+    second: player_crouch_diagonal_109
+  - first:
+      213: 3057448346149287360
+    second: player_crouch_diagonal_110
+  - first:
+      213: 6164396493949465490
+    second: player_crouch_diagonal_111
+  - first:
+      213: 2789777185464348239
+    second: player_crouch_diagonal_112
+  - first:
+      213: 7641896284555717206
+    second: player_crouch_diagonal_113
+  - first:
+      213: -3052243945947127486
+    second: player_crouch_diagonal_114
+  - first:
+      213: -7131252816022038316
+    second: player_crouch_diagonal_115
+  - first:
+      213: 1028278668560662615
+    second: player_crouch_diagonal_116
+  - first:
+      213: -3172483266134851523
+    second: player_crouch_diagonal_117
+  - first:
+      213: -7375581744965925066
+    second: player_crouch_diagonal_118
+  - first:
+      213: -8887606299529598833
+    second: player_crouch_diagonal_119
+  - first:
+      213: 6187632491931040103
+    second: player_crouch_diagonal_120
+  - first:
+      213: -373881930814687431
+    second: player_crouch_diagonal_121
+  - first:
+      213: 8593590175156625079
+    second: player_crouch_diagonal_122
+  - first:
+      213: -8549125240977611301
+    second: player_crouch_diagonal_123
+  - first:
+      213: 5744205425741203658
+    second: player_crouch_diagonal_124
+  - first:
+      213: 8850943925653404209
+    second: player_crouch_diagonal_125
+  - first:
+      213: -7726887173474831289
+    second: player_crouch_diagonal_126
+  - first:
+      213: -283286204441057165
+    second: player_crouch_diagonal_127
+  - first:
+      213: -5904192862117039788
+    second: player_crouch_diagonal_128
+  - first:
+      213: -6476418030520041602
+    second: player_crouch_diagonal_129
+  - first:
+      213: 6348628782964360315
+    second: player_crouch_diagonal_130
+  - first:
+      213: -8688555791155653030
+    second: player_crouch_diagonal_131
+  - first:
+      213: -407204746130434652
+    second: player_crouch_diagonal_132
+  - first:
+      213: -4342954003237795315
+    second: player_crouch_diagonal_133
+  - first:
+      213: 5138515886557507395
+    second: player_crouch_diagonal_134
+  - first:
+      213: 2130117316788047767
+    second: player_crouch_diagonal_135
+  - first:
+      213: -726291545194512163
+    second: player_crouch_diagonal_136
+  - first:
+      213: -7302347269731070274
+    second: player_crouch_diagonal_137
+  - first:
+      213: 4521218733451564967
+    second: player_crouch_diagonal_138
+  - first:
+      213: 3840488763480500570
+    second: player_crouch_diagonal_139
+  - first:
+      213: 8380180344235857992
+    second: player_crouch_diagonal_140
+  - first:
+      213: -5840703105066272448
+    second: player_crouch_diagonal_141
+  - first:
+      213: 8252398880148562248
+    second: player_crouch_diagonal_142
+  - first:
+      213: -4770557527492126347
+    second: player_crouch_diagonal_143
+  - first:
+      213: -3882216087989858272
+    second: player_crouch_diagonal_144
+  - first:
+      213: 3000483165513965390
+    second: player_crouch_diagonal_145
+  - first:
+      213: 622012350317252926
+    second: player_crouch_diagonal_146
+  - first:
+      213: 8550911912168400588
+    second: player_crouch_diagonal_147
+  - first:
+      213: 6193802296559901367
+    second: player_crouch_diagonal_148
+  - first:
+      213: -5310132808932531948
+    second: player_crouch_diagonal_149
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sneak_DownLeft_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 980
+        width: 172
+        height: 212
+      alignment: 9
+      pivot: {x: 0.5377907, y: 0.009433962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1430501de3418f468d959757275c6c3
+      internalID: 488640445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_DownLeft_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 980
+        width: 172
+        height: 212
+      alignment: 9
+      pivot: {x: 0.50872093, y: 0.009433962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ebea3218dc9140f43af260713ba49f62
+      internalID: 1766752367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_DownLeft_2
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 980
+        width: 172
+        height: 212
+      alignment: 9
+      pivot: {x: 0.5436047, y: 0.009433962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7844b84518c90de4f8581e1645c9c277
+      internalID: -864583379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_DownLeft_3
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 975
+        width: 172
+        height: 217
+      alignment: 9
+      pivot: {x: 0.52034885, y: 0.00921659}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80b81787c8d81af40aa6fd79f49933db
+      internalID: 404519147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_DownRight_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 667
+        width: 172
+        height: 212
+      alignment: 9
+      pivot: {x: 0.46802327, y: 0.009433962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9a0ee69bc8b1b640971351006c426f1
+      internalID: 696317608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_DownRight_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 665
+        width: 172
+        height: 214
+      alignment: 9
+      pivot: {x: 0.47965115, y: 0.009345794}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77f7eea7f54b179429145d27a7bd3a96
+      internalID: 30739492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_DownRight_2
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 667
+        width: 171
+        height: 212
+      alignment: 9
+      pivot: {x: 0.45321637, y: 0.009433962}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e46539e4c7ce3f3428b8489fa4bc876f
+      internalID: 164980426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_DownRight_3
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 664
+        width: 172
+        height: 215
+      alignment: 9
+      pivot: {x: 0.4854651, y: 0.009302326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0b84277d4e396645b16d0934e64ca3b
+      internalID: -1539056313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_UpLeft_0
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 352
+        width: 171
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5614035, y: 0.009259259}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: faf237a75ada5b1438e80493a9e28969
+      internalID: -1925813197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_UpLeft_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 352
+        width: 169
+        height: 216
+      alignment: 9
+      pivot: {x: 0.535503, y: 0.009259259}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7825d1609bcb39e43829409559e145f6
+      internalID: 673968048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_UpLeft_2
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 352
+        width: 171
+        height: 216
+      alignment: 9
+      pivot: {x: 0.5643275, y: 0.009259259}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d502ed51917fa446873b3bb9efca8b6
+      internalID: -2139216025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_UpLeft_3
+      rect:
+        serializedVersion: 2
+        x: 1012
+        y: 353
+        width: 179
+        height: 215
+      alignment: 9
+      pivot: {x: 0.53351957, y: 0.009302326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa5da0ba2021e74479fe6df27a1a5960
+      internalID: 19221868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_UpRight_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 40
+        width: 171
+        height: 214
+      alignment: 9
+      pivot: {x: 0.4385965, y: 0.009345794}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 002873c93991c8c4ea2deee8db7cc9ab
+      internalID: 1529693624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_UpRight_1
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 39
+        width: 172
+        height: 215
+      alignment: 9
+      pivot: {x: 0.47093022, y: 0.009302326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d38650c3b60e3449a8aa2d6deca13e6
+      internalID: 1489813872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_UpRight_2
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 40
+        width: 170
+        height: 214
+      alignment: 9
+      pivot: {x: 0.44117647, y: 0.009345794}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8de131a4f792b564cb218dd5c1a1f30c
+      internalID: -1854594009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sneak_UpRight_3
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 39
+        width: 172
+        height: 215
+      alignment: 9
+      pivot: {x: 0.4651163, y: 0.009302326}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b546797f4e9b0445bf124e5f4b70bf2
+      internalID: -939375765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: dfe5236bfc41e2c4ba5c517abc4b6554
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sneak_DownLeft_0: 488640445
+      Sneak_DownLeft_1: 1766752367
+      Sneak_DownLeft_2: -864583379
+      Sneak_DownLeft_3: 404519147
+      Sneak_DownRight_0: 696317608
+      Sneak_DownRight_1: 30739492
+      Sneak_DownRight_2: 164980426
+      Sneak_DownRight_3: -1539056313
+      Sneak_UpLeft_0: -1925813197
+      Sneak_UpLeft_1: 673968048
+      Sneak_UpLeft_2: -2139216025
+      Sneak_UpLeft_3: 19221868
+      Sneak_UpRight_0: 1529693624
+      Sneak_UpRight_1: 1489813872
+      Sneak_UpRight_2: -1854594009
+      Sneak_UpRight_3: -939375765
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
