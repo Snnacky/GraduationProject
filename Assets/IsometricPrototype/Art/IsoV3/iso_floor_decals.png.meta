@@ -1,0 +1,629 @@
+fileFormatVersion: 2
+guid: 6628661024a41c143b6fab2098cfc05a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5899018147912456441
+    second: iso_floor_decals_0
+  - first:
+      213: -2775992006057869274
+    second: iso_floor_decals_1
+  - first:
+      213: -80013814901920502
+    second: iso_floor_decals_2
+  - first:
+      213: -1001790463413205725
+    second: iso_floor_decals_3
+  - first:
+      213: 4980114638903641264
+    second: iso_floor_decals_4
+  - first:
+      213: -8554620239922483530
+    second: iso_floor_decals_5
+  - first:
+      213: -1182219952701242869
+    second: iso_floor_decals_6
+  - first:
+      213: -455280538661923981
+    second: iso_floor_decals_7
+  - first:
+      213: -3765666341982041982
+    second: iso_floor_decals_8
+  - first:
+      213: 7497535518780647813
+    second: iso_floor_decals_9
+  - first:
+      213: 4497378648876715186
+    second: iso_floor_decals_10
+  - first:
+      213: -7773007485057181850
+    second: iso_floor_decals_11
+  - first:
+      213: -386379642366753570
+    second: iso_floor_decals_12
+  - first:
+      213: 6945512063683287707
+    second: iso_floor_decals_13
+  - first:
+      213: -334039855569062876
+    second: iso_floor_decals_14
+  - first:
+      213: 6640913188512972394
+    second: iso_floor_decals_15
+  - first:
+      213: 1403268025343004010
+    second: iso_floor_decals_16
+  - first:
+      213: 1981205180614974672
+    second: iso_floor_decals_17
+  - first:
+      213: -2825254840039253554
+    second: iso_floor_decals_18
+  - first:
+      213: -6841774743767719567
+    second: iso_floor_decals_19
+  - first:
+      213: -1816305958205783466
+    second: iso_floor_decals_20
+  - first:
+      213: 4366392772986152141
+    second: iso_floor_decals_21
+  - first:
+      213: 5067782556974058912
+    second: iso_floor_decals_22
+  - first:
+      213: 1932242451589410495
+    second: iso_floor_decals_23
+  - first:
+      213: 7165450931596723085
+    second: iso_floor_decals_24
+  - first:
+      213: -4867015311638043687
+    second: iso_floor_decals_25
+  - first:
+      213: -5992189005419129498
+    second: iso_floor_decals_26
+  - first:
+      213: 1719897087825231574
+    second: iso_floor_decals_27
+  - first:
+      213: -3101228066232500507
+    second: iso_floor_decals_28
+  - first:
+      213: 3887775502240258821
+    second: iso_floor_decals_29
+  - first:
+      213: -4517266103281971388
+    second: iso_floor_decals_30
+  - first:
+      213: -3111551493154200382
+    second: iso_floor_decals_31
+  - first:
+      213: 3267219233864866579
+    second: iso_floor_decals_32
+  - first:
+      213: -3689693696062009875
+    second: iso_floor_decals_33
+  - first:
+      213: -6767324859825392480
+    second: iso_floor_decals_34
+  - first:
+      213: 7012611333882619057
+    second: iso_floor_decals_35
+  - first:
+      213: -7528419536783843999
+    second: iso_floor_decals_36
+  - first:
+      213: 6372210404855988956
+    second: iso_floor_decals_37
+  - first:
+      213: -7586074580878293280
+    second: iso_floor_decals_38
+  - first:
+      213: 7375194551109560433
+    second: iso_floor_decals_39
+  - first:
+      213: -4036726321881982030
+    second: iso_floor_decals_40
+  - first:
+      213: -3574604027115004310
+    second: iso_floor_decals_41
+  - first:
+      213: -8707426752339992168
+    second: iso_floor_decals_42
+  - first:
+      213: -8754583630909476201
+    second: iso_floor_decals_43
+  - first:
+      213: -5277075627451408649
+    second: iso_floor_decals_44
+  - first:
+      213: 4274995075197218175
+    second: iso_floor_decals_45
+  - first:
+      213: 5481310457080317563
+    second: iso_floor_decals_46
+  - first:
+      213: 8655897802875450006
+    second: iso_floor_decals_47
+  - first:
+      213: 8919109132191549092
+    second: iso_floor_decals_48
+  - first:
+      213: 7231403385488772780
+    second: iso_floor_decals_49
+  - first:
+      213: 813345994942088720
+    second: iso_floor_decals_50
+  - first:
+      213: -4514105189888261256
+    second: iso_floor_decals_51
+  - first:
+      213: -8046690164722133458
+    second: iso_floor_decals_52
+  - first:
+      213: -939916148513358353
+    second: iso_floor_decals_53
+  - first:
+      213: 1710862698697757864
+    second: iso_floor_decals_54
+  - first:
+      213: 4838824175177496430
+    second: iso_floor_decals_55
+  - first:
+      213: -4447129574117984008
+    second: iso_floor_decals_56
+  - first:
+      213: 6082602841560599969
+    second: iso_floor_decals_57
+  - first:
+      213: -6089344209656662699
+    second: iso_floor_decals_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: iso_decal_arrow_ne
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49cc60180efbf514496e874fbef2dbc2
+      internalID: 753118827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_arrow_se
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffa546cb234971947b971ff85f45737b
+      internalID: 835226055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_arrow_sw
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5695322afbe1db94387b79e269d7f535
+      internalID: -1002596265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_arrow_nw
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05d955e85822c7248a9e19c70aa2b1a5
+      internalID: -1032505531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_hazard_stripe
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d00ea95d4590b6408eaedf8a14a5805
+      internalID: 1907113445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_maintenance_zone
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 803d515765102834f9cbb3064a7fba8e
+      internalID: -1092969663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_robot_dock
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 80cb94dd3c4d20c4bb50dbeee71885a8
+      internalID: -1521105670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_checkpoint
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd0a9e4edcc3eb448a3b0abc640cf067
+      internalID: 1400828688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_power_socket
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd61edc0aa10f304290f4a3f70a66ea5
+      internalID: 1412696491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_noise_point
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adcc692d802e1d2488fd9381b44bbde0
+      internalID: -562412199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_safe_alcove_frame
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcd91a914f98d5046912864454fc7f33
+      internalID: 1761046844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_decal_exit_chevron
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 128
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85c1f6495ff53a04e9493c54108fff0d
+      internalID: -822331830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0df9d0981ca5ef94cb501876f8c854ba
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      iso_decal_arrow_ne: 753118827
+      iso_decal_arrow_nw: -1032505531
+      iso_decal_arrow_se: 835226055
+      iso_decal_arrow_sw: -1002596265
+      iso_decal_checkpoint: 1400828688
+      iso_decal_exit_chevron: -822331830
+      iso_decal_hazard_stripe: 1907113445
+      iso_decal_maintenance_zone: -1092969663
+      iso_decal_noise_point: -562412199
+      iso_decal_power_socket: 1412696491
+      iso_decal_robot_dock: -1521105670
+      iso_decal_safe_alcove_frame: 1761046844
+      iso_floor_decals_0: -5899018147912456441
+      iso_floor_decals_1: -2775992006057869274
+      iso_floor_decals_10: 4497378648876715186
+      iso_floor_decals_11: -7773007485057181850
+      iso_floor_decals_12: -386379642366753570
+      iso_floor_decals_13: 6945512063683287707
+      iso_floor_decals_14: -334039855569062876
+      iso_floor_decals_15: 6640913188512972394
+      iso_floor_decals_16: 1403268025343004010
+      iso_floor_decals_17: 1981205180614974672
+      iso_floor_decals_18: -2825254840039253554
+      iso_floor_decals_19: -6841774743767719567
+      iso_floor_decals_2: -80013814901920502
+      iso_floor_decals_20: -1816305958205783466
+      iso_floor_decals_21: 4366392772986152141
+      iso_floor_decals_22: 5067782556974058912
+      iso_floor_decals_23: 1932242451589410495
+      iso_floor_decals_24: 7165450931596723085
+      iso_floor_decals_25: -4867015311638043687
+      iso_floor_decals_26: -5992189005419129498
+      iso_floor_decals_27: 1719897087825231574
+      iso_floor_decals_28: -3101228066232500507
+      iso_floor_decals_29: 3887775502240258821
+      iso_floor_decals_3: -1001790463413205725
+      iso_floor_decals_30: -4517266103281971388
+      iso_floor_decals_31: -3111551493154200382
+      iso_floor_decals_32: 3267219233864866579
+      iso_floor_decals_33: -3689693696062009875
+      iso_floor_decals_34: -6767324859825392480
+      iso_floor_decals_35: 7012611333882619057
+      iso_floor_decals_36: -7528419536783843999
+      iso_floor_decals_37: 6372210404855988956
+      iso_floor_decals_38: -7586074580878293280
+      iso_floor_decals_39: 7375194551109560433
+      iso_floor_decals_4: 4980114638903641264
+      iso_floor_decals_40: -4036726321881982030
+      iso_floor_decals_41: -3574604027115004310
+      iso_floor_decals_42: -8707426752339992168
+      iso_floor_decals_43: -8754583630909476201
+      iso_floor_decals_44: -5277075627451408649
+      iso_floor_decals_45: 4274995075197218175
+      iso_floor_decals_46: 5481310457080317563
+      iso_floor_decals_47: 8655897802875450006
+      iso_floor_decals_48: 8919109132191549092
+      iso_floor_decals_49: 7231403385488772780
+      iso_floor_decals_5: -8554620239922483530
+      iso_floor_decals_50: 813345994942088720
+      iso_floor_decals_51: -4514105189888261256
+      iso_floor_decals_52: -8046690164722133458
+      iso_floor_decals_53: -939916148513358353
+      iso_floor_decals_54: 1710862698697757864
+      iso_floor_decals_55: 4838824175177496430
+      iso_floor_decals_56: -4447129574117984008
+      iso_floor_decals_57: 6082602841560599969
+      iso_floor_decals_58: -6089344209656662699
+      iso_floor_decals_6: -1182219952701242869
+      iso_floor_decals_7: -455280538661923981
+      iso_floor_decals_8: -3765666341982041982
+      iso_floor_decals_9: 7497535518780647813
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

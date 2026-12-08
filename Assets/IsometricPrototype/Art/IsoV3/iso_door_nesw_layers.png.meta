@@ -1,0 +1,449 @@
+fileFormatVersion: 2
+guid: 4290c1a2cfd34dc449a3165df75c174e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 882440963259788720
+    second: iso_door_nesw_layers_0
+  - first:
+      213: -8577728680532215670
+    second: iso_door_nesw_layers_1
+  - first:
+      213: -6852930212399633202
+    second: iso_door_nesw_layers_2
+  - first:
+      213: -5081676327280711793
+    second: iso_door_nesw_layers_3
+  - first:
+      213: -8663006828731416831
+    second: iso_door_nesw_layers_4
+  - first:
+      213: 4882188958401259884
+    second: iso_door_nesw_layers_5
+  - first:
+      213: -6915521509983384699
+    second: iso_door_nesw_layers_6
+  - first:
+      213: 3401840526800540455
+    second: iso_door_nesw_layers_7
+  - first:
+      213: 7008712864836575262
+    second: iso_door_nesw_layers_8
+  - first:
+      213: -7745838723578191839
+    second: iso_door_nesw_layers_9
+  - first:
+      213: -7948864944462095936
+    second: iso_door_nesw_layers_10
+  - first:
+      213: 6503486312697078334
+    second: iso_door_nesw_layers_11
+  - first:
+      213: -2427200114991453453
+    second: iso_door_nesw_layers_12
+  - first:
+      213: -1546317505176488313
+    second: iso_door_nesw_layers_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: iso_door_nesw_closed_back_frame
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6915cc0f9050d240ab3ed484cd04a8b
+      internalID: -1330364680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_half_open_back_frame
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 143f33c225825654496633364adaddb2
+      internalID: -1396657025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_open_back_frame
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9a23fbb9128d88c4dba2913a99dd10e7
+      internalID: 1461652828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_locked_back_frame
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.39}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13d3607d1675c404ead4f49e648ade67
+      internalID: -663007460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_closed_panels
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 575960e2be793bc41998475b8047cc28
+      internalID: -1189612049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_half_open_panels
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 446e9372e24fb684d84cb4e1572bdb00
+      internalID: -1834075034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_open_panels
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2fca1e221f87919428f64bab14d03214
+      internalID: -1262560872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_locked_panels
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.25}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f68c95c4b6f59f54793a71ea235fa917
+      internalID: 1197764481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_closed_front_jamb
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74d092aae7cab79469dc7f62c502adb5
+      internalID: 1691554583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_half_open_front_jamb
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a35663e80724ae045ab6f703ff29979f
+      internalID: 986296652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_open_front_jamb
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce942ab5e1975e949be240b8d06c9499
+      internalID: -1934056598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: iso_door_nesw_locked_front_jamb
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 256
+        height: 256
+      alignment: 9
+      pivot: {x: 0.5, y: 0.07}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dd196d92b9acb5e4595e1c89ab8c619a
+      internalID: 668277849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 660d2d94a188bbb47a908116ed9ffc17
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      iso_door_nesw_closed_back_frame: -1330364680
+      iso_door_nesw_closed_front_jamb: 1691554583
+      iso_door_nesw_closed_panels: -1189612049
+      iso_door_nesw_half_open_back_frame: -1396657025
+      iso_door_nesw_half_open_front_jamb: 986296652
+      iso_door_nesw_half_open_panels: -1834075034
+      iso_door_nesw_layers_0: 882440963259788720
+      iso_door_nesw_layers_1: -8577728680532215670
+      iso_door_nesw_layers_10: -7948864944462095936
+      iso_door_nesw_layers_11: 6503486312697078334
+      iso_door_nesw_layers_12: -2427200114991453453
+      iso_door_nesw_layers_13: -1546317505176488313
+      iso_door_nesw_layers_2: -6852930212399633202
+      iso_door_nesw_layers_3: -5081676327280711793
+      iso_door_nesw_layers_4: -8663006828731416831
+      iso_door_nesw_layers_5: 4882188958401259884
+      iso_door_nesw_layers_6: -6915521509983384699
+      iso_door_nesw_layers_7: 3401840526800540455
+      iso_door_nesw_layers_8: 7008712864836575262
+      iso_door_nesw_layers_9: -7745838723578191839
+      iso_door_nesw_locked_back_frame: -663007460
+      iso_door_nesw_locked_front_jamb: 668277849
+      iso_door_nesw_locked_panels: 1197764481
+      iso_door_nesw_open_back_frame: 1461652828
+      iso_door_nesw_open_front_jamb: -1934056598
+      iso_door_nesw_open_panels: -1262560872
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
