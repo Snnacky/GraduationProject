@@ -14,6 +14,9 @@ namespace AccessMaze
     {
         [SerializeField] private VisionConeSettings settings;
         [SerializeField] private Transform visionOrigin;
+        [SerializeField, Tooltip("镜头透镜中心，仅用于光束显示。")]
+        private Transform beamOrigin;
+        [SerializeField] private VisionBeamView beamView;
         [SerializeField] private Transform target;
         [SerializeField] private Vector2 facing = new Vector2(1f, -1f);
         [SerializeField] private Material outlineMaterial;
@@ -35,6 +38,7 @@ namespace AccessMaze
 
         public VisionConeSettings Settings => settings;
         public Transform Target => target;
+        public Transform BeamOrigin => beamOrigin;
         public bool TargetVisible { get; private set; }
         public float Detection { get; private set; }
         public IReadOnlyList<VisionRaySample> LastSamples => samples;
@@ -92,6 +96,14 @@ namespace AccessMaze
         {
             target = trackedTarget;
             RefreshTargetColliders();
+        }
+
+        public void ConfigureBeam(Transform lensOrigin, VisionBeamView beam)
+        {
+            if (beamView != null && beamView != beam) beamView.Release();
+            beamOrigin = lensOrigin;
+            beamView = beam;
+            Rebuild();
         }
 
         private void Awake()
@@ -189,7 +201,11 @@ namespace AccessMaze
             bool visible = settings != null && isActiveAndEnabled;
             fill.enabled = visible;
             outline.enabled = visible;
-            if (!visible) return;
+            if (!visible)
+            {
+                if (beamView != null) beamView.Hide();
+                return;
+            }
 
             VisionQueryConfig query = BuildQueryConfig();
             solver.Solve(in query, selfColliders, samples);
@@ -206,6 +222,14 @@ namespace AccessMaze
                 settings.AlertOutlineColor,
                 Detection,
                 settings.OutlineWidth);
+
+            if (beamView != null)
+            {
+                if (settings.EnableBeam && beamOrigin != null)
+                    beamView.ApplySamples(samples, query.Origin, beamOrigin.position, settings, fill.sharedMaterial, Detection);
+                else
+                    beamView.Hide();
+            }
         }
 
         private VisionQueryConfig BuildQueryConfig()
@@ -309,6 +333,7 @@ namespace AccessMaze
             Detection = 0f;
             if (fill != null) fill.enabled = false;
             if (outline != null) outline.enabled = false;
+            if (beamView != null) beamView.Release();
             view.Release(meshFilter);
             if (fallbackOutlineMaterial != null)
             {
