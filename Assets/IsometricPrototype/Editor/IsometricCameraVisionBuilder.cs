@@ -16,7 +16,16 @@ namespace IsometricPrototype.Editor
         [MenuItem("Tools/Refresh Camera Vision In Scene")]
         public static void RefreshIsometricScene()
         {
-            var scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
+            if (EditorApplication.isPlayingOrWillChangePlaymode)
+                throw new System.InvalidOperationException("请先停止本项目的运行，再刷新监控光束。");
+            var scene = UnityEngine.SceneManagement.SceneManager.GetSceneByPath(ScenePath);
+            if (!scene.isLoaded)
+            {
+                for (int i = 0; i < UnityEngine.SceneManagement.SceneManager.sceneCount; i++)
+                    if (UnityEngine.SceneManagement.SceneManager.GetSceneAt(i).isDirty)
+                        throw new System.InvalidOperationException("存在未保存的场景修改，请先保存再刷新监控。");
+                scene = EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
+            }
             SpriteRenderer cameraSr = null;
             Transform playerTransform = null;
             foreach (GameObject root in scene.GetRootGameObjects())
@@ -55,7 +64,7 @@ namespace IsometricPrototype.Editor
 
             EditorSceneManager.SaveScene(scene);
             AssetDatabase.SaveAssets();
-            Debug.Log("[IsometricCameraVisionBuilder] Refreshed real-time occluded vision cone in " + ScenePath);
+            Debug.Log("[IsometricCameraVisionBuilder] 已刷新地面遮挡范围与镜头投射光束：" + ScenePath);
         }
 
         public static ProjectedVisionCone Attach(
@@ -111,6 +120,36 @@ namespace IsometricPrototype.Editor
             }
 
             Undo.RecordObject(vision, "配置实时遮挡监控范围");
+            Undo.RecordObject(settings, "启用当前监控的镜头光束");
+            settings.EnableBeam = true;
+
+            Transform beamOrigin = camera.transform.Find("BeamOrigin");
+            if (beamOrigin == null)
+            {
+                var anchor = new GameObject("BeamOrigin");
+                Undo.RegisterCreatedObjectUndo(anchor, "添加监控透镜锚点");
+                beamOrigin = anchor.transform;
+                beamOrigin.SetParent(camera.transform, false);
+                // 当前东南向素材的透镜中心位于切片内 (162, 132)，保留已有锚点的手动微调。
+                Sprite sprite = camera.sprite;
+                beamOrigin.localPosition = sprite != null
+                    ? new Vector3((sprite.rect.width * 0.6328125f - sprite.pivot.x) / sprite.pixelsPerUnit,
+                        (sprite.rect.height * 0.515625f - sprite.pivot.y) / sprite.pixelsPerUnit, 0f)
+                    : new Vector3(0.1328125f, 0.265625f, 0f);
+            }
+
+            Transform beamNode = camera.transform.Find("VisionBeam");
+            if (beamNode == null)
+            {
+                var beamObject = new GameObject("VisionBeam", typeof(VisionBeamView));
+                Undo.RegisterCreatedObjectUndo(beamObject, "添加监控镜头光束");
+                beamNode = beamObject.transform;
+                beamNode.SetParent(camera.transform, false);
+            }
+            VisionBeamView beam = beamNode.GetComponent<VisionBeamView>();
+            if (beam == null) beam = Undo.AddComponent<VisionBeamView>(beamNode.gameObject);
+
+            vision.ConfigureBeam(beamOrigin, beam);
             vision.Configure(settings, fillMaterial, outlineMaterial, trackedTarget);
             EditorUtility.SetDirty(settings);
             EditorUtility.SetDirty(vision);

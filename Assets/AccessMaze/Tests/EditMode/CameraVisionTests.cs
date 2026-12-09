@@ -261,6 +261,12 @@ namespace AccessMaze.Tests
                 ProjectedVisionCone vision = coverage.GetComponent<ProjectedVisionCone>();
                 Assert.That(vision, Is.Not.Null);
                 Assert.That(vision.Target, Is.Not.Null, "监控应已绑定玩家目标以实现实时检测一致。");
+                Assert.That(vision.Settings.EnableBeam, Is.True, "当前监控配置应单独启用镜头光束。");
+                Assert.That(vision.BeamOrigin, Is.EqualTo(camera.Find("BeamOrigin")), "应绑定独立透镜锚点。");
+                Assert.That(vision.BeamOrigin, Is.Not.Null);
+                Assert.That(Vector2.Distance(vision.BeamOrigin.position, vision.WorldOrigin), Is.GreaterThan(0.1f),
+                    "透镜锚点必须抬高，地面检测起点继续位于地面 pivot。");
+                Assert.That(camera.GetComponentsInChildren<VisionBeamView>().Length, Is.EqualTo(1));
 
                 Physics2D.SyncTransforms();
                 vision.Rebuild();
@@ -285,6 +291,29 @@ namespace AccessMaze.Tests
             {
                 if (openedHere) EditorSceneManager.CloseScene(scene, true);
             }
+        }
+
+        [Test]
+        public void IsometricBuilder_RepeatedAttachPreservesAdjustedLensAndGroundOrigin()
+        {
+            root = new GameObject("接入幂等性测试", typeof(SpriteRenderer));
+            // 场景接入器位于默认编辑器程序集，通过反射跨越测试程序集边界。
+            System.Type builder = System.Type.GetType("IsometricPrototype.Editor.IsometricCameraVisionBuilder, Assembly-CSharp-Editor");
+            Assert.That(builder, Is.Not.Null);
+            System.Reflection.MethodInfo attach = builder.GetMethod("Attach");
+            var camera = root.GetComponent<SpriteRenderer>();
+            var vision = (ProjectedVisionCone)attach.Invoke(null, new object[] { camera, null, null });
+            Transform anchor = root.transform.Find("BeamOrigin");
+            Assert.That(anchor, Is.Not.Null);
+            Vector3 adjusted = new Vector3(0.15f, 0.38f, 0f);
+            anchor.localPosition = adjusted;
+            Vector2 groundOrigin = vision.WorldOrigin;
+            attach.Invoke(null, new object[] { camera, null, null });
+            Assert.That(root.GetComponentsInChildren<VisionBeamView>().Length, Is.EqualTo(1));
+            Assert.That(root.GetComponentsInChildren<ProjectedVisionCone>().Length, Is.EqualTo(1));
+            Assert.That(root.transform.Find("BeamOrigin"), Is.SameAs(anchor));
+            Assert.That(anchor.localPosition, Is.EqualTo(adjusted));
+            Assert.That(vision.WorldOrigin, Is.EqualTo(groundOrigin));
         }
 
         private ProjectedVisionCone CreateVision()

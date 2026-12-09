@@ -16,6 +16,12 @@ namespace AccessMaze
         [Tooltip("地面射线起点相对当前锚点的世界坐标微调。")]
         public Vector2 OriginOffset = Vector2.zero;
 
+        [Header("镜头投射光束")]
+        [Tooltip("从独立镜头锚点向地面可见边界投射光束，不改变地面检测起点。")]
+        public bool EnableBeam;
+        [Range(0f, 1f), Tooltip("镜头光束透明度，独立于地面填充透明度。")]
+        public float BeamOpacity = 0.08f;
+
         [Header("实时遮挡与边缘精度")]
         [Tooltip("遮挡监控视线的物理层掩码（默认涵盖所有非 Trigger 实体碰撞体，含障碍物与玩家）。")]
         public LayerMask OcclusionMask = ~0;
