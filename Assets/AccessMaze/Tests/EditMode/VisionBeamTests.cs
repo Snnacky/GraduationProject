@@ -33,7 +33,7 @@ namespace AccessMaze.Tests
             Mesh mesh = beam.GetComponent<MeshFilter>().sharedMesh;
             Vector3[] vertices = mesh.vertices;
             Assert.That(Vector3.Distance(beam.transform.TransformPoint(vertices[0]), anchor.position), Is.LessThan(0.0001f));
-            Assert.That(vertices.Length, Is.EqualTo(vision.LastSamples.Count + 1));
+            Assert.That(vertices.Length, Is.GreaterThanOrEqualTo(vision.LastSamples.Count + 1));
             bool hit = false;
             for (int i = 0; i < vision.LastSamples.Count; i++)
             {
@@ -53,22 +53,67 @@ namespace AccessMaze.Tests
             CreateVision(out VisionBeamView beam, out Transform anchor);
             var samples = new List<VisionRaySample>
             {
-                new VisionRaySample { WorldOffset = new Vector2(1f, 0f), WorldDistance = 1f, Hit = true },
-                new VisionRaySample { WorldOffset = new Vector2(1f, 0.1f), WorldDistance = 1.005f, Hit = true },
-                new VisionRaySample { WorldOffset = new Vector2(4f, 0.5f), WorldDistance = 4.03f },
-                new VisionRaySample { WorldOffset = new Vector2(4f, 0.6f), WorldDistance = 4.045f }
+                new VisionRaySample { WorldOffset = new Vector2(1f, 0f), WorldDistance = 1f, NormalizedRadius = 0.25f, Hit = true },
+                new VisionRaySample { WorldOffset = new Vector2(1f, 0.1f), WorldDistance = 1.005f, NormalizedRadius = 0.251f, Hit = true },
+                new VisionRaySample { WorldOffset = new Vector2(4f, 0.5f), WorldDistance = 4.03f, NormalizedRadius = 1f },
+                new VisionRaySample { WorldOffset = new Vector2(4f, 0.6f), WorldDistance = 4.045f, NormalizedRadius = 1f }
             };
             ApplySamples(beam, samples, anchor.position);
             Mesh mesh = beam.GetComponent<MeshFilter>().sharedMesh;
-            CollectionAssert.AreEqual(new[] { 0, 2, 1, 0, 4, 3 }, mesh.triangles,
-                "近端遮挡与远端自由采样之间必须断面，不能跨接阴影缺口。");
+            Assert.That(ConnectsEndpoints(mesh, 2, 3), Is.False,
+                "近端遮挡与远端自由采样之间不能直接跨接阴影缺口。");
+            Assert.That(mesh.triangles.Length, Is.EqualTo(9), "应保留遮挡前的光束面片。");
 
             VisionRaySample moved = samples[1];
             moved.WorldDistance = 3f;
+            moved.NormalizedRadius = 0.75f;
             samples[1] = moved;
             ApplySamples(beam, samples, anchor.position);
-            CollectionAssert.AreEqual(new[] { 0, 4, 3 }, mesh.triangles,
+            Assert.That(ConnectsEndpoints(mesh, 1, 2), Is.False);
+            Assert.That(ConnectsEndpoints(mesh, 2, 3), Is.False,
                 "采样数量不变时也必须更新跳变处的拓扑。");
+            Assert.That(mesh.vertexCount, Is.EqualTo(7), "两个深度跳变应各自产生近端裁剪顶点。");
+        }
+
+        [Test]
+        public void Beam_ContinuousSurfaceWithChangingDepthHasNoRadialCrack()
+        {
+            CreateVision(out VisionBeamView beam, out Transform anchor);
+            var surface = new GameObject("连续机柜表面", typeof(BoxCollider2D));
+            surface.transform.SetParent(root.transform, false);
+            var collider = surface.GetComponent<BoxCollider2D>();
+            var samples = new[] { Sample(0f, 3f, collider), Sample(0.7f, 2.8f, collider) };
+            Assert.That(Mathf.Abs(samples[0].WorldDistance - samples[1].WorldDistance),
+                Is.GreaterThan(settings.EdgeDistanceThreshold));
+
+            ApplySamples(beam, samples, anchor.position);
+
+            Mesh mesh = beam.GetComponent<MeshFilter>().sharedMesh;
+            Assert.That(ConnectsEndpoints(mesh, 1, 2), Is.True,
+                "同一连续表面的正常深度变化不能被误当作阴影断层。");
+        }
+
+        [TestCase(false, false)]
+        [TestCase(true, false)]
+        [TestCase(true, true)]
+        public void Beam_RealDepthJumpKeepsNearLensLitAndFarShadowEmpty(bool sameCollider, bool reverse)
+        {
+            CreateVision(out VisionBeamView beam, out Transform anchor);
+            var surface = new GameObject("真实遮挡边缘", typeof(BoxCollider2D));
+            surface.transform.SetParent(root.transform, false);
+            var collider = surface.GetComponent<BoxCollider2D>();
+            var samples = new[] { Sample(0f, 1f, collider), Sample(0.01f, 4f, sameCollider ? collider : null) };
+            if (reverse) System.Array.Reverse(samples);
+            ApplySamples(beam, samples, anchor.position);
+
+            Mesh mesh = beam.GetComponent<MeshFilter>().sharedMesh;
+            Vector3[] vertices = mesh.vertices;
+            Vector3 nearLens = vertices[0] * 0.9f + vertices[1] * 0.05f + vertices[2] * 0.05f;
+            Vector3 behindOccluder = (vertices[1] + vertices[2]) * 0.5f;
+            Assert.That(IsCovered(mesh, nearLens), Is.True,
+                "真实深度跳变只能裁掉遮挡后的光束，不能将近镜头部分一起挖空。");
+            Assert.That(IsCovered(mesh, behindOccluder), Is.False, "远端阴影区域仍必须保持断开。");
+            Assert.That(ConnectsEndpoints(mesh, 1, 2), Is.False);
         }
 
         [Test]
@@ -192,5 +237,53 @@ namespace AccessMaze.Tests
         {
             beam.ApplySamples(samples, root.transform.position, anchor, settings, material, detection);
         }
+
+        private VisionRaySample Sample(float angleDegrees, float groundDistance, Collider2D collider)
+        {
+            float angle = angleDegrees * Mathf.Deg2Rad;
+            Vector2 offset = VisionConeMath.ToWorldSpace(new Vector2(Mathf.Cos(angle), Mathf.Sin(angle)) * groundDistance,
+                settings.GroundScaleY);
+            return new VisionRaySample
+            {
+                GroundAngle = angle,
+                WorldOffset = offset,
+                WorldDistance = offset.magnitude,
+                NormalizedRadius = groundDistance / settings.ViewDistance,
+                Hit = collider != null,
+                Collider = collider
+            };
+        }
+
+        private static bool ConnectsEndpoints(Mesh mesh, int a, int b)
+        {
+            int[] indices = mesh.triangles;
+            for (int i = 0; i < indices.Length; i += 3)
+            {
+                bool hasA = indices[i] == a || indices[i + 1] == a || indices[i + 2] == a;
+                bool hasB = indices[i] == b || indices[i + 1] == b || indices[i + 2] == b;
+                if (hasA && hasB) return true;
+            }
+            return false;
+        }
+
+        private static bool IsCovered(Mesh mesh, Vector2 point)
+        {
+            Vector3[] vertices = mesh.vertices;
+            int[] indices = mesh.triangles;
+            for (int i = 0; i < indices.Length; i += 3)
+            {
+                Vector2 a = vertices[indices[i]];
+                Vector2 b = vertices[indices[i + 1]];
+                Vector2 c = vertices[indices[i + 2]];
+                float x = Cross(b - a, point - a);
+                float y = Cross(c - b, point - b);
+                float z = Cross(a - c, point - c);
+                if ((x >= -1e-6f && y >= -1e-6f && z >= -1e-6f)
+                    || (x <= 1e-6f && y <= 1e-6f && z <= 1e-6f)) return true;
+            }
+            return false;
+        }
+
+        private static float Cross(Vector2 a, Vector2 b) => a.x * b.y - a.y * b.x;
     }
 }

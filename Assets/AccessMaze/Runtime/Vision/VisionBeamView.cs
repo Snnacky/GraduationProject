@@ -49,6 +49,9 @@ namespace AccessMaze
             uvs.Add(new Vector2(0f, 0.5f));
             float invSpan = 1f / (samples.Count - 1);
             float depthThreshold = Mathf.Max(0.01f, settings.EdgeDistanceThreshold);
+            float refinedAngleStep = Mathf.Clamp(settings.ViewAngle, 1f, 360f) * Mathf.Deg2Rad
+                / Mathf.Clamp(settings.BaseRayCount, 8, 360)
+                / (1 << Mathf.Clamp(settings.EdgeResolveIterations, 0, 10));
             float groundZ = transform.position.z;
             for (int i = 0; i < samples.Count; i++)
             {
@@ -56,17 +59,31 @@ namespace AccessMaze
                 Vector2 point = groundOrigin + sample.WorldOffset;
                 vertices.Add(transform.InverseTransformPoint(new Vector3(point.x, point.y, groundZ)));
                 uvs.Add(new Vector2(1f, i * invSpan));
-                if (i == 0) continue;
+            }
 
+            for (int i = 1; i < samples.Count; i++)
+            {
                 VisionRaySample previous = samples[i - 1];
-                // 抬高的透镜会让地面阴影跳变形成有面积的面片，必须在深度断层处断开。
-                if ((previous.Hit || sample.Hit)
-                    && Mathf.Abs(previous.WorldDistance - sample.WorldDistance) > depthThreshold)
-                    continue;
-
+                VisionRaySample current = samples[i];
+                int previousIndex = i;
+                int currentIndex = i + 1;
+                if (IsDepthTransition(in previous, in current, depthThreshold, refinedAngleStep * 1.5f))
+                {
+                    bool previousIsNear = previous.NormalizedRadius <= current.NormalizedRadius;
+                    VisionRaySample near = previousIsNear ? previous : current;
+                    VisionRaySample far = previousIsNear ? current : previous;
+                    int farIndex = previousIsNear ? currentIndex : previousIndex;
+                    float ratio = Mathf.Clamp01(near.NormalizedRadius / Mathf.Max(1e-6f, far.NormalizedRadius));
+                    int clippedIndex = vertices.Count;
+                    // 只裁掉遮挡后的部分，保留从透镜到近端遮挡深度之前的连续光束。
+                    vertices.Add(Vector3.Lerp(vertices[0], vertices[farIndex], ratio));
+                    uvs.Add(Vector2.Lerp(uvs[0], uvs[farIndex], ratio));
+                    if (previousIsNear) currentIndex = clippedIndex;
+                    else previousIndex = clippedIndex;
+                }
                 triangles.Add(0);
-                triangles.Add(i + 1);
-                triangles.Add(i);
+                triangles.Add(currentIndex);
+                triangles.Add(previousIndex);
             }
 
             // 顶点数缩小时先移除旧索引；数量相同时仍更新拓扑，以响应移动障碍物和门禁。
@@ -90,6 +107,17 @@ namespace AccessMaze
             beamRenderer.sharedMaterial = material;
             beamRenderer.SetPropertyBlock(properties);
             beamRenderer.enabled = triangles.Count > 0 && color.a > 0f;
+        }
+
+        private static bool IsDepthTransition(
+            in VisionRaySample a, in VisionRaySample b, float depthThreshold, float refinedAngleStep)
+        {
+            if (!(a.Hit || b.Hit) || Mathf.Abs(a.WorldDistance - b.WorldDistance) <= depthThreshold)
+                return false;
+            if (a.Hit != b.Hit || a.Collider != b.Collider) return true;
+
+            // 同一碰撞体的连续斜面会自然改变深度；真实断层位于求解器已二分精化的小角区间。
+            return Mathf.Abs(a.GroundAngle - b.GroundAngle) <= refinedAngleStep;
         }
 
         public void Hide()

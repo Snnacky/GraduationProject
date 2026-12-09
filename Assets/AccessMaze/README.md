@@ -15,7 +15,7 @@
 
 2.5D 场景、脚本、图块和素材配置位于 `Assets/IsometricPrototype`；渲染配置位于 `Assets/Settings`。角色素材和动画仍复用 `Assets/AccessMaze/Art/Characters/Player` 与 `Assets/AccessMaze/Generated/Player`，因此这些资源和对应的通用生成方法继续保留。
 
-监控 C1 使用“镜头光束＋地面范围”：`VisionCone` 保留地面 pivot 为射线与检测起点，`VisionBeam` 从 `BeamOrigin` 透镜锚点展开至同批遮挡采样的落点，形成具有高度感的 2.5D 照射。光束不增加物理射线，深度跳变处断开三角面；机柜、墙体和监控本体按排序遮住光束。玩家、门禁和阴影仍共用原来的地面可见性规则，断网后继续显示本地监控。
+监控 C1 使用“镜头光束＋地面范围”：`VisionCone` 保留地面 pivot 为射线与检测起点，`VisionBeam` 从 `BeamOrigin` 透镜锚点展开至同批遮挡采样的落点，形成具有高度感的 2.5D 照射。光束不增加物理射线；连续遮挡表面保持连面，真实深度断层只裁掉遮挡后的远端部分，保留近镜头的连续光束。机柜、墙体和监控本体按排序遮住光束。玩家、门禁和阴影仍共用原来的地面可见性规则，断网后继续显示本地监控。
 
 在 `Assets/IsometricPrototype/CameraVisionSettings.asset` 调整 `EnableBeam`、`BeamOpacity`（默认 0.08）、`ViewDistance`、`ViewAngle` 与警戒颜色。光束默认关闭，仅当前监控配置启用；缺少透镜锚点时隐藏光束，地面检测继续工作。光束与地面复用共享材质，通过独立 `MaterialPropertyBlock` 控制颜色和透明度，光束排序为 -6，地面填充为 -5、轮廓为 -4。运行与编辑预览复用动态网格，停用或销毁时释放临时资源。
 
