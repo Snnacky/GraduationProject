@@ -65,7 +65,8 @@ namespace AccessMaze
             Color baseOutlineColor,
             Color alertOutlineColor,
             float alertLevel,
-            float outlineWidth)
+            float outlineWidth,
+            Vector3? outlineOriginOverride = null)
         {
             if (mesh == null) return;
 
@@ -157,7 +158,7 @@ namespace AccessMaze
 
             if (outlineRenderer != null)
             {
-                UpdateOutline(outlineRenderer, meshTransform, worldOrigin, viewAngleDegrees, blendedOutline, outlineWidth);
+                UpdateOutline(outlineRenderer, meshTransform, worldOrigin, viewAngleDegrees, blendedOutline, outlineWidth, outlineOriginOverride);
             }
         }
 
@@ -167,16 +168,36 @@ namespace AccessMaze
             Vector2 worldOrigin,
             float viewAngleDegrees,
             Color outlineColor,
-            float outlineWidth)
+            float outlineWidth,
+            Vector3? outlineOriginOverride)
         {
             outlinePoints.Clear();
             bool fullCircle = viewAngleDegrees >= 359.99f;
             bool worldSpace = outline.useWorldSpace;
             Transform outlineTransform = outline.transform;
 
-            Vector3 originPos = worldSpace
-                ? new Vector3(worldOrigin.x, worldOrigin.y, 0f)
-                : ToOutlineLocal(outlineTransform, meshTransform, vertices[0]);
+            Vector3 originPos;
+            if (outlineOriginOverride.HasValue)
+            {
+                // 启用透镜光束时轮廓两侧从蓝色透镜中心发出，消除立管脚底交叉边线。
+                Vector3 overrideWorld = outlineOriginOverride.Value;
+                if (worldSpace)
+                {
+                    originPos = new Vector3(overrideWorld.x, overrideWorld.y, 0f);
+                }
+                else
+                {
+                    Vector3 local = outlineTransform.InverseTransformPoint(new Vector3(overrideWorld.x, overrideWorld.y, outlineTransform.position.z));
+                    local.z = 0f;
+                    originPos = local;
+                }
+            }
+            else
+            {
+                originPos = worldSpace
+                    ? new Vector3(worldOrigin.x, worldOrigin.y, 0f)
+                    : ToOutlineLocal(outlineTransform, meshTransform, vertices[0]);
+            }
 
             if (!fullCircle) outlinePoints.Add(originPos);
 

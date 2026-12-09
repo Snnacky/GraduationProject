@@ -5,6 +5,21 @@ using UnityEngine.Rendering;
 namespace AccessMaze
 {
     /// <summary>
+    /// 镜头光束显示参数快照，供不同监控组件复用同一套光束网格与着色参数构建流程。
+    /// </summary>
+    public struct VisionBeamAppearance
+    {
+        public bool EnableBeam;
+        public float BeamOpacity;
+        public float ViewAngle;
+        public int BaseRayCount;
+        public int EdgeResolveIterations;
+        public float EdgeDistanceThreshold;
+        public Color FillColor;
+        public Color AlertFillColor;
+    }
+
+    /// <summary>
     /// 将同批地面遮挡采样连接至透镜锚点；只负责显示，不执行物理查询或玩家检测。
     /// </summary>
     [ExecuteAlways, DisallowMultipleComponent]
@@ -26,6 +41,9 @@ namespace AccessMaze
         private Mesh mesh;
         private MaterialPropertyBlock properties;
 
+        /// <summary>
+        /// 使用 VisionConeSettings 资产参数将地面遮挡采样渲染为透镜投射光束。
+        /// </summary>
         public void ApplySamples(
             IReadOnlyList<VisionRaySample> samples,
             Vector2 groundOrigin,
@@ -34,7 +52,38 @@ namespace AccessMaze
             Material material,
             float detection)
         {
-            if (!isActiveAndEnabled || settings == null || !settings.EnableBeam || material == null
+            if (settings == null)
+            {
+                Hide();
+                return;
+            }
+
+            var appearance = new VisionBeamAppearance
+            {
+                EnableBeam = settings.EnableBeam,
+                BeamOpacity = settings.BeamOpacity,
+                ViewAngle = settings.ViewAngle,
+                BaseRayCount = settings.BaseRayCount,
+                EdgeResolveIterations = settings.EdgeResolveIterations,
+                EdgeDistanceThreshold = settings.EdgeDistanceThreshold,
+                FillColor = settings.FillColor,
+                AlertFillColor = settings.AlertFillColor
+            };
+            ApplySamples(samples, groundOrigin, lensOrigin, in appearance, material, detection);
+        }
+
+        /// <summary>
+        /// 使用值类型显示参数将同批地面遮挡采样渲染为透镜投射光束，避免重复物理查询与托管分配。
+        /// </summary>
+        public void ApplySamples(
+            IReadOnlyList<VisionRaySample> samples,
+            Vector2 groundOrigin,
+            Vector3 lensOrigin,
+            in VisionBeamAppearance appearance,
+            Material material,
+            float detection)
+        {
+            if (!isActiveAndEnabled || !appearance.EnableBeam || material == null
                 || samples == null || samples.Count < 2)
             {
                 Hide();
@@ -48,10 +97,10 @@ namespace AccessMaze
             vertices.Add(transform.InverseTransformPoint(lensOrigin));
             uvs.Add(new Vector2(0f, 0.5f));
             float invSpan = 1f / (samples.Count - 1);
-            float depthThreshold = Mathf.Max(0.01f, settings.EdgeDistanceThreshold);
-            float refinedAngleStep = Mathf.Clamp(settings.ViewAngle, 1f, 360f) * Mathf.Deg2Rad
-                / Mathf.Clamp(settings.BaseRayCount, 8, 360)
-                / (1 << Mathf.Clamp(settings.EdgeResolveIterations, 0, 10));
+            float depthThreshold = Mathf.Max(0.01f, appearance.EdgeDistanceThreshold);
+            float refinedAngleStep = Mathf.Clamp(appearance.ViewAngle, 1f, 360f) * Mathf.Deg2Rad
+                / Mathf.Clamp(appearance.BaseRayCount, 8, 360)
+                / (1 << Mathf.Clamp(appearance.EdgeResolveIterations, 0, 10));
             float groundZ = transform.position.z;
             for (int i = 0; i < samples.Count; i++)
             {
@@ -93,9 +142,9 @@ namespace AccessMaze
             mesh.SetTriangles(triangles, 0, true);
 
             float alert = Mathf.Clamp01(detection);
-            Color color = Color.Lerp(settings.FillColor, settings.AlertFillColor, alert);
-            color.a = Mathf.Clamp01(settings.BeamOpacity);
-            Color alertColor = settings.AlertFillColor;
+            Color color = Color.Lerp(appearance.FillColor, appearance.AlertFillColor, alert);
+            color.a = Mathf.Clamp01(appearance.BeamOpacity);
+            Color alertColor = appearance.AlertFillColor;
             alertColor.a = color.a;
             properties.SetColor(ColorId, color);
             properties.SetColor(AlertColorId, alertColor);
@@ -152,7 +201,11 @@ namespace AccessMaze
             mesh = null;
         }
 
-        private void OnEnable() => Hide();
+        private void OnEnable()
+        {
+            // 若父监控节点在整棵对象重新激活时先执行 OnEnable 并已写入有效光束网格，则保留当前显示。
+            if (mesh == null) Hide();
+        }
         private void OnDisable() => Release();
         private void OnDestroy() => Release();
     }

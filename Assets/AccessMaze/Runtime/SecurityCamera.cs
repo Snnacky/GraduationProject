@@ -4,6 +4,7 @@ using UnityEngine;
 
 namespace AccessMaze
 {
+    [ExecuteAlways, DisallowMultipleComponent]
     public sealed class SecurityCamera : AuthorizableDevice
     {
         public PrototypeSettings Settings;
@@ -27,6 +28,16 @@ namespace AccessMaze
         [Range(0f, 180f)] public float SweepAngle = 35f;
         [Min(0f)] public float SweepSpeed = 24f;
 
+        [Header("镜头投射光束")]
+        [Tooltip("镜头透镜中心，仅用于光束显示，独立于地面检测起点。")]
+        public Transform BeamOrigin;
+        [Tooltip("复用同批地面遮挡采样的透镜光束视图。")]
+        public VisionBeamView BeamView;
+        [Tooltip("从独立镜头锚点向地面可见边界投射光束，默认开启，可按需显式关闭。")]
+        public bool EnableBeam = true;
+        [Range(0f, 1f), Tooltip("镜头光束透明度，独立于地面填充透明度。")]
+        public float BeamOpacity = 0.24f;
+
         [Header("视野颜色")]
         public Color FillColor = new Color(1f, 0.57f, 0.16f, 0.22f);
         public Color AlertFillColor = new Color(1f, 0.20f, 0.16f, 0.34f);
@@ -37,6 +48,10 @@ namespace AccessMaze
         public bool PlayerVisible { get; private set; }
         public int AlarmCount { get; private set; }
         public Vector2 LastDetectedPosition { get; private set; }
+        /// <summary>
+        /// 最近一次求解生成的地面遮挡采样，供地面视图与透镜光束共用。
+        /// </summary>
+        public IReadOnlyList<VisionRaySample> LastSamples => samples;
         public event Action AlarmRaised;
         public override bool CanAuthorize => true;
         public override string StatusText => AuthorizationState == AuthorizationState.Authorized ? "已授权 · 监视暂停" : "本地监视中";
@@ -57,17 +72,61 @@ namespace AccessMaze
         public Vector2 WorldOrigin =>
             (VisionOrigin != null ? (Vector2)VisionOrigin.position : (Vector2)transform.position) + OriginOffset;
 
+        /// <summary>
+        /// 绑定或更新独立的透镜显示锚点与光束视图，不改变地面检测原点。
+        /// </summary>
+        public void ConfigureBeam(Transform lensOrigin, VisionBeamView beam)
+        {
+            if (BeamView != null && BeamView != beam) BeamView.Release();
+            BeamOrigin = lensOrigin;
+            BeamView = beam;
+            if (AuthorizationState == AuthorizationState.Authorized || !isActiveAndEnabled)
+            {
+                if (BeamView != null) BeamView.Hide();
+                return;
+            }
+
+            UpdateVision();
+        }
+
         private void Awake()
         {
             baseFacing = Facing;
             RefreshColliderCaches();
+        }
+
+        private void OnEnable()
+        {
+            if (baseFacing.sqrMagnitude <= 1e-6f) baseFacing = Facing;
+            RefreshColliderCaches();
             EnsureViewResources();
+
+            if (AuthorizationState == AuthorizationState.Authorized)
+            {
+                if (VisionOutline != null) VisionOutline.enabled = false;
+                if (visionRenderer != null) visionRenderer.enabled = false;
+                if (BeamView != null) BeamView.Hide();
+                return;
+            }
+
+            if (VisionOutline != null) VisionOutline.enabled = true;
+            if (VisionFill != null && !VisionFill.gameObject.activeSelf)
+                VisionFill.gameObject.SetActive(true);
+            if (visionRenderer != null) visionRenderer.enabled = true;
             UpdateVision();
+        }
+
+        private void OnDisable()
+        {
+            if (VisionOutline != null) VisionOutline.enabled = false;
+            if (visionRenderer != null) visionRenderer.enabled = false;
+            if (BeamView != null) BeamView.Release();
+            view.Release(VisionFill);
         }
 
         private void Update()
         {
-            if (Time.deltaTime <= 0f) return;
+            if (!Application.isPlaying || Time.deltaTime <= 0f) return;
             alarmCooldown = Mathf.Max(0f, alarmCooldown - Time.deltaTime);
             if (AuthorizationState == AuthorizationState.Authorized) return;
 
@@ -102,7 +161,7 @@ namespace AccessMaze
 
         private void LateUpdate()
         {
-            if (AuthorizationState == AuthorizationState.Authorized) return;
+            if (!Application.isPlaying || AuthorizationState == AuthorizationState.Authorized) return;
             UpdateVision();
         }
 
@@ -131,6 +190,7 @@ namespace AccessMaze
             if (Visual != null) Visual.color = new Color(0.2f, 0.8f, 1f);
             if (VisionOutline != null) VisionOutline.enabled = false;
             if (VisionFill != null) VisionFill.gameObject.SetActive(false);
+            if (BeamView != null) BeamView.Hide();
             NotifyStateChanged();
         }
 
@@ -139,13 +199,20 @@ namespace AccessMaze
             if (VisionOutline != null) VisionOutline.enabled = true;
             if (VisionFill != null) VisionFill.gameObject.SetActive(true);
             if (Visual != null) Visual.color = new Color(1f, 0.6f, 0.22f);
+            EnsureViewResources();
+            if (visionRenderer != null) visionRenderer.enabled = true;
             UpdateVision();
             CompleteRelease();
         }
 
         public void UpdateVision()
         {
-            if (Settings == null || VisionFill == null) return;
+            if (!isActiveAndEnabled || Settings == null || VisionFill == null || !VisionFill.gameObject.activeInHierarchy)
+            {
+                if (BeamView != null) BeamView.Hide();
+                return;
+            }
+
             EnsureViewResources();
 
             Vector2 origin = WorldOrigin;
@@ -154,6 +221,17 @@ namespace AccessMaze
 
             VisionQueryConfig query = BuildQueryConfig();
             solver.Solve(in query, selfColliders, samples);
+
+            Material beamMaterial = visionRenderer != null ? visionRenderer.sharedMaterial : null;
+            bool useBeamVisual = EnableBeam
+                && BeamOrigin != null
+                && BeamView != null
+                && BeamView.isActiveAndEnabled
+                && beamMaterial != null;
+
+            // 启用透镜光束时以光束作为唯一填充主体，轮廓线从蓝色透镜出发包住地面外沿；
+            // 显式关闭光束或缺失锚点时安全回退显示地面填充与脚底轮廓。
+            if (visionRenderer != null) visionRenderer.enabled = !useBeamVisual;
 
             float outlineWidth = VisionOutline != null ? Mathf.Max(0.001f, VisionOutline.widthMultiplier) : 0.025f;
             view.ApplySamples(
@@ -168,7 +246,31 @@ namespace AccessMaze
                 OutlineColor,
                 AlertOutlineColor,
                 Detection,
-                outlineWidth);
+                outlineWidth,
+                useBeamVisual ? (Vector3?)BeamOrigin.position : null);
+
+            if (BeamView != null)
+            {
+                if (useBeamVisual)
+                {
+                    var appearance = new VisionBeamAppearance
+                    {
+                        EnableBeam = EnableBeam,
+                        BeamOpacity = BeamOpacity,
+                        ViewAngle = query.ViewAngle,
+                        BaseRayCount = query.BaseRayCount,
+                        EdgeResolveIterations = query.EdgeResolveIterations,
+                        EdgeDistanceThreshold = query.EdgeDistanceThreshold,
+                        FillColor = FillColor,
+                        AlertFillColor = AlertFillColor
+                    };
+                    BeamView.ApplySamples(samples, origin, BeamOrigin.position, in appearance, beamMaterial, Detection);
+                }
+                else
+                {
+                    BeamView.Hide();
+                }
+            }
         }
 
         private VisionQueryConfig BuildQueryConfig()
@@ -197,7 +299,8 @@ namespace AccessMaze
 
         private void RefreshColliderCaches()
         {
-            selfColliders = GetComponentsInChildren<Collider2D>(true);
+            // 仅忽略监控自身节点上的碰撞体，避免误跳过共享父节点或子层级中的其他障碍物。
+            selfColliders = GetComponents<Collider2D>();
             RefreshPlayerColliders();
         }
 
@@ -211,6 +314,7 @@ namespace AccessMaze
 
         private void OnDestroy()
         {
+            if (BeamView != null) BeamView.Release();
             view.Release(VisionFill);
         }
     }

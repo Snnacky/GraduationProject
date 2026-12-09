@@ -199,16 +199,28 @@ namespace AccessMaze
         {
             EnsureResources();
             bool visible = settings != null && isActiveAndEnabled;
-            fill.enabled = visible;
-            outline.enabled = visible;
             if (!visible)
             {
+                fill.enabled = false;
+                outline.enabled = false;
                 if (beamView != null) beamView.Hide();
                 return;
             }
 
             VisionQueryConfig query = BuildQueryConfig();
             solver.Solve(in query, selfColliders, samples);
+
+            bool useBeamVisual = settings.EnableBeam
+                && beamOrigin != null
+                && beamView != null
+                && beamView.isActiveAndEnabled
+                && fill.sharedMaterial != null;
+
+            // 启用透镜光束时，由光束作为唯一填充主体，轮廓线改为“蓝色透镜 → 地面外沿与遮挡边 → 蓝色透镜”，
+            // 避免立管脚底出现视差尖角与交叉边线；显式关闭光束或缺失锚点时安全回退到原有地面扇形视图。
+            fill.enabled = !useBeamVisual;
+            outline.enabled = true;
+
             view.ApplySamples(
                 samples,
                 query.Origin,
@@ -221,11 +233,12 @@ namespace AccessMaze
                 settings.OutlineColor,
                 settings.AlertOutlineColor,
                 Detection,
-                settings.OutlineWidth);
+                settings.OutlineWidth,
+                useBeamVisual ? (Vector3?)beamOrigin.position : null);
 
             if (beamView != null)
             {
-                if (settings.EnableBeam && beamOrigin != null)
+                if (useBeamVisual)
                     beamView.ApplySamples(samples, query.Origin, beamOrigin.position, settings, fill.sharedMaterial, Detection);
                 else
                     beamView.Hide();

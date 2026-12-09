@@ -45,6 +45,22 @@ namespace AccessMaze.Tests
             Assert.That(hit, Is.True, "必须验证真实遮挡采样的端点。");
             Assert.That(vision.WorldOrigin, Is.EqualTo(groundOrigin));
             Assert.That(vision.GetComponent<MeshFilter>().sharedMesh.vertices[0].magnitude, Is.LessThan(0.0001f));
+            Assert.That(vision.GetComponent<MeshRenderer>().enabled, Is.False,
+                "启用透镜光束时应隐藏脚底地面填充，由透镜光束作为唯一填充主体。");
+
+            LineRenderer outline = vision.GetComponent<LineRenderer>();
+            Assert.That(outline.enabled, Is.True);
+            Assert.That(outline.positionCount, Is.EqualTo(vision.LastSamples.Count + 2));
+            Vector3 outlineStart = outline.useWorldSpace
+                ? outline.GetPosition(0)
+                : outline.transform.TransformPoint(outline.GetPosition(0));
+            Vector3 outlineEnd = outline.useWorldSpace
+                ? outline.GetPosition(outline.positionCount - 1)
+                : outline.transform.TransformPoint(outline.GetPosition(outline.positionCount - 1));
+            Assert.That(Vector2.Distance(outlineStart, anchor.position), Is.LessThan(0.0001f),
+                "轮廓线起点必须位于蓝色透镜位置，消除脚底交叉线。");
+            Assert.That(Vector2.Distance(outlineEnd, anchor.position), Is.LessThan(0.0001f),
+                "轮廓线终点必须回到蓝色透镜位置。");
         }
 
         [Test]
@@ -162,13 +178,18 @@ namespace AccessMaze.Tests
 
             vision.ConfigureBeam(anchor, beam);
             Assert.That(beam.GetComponent<MeshRenderer>().enabled, Is.True);
+            Assert.That(vision.GetComponent<MeshRenderer>().enabled, Is.False,
+                "恢复透镜光束后应由光束作为唯一填充主体。");
             settings.EnableBeam = false;
             vision.Rebuild();
             Assert.That(beam.GetComponent<MeshRenderer>().enabled, Is.False);
+            Assert.That(vision.GetComponent<MeshRenderer>().enabled, Is.True,
+                "显式关闭光束后应安全回退显示地面填充。");
             Assert.That(vision.CanSee(point), Is.True);
             settings.EnableBeam = true;
             vision.Rebuild();
             Assert.That(beam.GetComponent<MeshRenderer>().enabled, Is.True);
+            Assert.That(vision.GetComponent<MeshRenderer>().enabled, Is.False);
         }
 
         [Test]
@@ -206,11 +227,68 @@ namespace AccessMaze.Tests
         }
 
         [Test]
-        public void Beam_DefaultConfigurationKeepsExistingCamerasOptedOut()
+        public void Beam_DefaultConfigurationEnablesBeamWhileAllowingExplicitOptOut()
         {
+            root = new GameObject("默认开启光束测试监控", typeof(ProjectedVisionCone));
+            root.transform.position = new Vector3(100f, 100f, 0f);
             settings = ScriptableObject.CreateInstance<VisionConeSettings>();
-            Assert.That(settings.EnableBeam, Is.False);
+            Assert.That(settings.EnableBeam, Is.True, "新建 VisionConeSettings 必须默认开启透镜光束。");
             Assert.That(settings.BeamOpacity, Is.EqualTo(0.08f));
+
+            material = new Material(Shader.Find("AccessMaze/VisionCone"));
+            Transform anchor = new GameObject("BeamOrigin").transform;
+            anchor.SetParent(root.transform, false);
+            anchor.localPosition = new Vector3(0.1328125f, 0.265625f, 0f);
+            var beamObject = new GameObject("VisionBeam", typeof(VisionBeamView));
+            beamObject.transform.SetParent(root.transform, false);
+            VisionBeamView beam = beamObject.GetComponent<VisionBeamView>();
+            ProjectedVisionCone vision = root.GetComponent<ProjectedVisionCone>();
+            vision.ConfigureBeam(anchor, beam);
+            vision.Configure(settings, material, null, null);
+
+            Assert.That(beam.GetComponent<MeshRenderer>().enabled, Is.True, "默认配置接入后无需手动开启也应渲染光束。");
+
+            Vector2 visiblePoint = vision.WorldOrigin + new Vector2(1f, -0.5f);
+            settings.EnableBeam = false;
+            vision.Rebuild();
+            Assert.That(beam.GetComponent<MeshRenderer>().enabled, Is.False, "显式关闭 EnableBeam 后应安全隐藏光束。");
+            Assert.That(vision.GetComponent<MeshRenderer>().enabled, Is.True, "显式关闭光束后应安全回退地面填充。");
+            Assert.That(vision.CanSee(visiblePoint), Is.True, "显式关闭光束后地面检测仍需保持有效。");
+        }
+
+        [Test]
+        public void LensAnchorUtility_MapsOrientationsAndAutoAlignsOnlyLegacyDefaults()
+        {
+            Texture2D tex = new Texture2D(256, 256);
+            Sprite seSprite = Sprite.Create(tex, new Rect(0, 0, 256, 256), new Vector2(0.5f, 0.25f), 256f);
+            seSprite.name = "iso_camera_se_readonly";
+            Sprite swSprite = Sprite.Create(tex, new Rect(0, 0, 256, 256), new Vector2(0.5f, 0.25f), 256f);
+            swSprite.name = "iso_camera_sw_readonly";
+            try
+            {
+                Vector3 sePos = CameraLensAnchorUtility.ComputeLensLocalPosition(seSprite);
+                Vector3 swPos = CameraLensAnchorUtility.ComputeLensLocalPosition(swSprite);
+                Vector3 seFlippedPos = CameraLensAnchorUtility.ComputeLensLocalPosition(seSprite, flipX: true);
+
+                Assert.That(sePos.x, Is.GreaterThan(0.12f), "东南向监控蓝点应位于机身右侧。");
+                Assert.That(swPos.x, Is.LessThan(-0.12f), "西南向监控蓝点应位于机身左侧。");
+                Assert.That(seFlippedPos.x, Is.EqualTo(-sePos.x).Within(0.0001f), "水平翻转精灵时蓝点 X 坐标应镜像。");
+
+                root = new GameObject("锚点自动校准测试", typeof(SpriteRenderer));
+                SpriteRenderer sr = root.GetComponent<SpriteRenderer>();
+                sr.sprite = swSprite;
+
+                Assert.That(CameraLensAnchorUtility.ShouldAutoAlignExistingAnchor(new Vector3(0.1328125f, 0.265625f, 0f), sr, root.transform),
+                    Is.True, "停留在旧东南向默认坐标的西南向监控应自动校准到左侧蓝点。");
+                Assert.That(CameraLensAnchorUtility.ShouldAutoAlignExistingAnchor(new Vector3(0.18f, 0.31f, 0f), sr, root.transform),
+                    Is.False, "开发者手工微调过的非默认位置必须完整保留。");
+            }
+            finally
+            {
+                Object.DestroyImmediate(seSprite);
+                Object.DestroyImmediate(swSprite);
+                Object.DestroyImmediate(tex);
+            }
         }
 
         private ProjectedVisionCone CreateVision(out VisionBeamView beam, out Transform anchor)

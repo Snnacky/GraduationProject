@@ -221,5 +221,196 @@ namespace IsometricPrototype.Tests
                 }
             }
         }
+
+        [Test]
+        public void LoginScene_SaveAndReload_RetainsUpdatedCameraRiserLensAndBeam()
+        {
+            SceneSetup[] previousSetup = EditorSceneManager.GetSceneManagerSetup();
+            string copyPath = "Assets/IsometricPrototype/Tests/EditMode/LoginCameraRoundTrip_" + Guid.NewGuid().ToString("N") + ".unity";
+            try
+            {
+                Scene scene = EditorSceneManager.OpenScene(LoginScenePath, OpenSceneMode.Single);
+                Assert.IsTrue(EditorSceneManager.SaveScene(scene, copyPath, saveAsCopy: true));
+                EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+                Scene reloaded = EditorSceneManager.OpenScene(copyPath, OpenSceneMode.Single);
+
+                SpriteRenderer cameraSr = FindNamedComponentInScene<SpriteRenderer>(reloaded, "Camera_C1_ReadOnly");
+                SpriteRenderer riserSr = FindNamedComponentInScene<SpriteRenderer>(reloaded, "Camera_C1_WallRiser");
+                LoginBackdropDirector director = UnityEngine.Object.FindFirstObjectByType<LoginBackdropDirector>();
+                Assert.IsNotNull(cameraSr, "LoginScene 缺少 Camera_C1_ReadOnly。");
+                Assert.IsNotNull(riserSr, "LoginScene 缺少 Camera_C1_WallRiser。");
+                Assert.IsNotNull(director, "LoginScene 缺少 LoginBackdropDirector。");
+
+                ScriptableObject catalog = AssetDatabase.LoadAssetAtPath<ScriptableObject>("Assets/IsometricPrototype/IsometricArtCatalog.asset");
+                Assert.IsNotNull(catalog, "缺少 IsometricArtCatalog 资产。");
+                var serializedCatalog = new SerializedObject(catalog);
+                Sprite expectedCameraSprite = serializedCatalog.FindProperty("Cameras").GetArrayElementAtIndex(6).objectReferenceValue as Sprite;
+                Sprite expectedRiserSprite = serializedCatalog.FindProperty("ConduitExtras").GetArrayElementAtIndex(2).objectReferenceValue as Sprite;
+                Assert.AreSame(expectedCameraSprite, cameraSr.sprite, "LoginScene 摄像头机身应为西南向只读 Cameras[6]。");
+                Assert.AreSame(expectedRiserSprite, riserSr.sprite, "LoginScene 摄像头立管应为西南向在线 ConduitExtras[2]。");
+
+                ProjectedVisionCone[] cones = cameraSr.GetComponentsInChildren<ProjectedVisionCone>(true);
+                VisionBeamView[] beams = cameraSr.GetComponentsInChildren<VisionBeamView>(true);
+                Transform beamOrigin = cameraSr.transform.Find("BeamOrigin");
+                Assert.AreEqual(1, cones.Length, "Camera_C1_ReadOnly 下应有且仅有一个 ProjectedVisionCone。");
+                Assert.AreEqual(1, beams.Length, "Camera_C1_ReadOnly 下应有且仅有一个 VisionBeamView。");
+                Assert.IsNotNull(beamOrigin, "Camera_C1_ReadOnly 缺少 BeamOrigin 透镜锚点。");
+
+                ProjectedVisionCone vision = cones[0];
+                VisionBeamView beam = beams[0];
+                Assert.IsNotNull(vision.Settings, "ProjectedVisionCone 缺少 VisionConeSettings。");
+                Assert.IsTrue(vision.Settings.EnableBeam, "监控配置应启用透镜光束。");
+                Assert.IsNull(vision.Target, "登录背景监控的 target 应保持为空。");
+                Assert.AreSame(beamOrigin, vision.BeamOrigin, "保存重载后 ProjectedVisionCone.BeamOrigin 引用必须持久保留。");
+                Assert.Less(Vector3.Distance(beamOrigin.localPosition, CameraLensAnchorUtility.DefaultSouthwestLocalOffset), 0.001f,
+                    "西南向默认透镜锚点局部坐标应精准对齐左侧蓝色透镜中心 (-0.128906, 0.263106, 0)。");
+                Assert.AreSame(vision, director.VisionCone, "LoginBackdropDirector 必须绑定到同一 ProjectedVisionCone。");
+
+                Vector2 expectedFacing = new Vector2(-0.55f, -0.835f).normalized;
+                Assert.Less(Vector2.Distance(director.BaseGroundFacing.normalized, expectedFacing), 0.001f, "登录扫视基准朝向应为归一化 (-0.55, -0.835)。");
+                Assert.AreEqual(26f, director.SweepHalfAngleDegrees, 0.001f, "登录扫视半角应保持 26 度。");
+
+                Vector2 expectedGroundOrigin = (Vector2)cameraSr.transform.position + vision.Settings.OriginOffset;
+                Assert.Less(Vector2.Distance(vision.WorldOrigin, expectedGroundOrigin), 0.0001f, "地面检测原点必须保持在摄像头地面 pivot。");
+                Assert.Greater(Vector2.Distance(beamOrigin.position, vision.WorldOrigin), 0.1f, "透镜锚点应与地面检测原点分离。");
+
+                Physics2D.SyncTransforms();
+                vision.Rebuild();
+
+                MeshRenderer groundFillRenderer = vision.GetComponent<MeshRenderer>();
+                LineRenderer outline = vision.GetComponent<LineRenderer>();
+                MeshRenderer beamRenderer = beam.GetComponent<MeshRenderer>();
+                Mesh beamMesh = beam.GetComponent<MeshFilter>().sharedMesh;
+                Assert.IsFalse(groundFillRenderer.enabled, "启用透镜光束时应隐藏立管脚底的地面填充尖角。");
+                Assert.IsTrue(beamRenderer.enabled, "重载后透镜光束渲染器必须处于启用状态。");
+                Assert.IsNotNull(beamMesh, "重载后透镜光束网格不能为空。");
+                Assert.Greater(beamMesh.vertexCount, 2, "透镜光束应包含透镜起点与地面采样顶点。");
+                Vector3 apexWorld = beam.transform.TransformPoint(beamMesh.vertices[0]);
+                Assert.Less(Vector3.Distance(apexWorld, beamOrigin.position), 0.0001f, "光束网格首顶点世界位置必须等于蓝色透镜位置。");
+
+                Assert.IsTrue(outline.enabled, "轮廓线应处于启用状态。");
+                Vector3 outlineStart = outline.useWorldSpace
+                    ? outline.GetPosition(0)
+                    : outline.transform.TransformPoint(outline.GetPosition(0));
+                Vector3 outlineEnd = outline.useWorldSpace
+                    ? outline.GetPosition(outline.positionCount - 1)
+                    : outline.transform.TransformPoint(outline.GetPosition(outline.positionCount - 1));
+                Assert.Less(Vector2.Distance(outlineStart, beamOrigin.position), 0.0001f, "轮廓线起点必须位于蓝色透镜中心。");
+                Assert.Less(Vector2.Distance(outlineEnd, beamOrigin.position), 0.0001f, "轮廓线终点必须回到蓝色透镜中心。");
+            }
+            finally
+            {
+                if (previousSetup.Length > 0)
+                    EditorSceneManager.RestoreSceneManagerSetup(previousSetup);
+                else
+                    EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+                AssetDatabase.DeleteAsset(copyPath);
+            }
+        }
+
+        [Test]
+        public void LoginScene_RefreshMenu_IsIdempotent_PreservesLensTweak_AndGuardsContext()
+        {
+            System.Type setupType = System.Type.GetType("IsometricPrototype.Editor.LoginSceneSetup, Assembly-CSharp-Editor");
+            Assert.IsNotNull(setupType, "缺少 IsometricPrototype.Editor.LoginSceneSetup 类型。");
+
+            System.Reflection.MethodInfo refreshMenu = setupType.GetMethod("RefreshLoginSceneCamera", System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static);
+            System.Reflection.MethodInfo validateMenu = setupType.GetMethod("ValidateRefreshLoginSceneCamera", System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static);
+            System.Reflection.MethodInfo refreshInScene = setupType.GetMethod("RefreshLoginCameraInScene", System.Reflection.BindingFlags.Public | System.Reflection.BindingFlags.Static);
+            Assert.IsNotNull(refreshMenu, "LoginSceneSetup 缺少 Tools/Refresh Login Scene Camera 入口方法 RefreshLoginSceneCamera。");
+            Assert.IsNotNull(validateMenu, "LoginSceneSetup 缺少菜单可用性校验方法 ValidateRefreshLoginSceneCamera。");
+            Assert.IsNotNull(refreshInScene, "LoginSceneSetup 缺少局部刷新辅助方法 RefreshLoginCameraInScene。");
+
+            SceneSetup[] previousSetup = EditorSceneManager.GetSceneManagerSetup();
+            EditorBuildSettingsScene[] previousBuildScenes = EditorBuildSettings.scenes;
+            string copyPath = "Assets/IsometricPrototype/Tests/EditMode/LoginCameraRefresh_" + Guid.NewGuid().ToString("N") + ".unity";
+            try
+            {
+                // 1. 非 LoginScene 活动场景时菜单不可用且直接调用会报错并不修改场景。
+                Scene emptyScene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+                Assert.IsFalse((bool)validateMenu.Invoke(null, null), "非 LoginScene 活动场景时刷新菜单必须禁用。");
+                var nonLoginEx = Assert.Throws<System.Reflection.TargetInvocationException>(() => refreshMenu.Invoke(null, null));
+                Assert.IsInstanceOf<InvalidOperationException>(nonLoginEx.InnerException, "非 LoginScene 时调用刷新必须明确抛出异常。");
+                Assert.AreEqual(0, emptyScene.rootCount, "被拒绝的刷新调用不得改动当前空场景。");
+
+                // 2. 缺失必要节点时清晰报错，且不生成 BeamOrigin/VisionBeam 半成品。
+                Scene loginScene = EditorSceneManager.OpenScene(LoginScenePath, OpenSceneMode.Single);
+                Assert.IsTrue((bool)validateMenu.Invoke(null, null), "LoginScene 为活动场景且非运行状态时刷新菜单应可用。");
+                Assert.IsTrue(EditorSceneManager.SaveScene(loginScene, copyPath, saveAsCopy: true));
+
+                Scene missingNodeScene = EditorSceneManager.OpenScene(copyPath, OpenSceneMode.Single);
+                SpriteRenderer missingCameraSr = FindNamedComponentInScene<SpriteRenderer>(missingNodeScene, "Camera_C1_ReadOnly");
+                SpriteRenderer missingRiserSr = FindNamedComponentInScene<SpriteRenderer>(missingNodeScene, "Camera_C1_WallRiser");
+                Assert.IsNotNull(missingCameraSr);
+                Assert.IsNotNull(missingRiserSr);
+                Transform existingOrigin = missingCameraSr.transform.Find("BeamOrigin");
+                if (existingOrigin != null) UnityEngine.Object.DestroyImmediate(existingOrigin.gameObject);
+                Transform existingBeam = missingCameraSr.transform.Find("VisionBeam");
+                if (existingBeam != null) UnityEngine.Object.DestroyImmediate(existingBeam.gameObject);
+                UnityEngine.Object.DestroyImmediate(missingRiserSr.gameObject);
+
+                var missingEx = Assert.Throws<System.Reflection.TargetInvocationException>(() =>
+                    refreshInScene.Invoke(null, new object[] { missingNodeScene, false }));
+                Assert.IsInstanceOf<InvalidOperationException>(missingEx.InnerException, "缺失必要节点时必须清晰报告错误。");
+                Assert.IsNull(missingCameraSr.transform.Find("BeamOrigin"), "节点缺失失败后不得生成 BeamOrigin 半成品。");
+                Assert.IsNull(missingCameraSr.transform.Find("VisionBeam"), "节点缺失失败后不得生成 VisionBeam 半成品。");
+
+                // 3. 在完整副本上重复刷新两次：幂等无重复、保留手工锚点微调、地面原点不变且不改 Build Settings。
+                EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+                Scene validCopy = EditorSceneManager.OpenScene(copyPath, OpenSceneMode.Single);
+                SpriteRenderer cameraSr = FindNamedComponentInScene<SpriteRenderer>(validCopy, "Camera_C1_ReadOnly");
+                Assert.IsNotNull(cameraSr);
+                refreshInScene.Invoke(null, new object[] { validCopy, false });
+
+                ProjectedVisionCone vision = cameraSr.GetComponentInChildren<ProjectedVisionCone>(true);
+                Transform anchor = cameraSr.transform.Find("BeamOrigin");
+                Assert.IsNotNull(vision);
+                Assert.IsNotNull(anchor);
+                Vector2 groundOrigin = vision.WorldOrigin;
+                Vector3 tweakedLocalPos = new Vector3(0.18f, 0.31f, 0f);
+                anchor.localPosition = tweakedLocalPos;
+
+                refreshInScene.Invoke(null, new object[] { validCopy, false });
+
+                Assert.AreEqual(1, cameraSr.GetComponentsInChildren<ProjectedVisionCone>(true).Length, "重复刷新不得产生重复 VisionCone。");
+                Assert.AreEqual(1, cameraSr.GetComponentsInChildren<VisionBeamView>(true).Length, "重复刷新不得产生重复 VisionBeam。");
+                Assert.AreSame(anchor, cameraSr.transform.Find("BeamOrigin"), "重复刷新应复用现有 BeamOrigin。");
+                Assert.Less(Vector3.Distance(anchor.localPosition, tweakedLocalPos), 0.0001f, "重复刷新不得覆盖手工微调的透镜锚点位置。");
+                Assert.Less(Vector2.Distance(vision.WorldOrigin, groundOrigin), 0.0001f, "重复刷新不得改变地面检测原点。");
+
+                EditorBuildSettingsScene[] afterBuildScenes = EditorBuildSettings.scenes;
+                Assert.AreEqual(previousBuildScenes.Length, afterBuildScenes.Length, "局部刷新不得修改 Build Settings 数量。");
+                for (int i = 0; i < previousBuildScenes.Length; i++)
+                {
+                    Assert.AreEqual(previousBuildScenes[i].path, afterBuildScenes[i].path, "局部刷新不得修改 Build Settings 场景顺序。");
+                    Assert.AreEqual(previousBuildScenes[i].enabled, afterBuildScenes[i].enabled, "局部刷新不得修改 Build Settings 启用状态。");
+                }
+            }
+            finally
+            {
+                if (previousSetup.Length > 0)
+                    EditorSceneManager.RestoreSceneManagerSetup(previousSetup);
+                else
+                    EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+                AssetDatabase.DeleteAsset(copyPath);
+            }
+        }
+
+        private static T FindNamedComponentInScene<T>(Scene scene, string objectName) where T : Component
+        {
+            foreach (GameObject root in scene.GetRootGameObjects())
+            {
+                foreach (Transform node in root.GetComponentsInChildren<Transform>(true))
+                {
+                    if (string.Equals(node.name, objectName, StringComparison.Ordinal))
+                    {
+                        T component = node.GetComponent<T>();
+                        if (component != null) return component;
+                    }
+                }
+            }
+
+            return null;
+        }
     }
 }

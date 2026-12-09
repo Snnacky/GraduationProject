@@ -36,6 +36,13 @@ namespace IsometricPrototype.Editor
         private const int RoomHeight = 10;
         private const float CameraOrthoSize = 3.55f;
 
+        private const string LoginCameraObjectName = "Camera_C1_ReadOnly";
+        private const string LoginCameraRiserObjectName = "Camera_C1_WallRiser";
+        // 登录机房监控贴东北后墙朝机房中央数据台与矮墙缓扫，采用西南向只读机身与立管。
+        private const int LoginCameraSpriteIndex = 6;
+        private const int LoginCameraRiserSpriteIndex = 2;
+        private static readonly Vector2 LoginCameraBaseFacing = new Vector2(-0.55f, -0.835f).normalized;
+
         private const int MaskNE = 1;
         private const int MaskSE = 2;
         private const int MaskSW = 4;
@@ -63,6 +70,158 @@ namespace IsometricPrototype.Editor
             AssetDatabase.SaveAssets();
 
             Debug.Log("[LoginSceneSetup] Built LoginScene and updated Build Settings (Index 0 = LoginScene, Index 1 = Isometric25DPrototype): " + LoginScenePath);
+        }
+
+        [MenuItem("Tools/Refresh Login Scene Camera", true)]
+        public static bool ValidateRefreshLoginSceneCamera()
+        {
+            return !EditorApplication.isPlayingOrWillChangePlaymode && IsLoginSceneActive();
+        }
+
+        /// <summary>
+        /// 仅在 LoginScene 为活动场景且非运行状态时局部同步监控机身、立管、透镜锚点、光束绑定与扫视基准，
+        /// 不重建场景、不修改 Build Settings，并在刷新完成后保存当前 LoginScene。
+        /// </summary>
+        [MenuItem("Tools/Refresh Login Scene Camera")]
+        public static void RefreshLoginSceneCamera()
+        {
+            if (EditorApplication.isPlayingOrWillChangePlaymode)
+                throw new InvalidOperationException("请先停止运行模式，再刷新 LoginScene 监控。");
+
+            Scene activeScene = EditorSceneManager.GetActiveScene();
+            if (!IsLoginScenePath(activeScene.path))
+                throw new InvalidOperationException("仅可在活动场景为 LoginScene.unity 时执行 Tools/Refresh Login Scene Camera。");
+
+            RefreshLoginCameraInScene(activeScene, saveScene: true);
+        }
+
+        /// <summary>
+        /// 对指定登录场景执行局部监控同步；先完整校验资产与必要节点，缺失时清晰报错且不生成半成品。
+        /// </summary>
+        public static ProjectedVisionCone RefreshLoginCameraInScene(Scene scene, bool saveScene)
+        {
+            if (EditorApplication.isPlayingOrWillChangePlaymode)
+                throw new InvalidOperationException("请先停止运行模式，再刷新 LoginScene 监控。");
+            if (!scene.IsValid() || !scene.isLoaded)
+                throw new InvalidOperationException("目标登录场景无效或尚未加载。");
+
+            IsometricArtCatalog catalog = AssetDatabase.LoadAssetAtPath<IsometricArtCatalog>(IsometricArtV3Importer.CatalogAssetPath);
+            ValidateLoginCameraCatalog(catalog);
+
+            SpriteRenderer cameraSr = FindNamedComponentInScene<SpriteRenderer>(scene, LoginCameraObjectName);
+            if (cameraSr == null)
+                throw new InvalidOperationException("当前 LoginScene 缺少必要节点或 SpriteRenderer：" + LoginCameraObjectName);
+
+            SpriteRenderer riserSr = FindNamedComponentInScene<SpriteRenderer>(scene, LoginCameraRiserObjectName);
+            if (riserSr == null)
+                throw new InvalidOperationException("当前 LoginScene 缺少必要节点或 SpriteRenderer：" + LoginCameraRiserObjectName);
+
+            LoginBackdropDirector director = FindComponentInScene<LoginBackdropDirector>(scene);
+            if (director == null)
+                throw new InvalidOperationException("当前 LoginScene 缺少必要组件：LoginBackdropDirector。");
+
+            ProjectedVisionCone visionCone = ApplyLoginCameraConfiguration(cameraSr, riserSr, director, catalog, legacyWallOccluder: null);
+            Physics2D.SyncTransforms();
+            visionCone.Rebuild();
+
+            EditorSceneManager.MarkSceneDirty(scene);
+            if (saveScene)
+            {
+                EditorSceneManager.SaveScene(scene);
+                AssetDatabase.SaveAssets();
+                Debug.Log("[LoginSceneSetup] 已局部刷新并保存 LoginScene 监控外观与透镜光束：" + scene.path);
+            }
+
+            return visionCone;
+        }
+
+        private static bool IsLoginSceneActive()
+        {
+            Scene activeScene = EditorSceneManager.GetActiveScene();
+            return activeScene.IsValid() && activeScene.isLoaded && IsLoginScenePath(activeScene.path);
+        }
+
+        private static bool IsLoginScenePath(string scenePath)
+        {
+            return !string.IsNullOrEmpty(scenePath)
+                && string.Equals(scenePath.Replace('\\', '/'), LoginScenePath, StringComparison.OrdinalIgnoreCase);
+        }
+
+        private static void ValidateLoginCameraCatalog(IsometricArtCatalog catalog)
+        {
+            if (catalog == null)
+                throw new InvalidOperationException("未找到 IsometricArtCatalog 资产：" + IsometricArtV3Importer.CatalogAssetPath);
+            if (catalog.Cameras == null || catalog.Cameras.Length <= LoginCameraSpriteIndex || catalog.Cameras[LoginCameraSpriteIndex] == null)
+                throw new InvalidOperationException("IsometricArtCatalog 缺少西南向只读监控机身精灵 Cameras[6]。");
+            if (catalog.ConduitExtras == null || catalog.ConduitExtras.Length <= LoginCameraRiserSpriteIndex || catalog.ConduitExtras[LoginCameraRiserSpriteIndex] == null)
+                throw new InvalidOperationException("IsometricArtCatalog 缺少西南向在线立管精灵 ConduitExtras[2]。");
+        }
+
+        /// <summary>
+        /// 集中维护登录场景监控配置，使新建场景与局部刷新产出一致的机身、立管、透镜锚点、光束绑定与扫视基准。
+        /// </summary>
+        private static ProjectedVisionCone ApplyLoginCameraConfiguration(
+            SpriteRenderer cameraSr,
+            SpriteRenderer riserSr,
+            LoginBackdropDirector director,
+            IsometricArtCatalog catalog,
+            Collider2D legacyWallOccluder)
+        {
+            ValidateLoginCameraCatalog(catalog);
+
+            Undo.RecordObject(cameraSr, "同步登录监控机身外观");
+            cameraSr.sprite = catalog.Cameras[LoginCameraSpriteIndex];
+            EditorUtility.SetDirty(cameraSr);
+
+            Undo.RecordObject(riserSr, "同步登录监控立管外观");
+            riserSr.sprite = catalog.ConduitExtras[LoginCameraRiserSpriteIndex];
+            EditorUtility.SetDirty(riserSr);
+
+            // 登录背景监控不追踪玩家（target 保持为空），首次创建定位透镜，重复刷新保留手工微调。
+            ProjectedVisionCone visionCone = IsometricCameraVisionBuilder.Attach(cameraSr, legacyWallOccluder, null);
+            Undo.RecordObject(visionCone, "同步登录监控扫视基准");
+            visionCone.Facing = LoginCameraBaseFacing;
+            EditorUtility.SetDirty(visionCone);
+
+            if (director != null)
+            {
+                Undo.RecordObject(director, "同步登录背景导演监控绑定");
+                SerializedObject soDir = new SerializedObject(director);
+                soDir.FindProperty("cameraVisionCone").objectReferenceValue = visionCone;
+                soDir.FindProperty("baseGroundFacing").vector2Value = LoginCameraBaseFacing;
+                soDir.ApplyModifiedPropertiesWithoutUndo();
+                EditorUtility.SetDirty(director);
+            }
+
+            return visionCone;
+        }
+
+        private static T FindNamedComponentInScene<T>(Scene scene, string objectName) where T : Component
+        {
+            foreach (GameObject root in scene.GetRootGameObjects())
+            {
+                foreach (Transform node in root.GetComponentsInChildren<Transform>(true))
+                {
+                    if (string.Equals(node.name, objectName, StringComparison.Ordinal))
+                    {
+                        T component = node.GetComponent<T>();
+                        if (component != null) return component;
+                    }
+                }
+            }
+
+            return null;
+        }
+
+        private static T FindComponentInScene<T>(Scene scene) where T : Component
+        {
+            foreach (GameObject root in scene.GetRootGameObjects())
+            {
+                T component = root.GetComponentInChildren<T>(true);
+                if (component != null) return component;
+            }
+
+            return null;
         }
 
         private static void EnsureDirectories()
@@ -186,14 +345,11 @@ namespace IsometricPrototype.Editor
             // 3. 严格贴合地面菱形外沿的物理围合边界，保证 VisionCone 绝不溢出机房地面
             CreateRoomVisionBoundary(gridGo.transform, groundMap, out Vector2 floorSouth, out Vector2 floorEast, out Vector2 floorNorth, out Vector2 floorWest);
 
-            // 4. 机房设备、立柱/机柜与实时监控 C1
+            // 4. 机房设备、立柱/机柜与实时监控 C1（使用集中维护的登录监控配置）
             var propsRoot = new GameObject("ServerRoomDevices");
-            SpriteRenderer cameraSr = CreateWorldSprite(propsRoot.transform, groundMap, "Camera_C1_ReadOnly", new Vector3Int(8, 5, 0), catalog.Cameras[6], null, addCollider: false);
-            CreateWorldSprite(propsRoot.transform, groundMap, "Camera_C1_WallRiser", new Vector3Int(8, 5, 0), catalog.ConduitExtras[2], null, addCollider: false, sortingOrder: -2);
-
-            ProjectedVisionCone visionCone = IsometricCameraVisionBuilder.Attach(cameraSr, compositeCollider, null);
-            Vector2 c1BaseFacing = new Vector2(-0.55f, -0.835f).normalized;
-            visionCone.Facing = c1BaseFacing;
+            SpriteRenderer cameraSr = CreateWorldSprite(propsRoot.transform, groundMap, LoginCameraObjectName, new Vector3Int(8, 5, 0), catalog.Cameras[LoginCameraSpriteIndex], null, addCollider: false);
+            SpriteRenderer riserSr = CreateWorldSprite(propsRoot.transform, groundMap, LoginCameraRiserObjectName, new Vector3Int(8, 5, 0), catalog.ConduitExtras[LoginCameraRiserSpriteIndex], null, addCollider: false, sortingOrder: -2);
+            ProjectedVisionCone visionCone = ApplyLoginCameraConfiguration(cameraSr, riserSr, director: null, catalog, compositeCollider);
 
             // 关键互动节点：中继 J1、门禁 D1、数据终端 T1、维护终端 M1
             SpriteRenderer relaySr = CreateWorldSprite(propsRoot.transform, groundMap, "NetworkRelay_J1", new Vector3Int(4, 4, 0), catalog.Relays[0], catalog.Shadows[1], addCollider: true);
@@ -260,7 +416,7 @@ namespace IsometricPrototype.Editor
             soDir.FindProperty("hubExposure").floatValue = 0f;
             soDir.FindProperty("splashVignetteIntensity").floatValue = 0.34f;
             soDir.FindProperty("hubVignetteIntensity").floatValue = 0.18f;
-            soDir.FindProperty("baseGroundFacing").vector2Value = c1BaseFacing;
+            soDir.FindProperty("baseGroundFacing").vector2Value = LoginCameraBaseFacing;
             soDir.FindProperty("sweepHalfAngleDegrees").floatValue = 26f;
             soDir.FindProperty("sweepFrequency").floatValue = 0.65f;
             soDir.FindProperty("splashCameraPosition").vector3Value = splashCamPos;

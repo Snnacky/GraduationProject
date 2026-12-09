@@ -17,8 +17,8 @@ namespace AccessMaze
         public Vector2 OriginOffset = Vector2.zero;
 
         [Header("镜头投射光束")]
-        [Tooltip("从独立镜头锚点向地面可见边界投射光束，不改变地面检测起点。")]
-        public bool EnableBeam;
+        [Tooltip("从独立镜头锚点向地面可见边界投射光束，不改变地面检测起点；项目监控默认开启，可按需显式关闭。")]
+        public bool EnableBeam = true;
         [Range(0f, 1f), Tooltip("镜头光束透明度，独立于地面填充透明度。")]
         public float BeamOpacity = 0.08f;
 

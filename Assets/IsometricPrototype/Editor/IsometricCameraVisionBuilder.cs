@@ -124,18 +124,22 @@ namespace IsometricPrototype.Editor
             settings.EnableBeam = true;
 
             Transform beamOrigin = camera.transform.Find("BeamOrigin");
+            Vector3 defaultLensLocalPos = CameraLensAnchorUtility.ComputeLensLocalPosition(camera, camera.transform);
             if (beamOrigin == null)
             {
                 var anchor = new GameObject("BeamOrigin");
                 Undo.RegisterCreatedObjectUndo(anchor, "添加监控透镜锚点");
                 beamOrigin = anchor.transform;
                 beamOrigin.SetParent(camera.transform, false);
-                // 当前东南向素材的透镜中心位于切片内 (162, 132)，保留已有锚点的手动微调。
-                Sprite sprite = camera.sprite;
-                beamOrigin.localPosition = sprite != null
-                    ? new Vector3((sprite.rect.width * 0.6328125f - sprite.pivot.x) / sprite.pixelsPerUnit,
-                        (sprite.rect.height * 0.515625f - sprite.pivot.y) / sprite.pixelsPerUnit, 0f)
-                    : new Vector3(0.1328125f, 0.265625f, 0f);
+                // 首次创建按素材朝向精准定位蓝色透镜中心。
+                beamOrigin.localPosition = defaultLensLocalPos;
+            }
+            else if (CameraLensAnchorUtility.ShouldAutoAlignExistingAnchor(beamOrigin.localPosition, camera, camera.transform))
+            {
+                // 仅当锚点仍停留在内置默认或历史错位坐标时自动校准，人工微调过的坐标保持不变。
+                Undo.RecordObject(beamOrigin, "校准监控蓝色透镜锚点");
+                beamOrigin.localPosition = defaultLensLocalPos;
+                EditorUtility.SetDirty(beamOrigin);
             }
 
             Transform beamNode = camera.transform.Find("VisionBeam");
@@ -155,6 +159,14 @@ namespace IsometricPrototype.Editor
             EditorUtility.SetDirty(vision);
             EditorSceneManager.MarkSceneDirty(camera.gameObject.scene);
             return vision;
+        }
+
+        /// <summary>
+        /// 依据摄像头精灵与翻转状态计算蓝色透镜中心的默认局部坐标。
+        /// </summary>
+        public static Vector3 ComputeDefaultBeamOriginLocalPosition(Sprite sprite, bool flipX = false)
+        {
+            return CameraLensAnchorUtility.ComputeLensLocalPosition(sprite, flipX);
         }
     }
 }
