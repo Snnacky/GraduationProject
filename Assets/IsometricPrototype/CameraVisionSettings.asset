@@ -32,5 +32,5 @@ MonoBehaviour:
   OutlineWidth: 0.016
   FillColor: {r: 1, g: 0.57, b: 0.16, a: 0.1}
   AlertFillColor: {r: 1, g: 0.2, b: 0.16, a: 0.16}
-  OutlineColor: {r: 1, g: 0.68, b: 0.24, a: 0.72}
-  AlertOutlineColor: {r: 1, g: 0.28, b: 0.22, a: 0.9}
+  OutlineColor: {r: 1, g: 0.68, b: 0.24, a: 0.3}
+  AlertOutlineColor: {r: 1, g: 0.28, b: 0.22, a: 0.45}
