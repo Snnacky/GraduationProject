@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/IsometricPrototype/Scenes/LoginScene.unity
+    guid: 6dd0dd33471db384da07deb775e5a4b0
+  - enabled: 1
     path: Assets/IsometricPrototype/Scenes/Isometric25DPrototype.unity
     guid: f0d9cdd2107155b48b468b8c9d7275d6
   m_configObjects:
