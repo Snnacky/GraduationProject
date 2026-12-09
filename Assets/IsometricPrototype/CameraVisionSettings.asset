@@ -16,6 +16,8 @@ MonoBehaviour:
   ViewAngle: 70
   GroundScaleY: 0.5
   OriginOffset: {x: 0, y: 0}
+  EnableBeam: 1
+  BeamOpacity: 0.08
   OcclusionMask:
     serializedVersion: 2
     m_Bits: 4294967295

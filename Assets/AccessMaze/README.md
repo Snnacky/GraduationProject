@@ -15,7 +15,13 @@
 
 2.5D 场景、脚本、图块和素材配置位于 `Assets/IsometricPrototype`；渲染配置位于 `Assets/Settings`。角色素材和动画仍复用 `Assets/AccessMaze/Art/Characters/Player` 与 `Assets/AccessMaze/Generated/Player`，因此这些资源和对应的通用生成方法继续保留。
 
-监控 C1 的 `VisionCone` 从镜头位置投射半透明锥形光束，远端椭圆截面与透明度渐变表现纵深，墙体截断范围，断网后继续显示本地监控。可在 `Assets/IsometricPrototype/CameraVisionSettings.asset` 调整 `EmissionOffset`（镜头起点）、`ViewDistance`、`ViewAngle`、`EndDepthRatio`（截面纵深）及颜色；重新生成场景会自动接入该组件并复用配置。
+监控 C1 使用“镜头光束＋地面范围”：`VisionCone` 保留地面 pivot 为射线与检测起点，`VisionBeam` 从 `BeamOrigin` 透镜锚点展开至同批遮挡采样的落点，形成具有高度感的 2.5D 照射。光束不增加物理射线，深度跳变处断开三角面；机柜、墙体和监控本体按排序遮住光束。玩家、门禁和阴影仍共用原来的地面可见性规则，断网后继续显示本地监控。
+
+在 `Assets/IsometricPrototype/CameraVisionSettings.asset` 调整 `EnableBeam`、`BeamOpacity`（默认 0.08）、`ViewDistance`、`ViewAngle` 与警戒颜色。光束默认关闭，仅当前监控配置启用；缺少透镜锚点时隐藏光束，地面检测继续工作。光束与地面复用共享材质，通过独立 `MaterialPropertyBlock` 控制颜色和透明度，光束排序为 -6，地面填充为 -5、轮廓为 -4。运行与编辑预览复用动态网格，停用或销毁时释放临时资源。
+
+使用 `Tools → Refresh Camera Vision In Scene` 接入已有场景，无需重新生成场景。工具幂等创建并绑定 `BeamOrigin` 与 `VisionBeam`，保留已存在锚点的位置；可直接移动 `Camera_C1_ReadOnly/BeamOrigin` 对齐透镜，不要为此移动地面 `visionOrigin` 或修改 `OriginOffset`。刷新会保存当前原型场景，请先保存其他场景的修改。
+
+测试结果、运行截图和测量范围见[监控光束验收记录](../../Docs/CameraBeam/验收记录.md)。
 
 ## 旧原型退役与测试
 
