@@ -604,21 +604,33 @@ namespace IsometricPrototype.Editor
             doorGo.transform.SetParent(parent, false);
             doorGo.transform.position = new Vector3(center.x, center.y, 0f);
 
-            // Pair compensated sprite pivots (0.39 / 0.25 / 0.07) with local Y offsets (+0.14 / 0 / -0.18)
-            // -> 0.000px visual shift while achieving true bidirectional doorway occlusion!
-            SpriteRenderer backSr = CreateDoorLayerChild(doorGo.transform, "Layer0_BackFrame", +0.14f);
-            SpriteRenderer panelSr = CreateDoorLayerChild(doorGo.transform, "Layer1_SlidingPanels", 0.00f);
-            SpriteRenderer frontSr = CreateDoorLayerChild(doorGo.transform, "Layer2_FrontJamb", -0.18f);
+            // 与 IsometricArtV3Importer 的三层补偿枢轴严格配对（+0.11 / -0.08 / -0.12），
+            // 实现 0.000px 贴图位移，同时让远侧门框、门板与过梁、近侧门框独立参与 Y 轴深度排序。
+            SpriteRenderer backSr = CreateDoorLayerChild(doorGo.transform, "Layer0_BackFrame", IsometricArtV3Importer.DoorBackFrameLocalY);
+            SpriteRenderer panelSr = CreateDoorLayerChild(doorGo.transform, "Layer1_SlidingPanels", IsometricArtV3Importer.DoorPanelsLocalY);
+            SpriteRenderer frontSr = CreateDoorLayerChild(doorGo.transform, "Layer2_FrontJamb", IsometricArtV3Importer.DoorFrontJambLocalY);
 
-            // Toggleable diamond ground collider (disabled while Door is Open)
-            PolygonCollider2D doorCol = doorGo.AddComponent<PolygonCollider2D>();
-            doorCol.points = new[]
+            // 与门洞净空精确对齐的常驻两侧门框碰撞（全开时仍防止角色穿进门柱）
+            GameObject jambColGo = new GameObject("DoorJambColliders");
+            jambColGo.transform.SetParent(doorGo.transform, false);
+            PolygonCollider2D jambCol = jambColGo.AddComponent<PolygonCollider2D>();
+            jambCol.pathCount = 2;
+            if (isNeswAxis)
             {
-                new Vector2(-0.36f, 0f),
-                new Vector2(0f, 0.18f),
-                new Vector2(0.36f, 0f),
-                new Vector2(0f, -0.18f)
-            };
+                jambCol.SetPath(0, BuildIsoQuad(0.00f, 0.14f, 0.14f, 0.86f)); // 近侧 SW 门柱
+                jambCol.SetPath(1, BuildIsoQuad(0.86f, 1.00f, 0.14f, 0.86f)); // 远侧 NE 门柱
+            }
+            else
+            {
+                jambCol.SetPath(0, BuildIsoQuad(0.14f, 0.86f, 0.00f, 0.14f)); // 近侧 SE 门柱
+                jambCol.SetPath(1, BuildIsoQuad(0.14f, 0.86f, 0.86f, 1.00f)); // 远侧 NW 门柱
+            }
+
+            // 可切换的门洞封堵碰撞（全开禁用通行，关闭/半开/锁定启用阻挡，与两侧门柱微搭接杜绝缝隙）
+            PolygonCollider2D doorCol = doorGo.AddComponent<PolygonCollider2D>();
+            doorCol.points = isNeswAxis
+                ? BuildIsoQuad(0.12f, 0.88f, 0.14f, 0.86f)
+                : BuildIsoQuad(0.14f, 0.86f, 0.12f, 0.88f);
 
             IsometricDoorShowcase doorCtrl = doorGo.AddComponent<IsometricDoorShowcase>();
             SerializedObject soDoor = new SerializedObject(doorCtrl);
@@ -647,6 +659,25 @@ namespace IsometricPrototype.Editor
             sr.sortingOrder = 0;
             sr.spriteSortPoint = SpriteSortPoint.Pivot;
             return sr;
+        }
+
+        /// <summary>
+        /// 将单格 2:1 等距局部坐标 (a∈[0,1] 沿 NE, b∈[0,1] 沿 NW) 转为相对格子中心 (0.5, 0.5) 的本地四边形顶点。
+        /// </summary>
+        private static Vector2[] BuildIsoQuad(float a0, float a1, float b0, float b1)
+        {
+            return new[]
+            {
+                IsoToLocal(a1, b1),
+                IsoToLocal(a1, b0),
+                IsoToLocal(a0, b0),
+                IsoToLocal(a0, b1)
+            };
+        }
+
+        private static Vector2 IsoToLocal(float a, float b)
+        {
+            return new Vector2((a - b) * 0.5f, (a + b - 1f) * 0.25f);
         }
 
         private static SpriteRenderer CreateWorldSprite(

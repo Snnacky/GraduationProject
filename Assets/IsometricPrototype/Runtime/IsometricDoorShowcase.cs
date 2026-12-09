@@ -4,9 +4,10 @@ using UnityEngine.InputSystem;
 namespace IsometricPrototype
 {
     /// <summary>
-    /// 3-layer Y-sorted 2:1 isometric security door (BackFrame+Lintel / SlidingPanels / FrontJamb).
-    /// Allows the player to walk cleanly behind FrontJamb and in front of BackFrame without sorting glitches.
-    /// Press E near the door in Play Mode to toggle Closed <-> Open for live occlusion testing.
+    /// 2:1 等距视角三层独立 Y 排序科幻双扇滑门控制器：
+    /// Layer0_BackFrame（远侧门柱与门槛）、Layer1_SlidingPanels（滑门门板与顶部过梁）、Layer2_FrontJamb（近侧门柱与读卡器）。
+    /// 三层各自保持 sortingOrder=0 与 SpriteSortPoint.Pivot，按实际接地点参与场景实时前后遮挡；
+    /// 运行时靠近门按 E 可在开启与关闭间手动切换（受 allowManualToggle 与锁定态约束）。
     /// </summary>
     [DisallowMultipleComponent]
     public sealed class IsometricDoorShowcase : MonoBehaviour

@@ -16,6 +16,15 @@ namespace IsometricPrototype.Editor
         public const string CatalogAssetPath = RootDir + "/IsometricArtCatalog.asset";
         public const float PixelsPerUnit = 256f;
 
+        /// <summary>标准 256×256 立体格子的底面中心归一化枢轴 Y。</summary>
+        public const float DoorBasePivotY = 0.25f;
+        /// <summary>远侧门框与门槛的局部 Y 排序偏移（对应远侧门柱接地中心，配合枢轴补偿实现 0px 位移）。</summary>
+        public const float DoorBackFrameLocalY = +0.11f;
+        /// <summary>滑门门板与顶部过梁的局部 Y 排序偏移（穿门中心走在过梁下方，门外靠近时不被误盖头）。</summary>
+        public const float DoorPanelsLocalY = -0.08f;
+        /// <summary>近侧门框与读卡器的局部 Y 排序偏移（对应近侧门柱接地中心）。</summary>
+        public const float DoorFrontJambLocalY = -0.12f;
+
         private const string LibraryTexturesRelPath = "AI/设计素材库/iso_v3/textures";
 
         private static readonly string[] FloorNames =
@@ -84,13 +93,14 @@ namespace IsometricPrototype.Editor
 
             SliceGridSheet(ArtV3Dir + "/iso_door_composite.png", 4, 2, 256, 256, new Vector2(0.5f, 0.25f), DualStateNames("iso_door", "nesw", "nwse", new[] { "closed", "half_open", "open", "locked" }), PhysicsShapeMode.None);
 
-            // 3-Layer Doors use compensated Y pivots so BackFrame (+0.14), Panels (0), FrontJamb (-0.18)
-            // sort cleanly around the player at 0.000px visual shift!
+            // 三层门按部件实际接地点与过梁遮挡关系设置补偿枢轴：
+            // BackFrame (+0.11 / pivot 0.36)、Panels+Lintel (-0.08 / pivot 0.17)、FrontJamb (-0.12 / pivot 0.13)，
+            // 与子物体 localPosition.y 严格抵消，实现 0.000px 视觉位移与双向穿门精准遮挡。
             Vector2[] doorLayerRowPivots =
             {
-                new Vector2(0.5f, 0.39f), // Row 0: BackFrame + Lintel (pair with localPosition.y = +0.14)
-                new Vector2(0.5f, 0.25f), // Row 1: SlidingPanels      (pair with localPosition.y =  0.00)
-                new Vector2(0.5f, 0.07f)  // Row 2: FrontJamb          (pair with localPosition.y = -0.18)
+                new Vector2(0.5f, DoorBasePivotY + DoorBackFrameLocalY), // Row 0: 远侧门柱 + 门槛滑轨（配 localPosition.y = +0.11）
+                new Vector2(0.5f, DoorBasePivotY + DoorPanelsLocalY),    // Row 1: 滑门门板 + 顶部过梁（配 localPosition.y = -0.08）
+                new Vector2(0.5f, DoorBasePivotY + DoorFrontJambLocalY)  // Row 2: 近侧门柱 + 读卡器（配 localPosition.y = -0.12）
             };
             SliceGridSheetPerRowPivot(ArtV3Dir + "/iso_door_nesw_layers.png", 4, 3, 256, 256, doorLayerRowPivots, DoorLayerNames("nesw"), PhysicsShapeMode.None);
             SliceGridSheetPerRowPivot(ArtV3Dir + "/iso_door_nwse_layers.png", 4, 3, 256, 256, doorLayerRowPivots, DoorLayerNames("nwse"), PhysicsShapeMode.None);
